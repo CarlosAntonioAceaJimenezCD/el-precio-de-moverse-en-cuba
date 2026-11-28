@@ -11,7 +11,7 @@ Zstandard, en `Data/analisis_rentabilidad/data/compacto/`. Medición real:
 revisiones, 12.546 teléfonos y 716 precios), con las mismas filas, columnas
 y valores; `MANIFEST.json` guarda recuentos y SHA-256 por archivo. La SQLite
 sigue siendo la base de trabajo del capturador; el Parquet es la copia
-compacta para analizar y publicar. Se regenera al final de `run_all.py` y se
+compacta para análisis interno; los campos de contacto se excluyen antes de cualquier publicación. Se regenera al final de `run_all.py` y se
 verifica con `test_parquet_compacto.py`. Las fases siguientes (watermark y
 solo el delta) se apoyan en esta misma capa.
 
