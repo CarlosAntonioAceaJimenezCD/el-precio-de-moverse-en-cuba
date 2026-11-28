@@ -7,7 +7,7 @@ El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME
 `exportar_parquet_compacto.py` copia **todas** las tablas y columnas de
 `revolico.sqlite` a Parquet particionado por `year=/month=` y comprimido con
 Zstandard, en `Data/analisis_rentabilidad/data/compacto/`. Medición real:
-**849 MB → 27,5 MB** (10.379 anuncios, 974 autos, 23.703 imágenes, **14.646** (recuento al 28/11; la base sigue creciendo)
+**849 MB → 27,5 MB** (10.384 anuncios, 979 autos, 23.703 imágenes, **14.646** (recuento al 28/11; la base sigue creciendo)
 revisiones, 12.546 teléfonos y 716 precios), con las mismas filas, columnas
 y valores; `MANIFEST.json` guarda recuentos y SHA-256 por archivo. La SQLite
 sigue siendo la base de trabajo del capturador; el Parquet es la copia

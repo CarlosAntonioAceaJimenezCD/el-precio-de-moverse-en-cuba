@@ -1,3 +1,5 @@
+El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME_TECNICO.md`.
+
 # Referencias numeradas
 
 Generado el 27/11/2026 desde `reviews/informe-tecnico-2026-11-27.e2-literature.md`.
