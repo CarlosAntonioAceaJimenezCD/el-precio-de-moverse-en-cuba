@@ -19,7 +19,7 @@ referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 
 [6] Wolf, J. R.; Muhanna, W. A.. *Adverse Selection and Reputation Systems in Online Auctions: Evidence from eBay Motors*. ICIS 2005 Proceedings (AIS Electronic Library) (2005). http://aisel.aisnet.org/cgi/viewcontent.cgi?article=1273&context=icis2005. Citada en el informe: no. **(metadata incomplete: URL devuelve 403; identidad confirmada en OpenAlex)**
 
-[7] Sultan, A.. *A model of the used car market with lemons and leasing*. Applied Economics (2009). https://doi.org/10.1080/00036840802314556. Citada en el informe: no.
+[7] Sultan, A.. *A model of the used car market with lemons and leasing*. Applied Economics (2009). https://doi.org/10.1080/00036840802314556. Citada en el informe: no. **(metadata incomplete: discrepancia de año entre fuentes)**
 
 [8] Tilles, P. F. C.; Ferreira, F. F.; Francisco, G.; Pereira, C. de B.; Sarti, F. M.. *A Markovian model market—Akerlof's lemons and the asymmetry of information*. Physica A: Statistical Mechanics and its Applications (2011). https://doi.org/10.1016/j.physa.2011.03.007. Citada en el informe: no.
 
@@ -29,7 +29,7 @@ referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 
 [11] Miranda, A. M.; Alavi, A. B.; Gella, M. A.. *Depreciation Patterns in the UAE Used Car Market: Evidence from Dubizzle Listings*. Journal of Business Insight and Innovation (2026). https://doi.org/10.63544/jbii.v5i6.110. Citada en el informe: no.
 
-[12] Hulten, C. R.. *Price Hedonics: A Critical Review*. Federal Reserve Bank of New York Economic Policy Review (2003). https://newyorkfed.org/research/epr/03v09n3/0309hult.pdf. **(metadata incomplete: PDF no extraido)**. Citada en el informe: no.
+[12] Hulten, C. R.. *Price Hedonics: A Critical Review*. Federal Reserve Bank of New York Economic Policy Review (2003). https://newyorkfed.org/research/epr/03v09n3/0309hult.pdf. **(metadata incomplete: PDF no extraido)**. Citada en el informe: sí (§71.6/§71.7).
 
 [13] Francke, M.; Van de Minne, A.. *Modeling unobserved heterogeneity in hedonic price models*. Real Estate Economics (2020). https://doi.org/10.1111/1540-6229.12320. Citada en el informe: no.
 
@@ -43,19 +43,19 @@ referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 
 [18] Madhusudhanan, K.; Behrens, G.; Stubbemann, M.; Schmidt-Thieme, L.. *ProbSAINT: Probabilistic Tabular Regression for Used Car Pricing*. arXiv:2403.03812; IEEE BigData 2024, Industry & Government Track (2024). https://arxiv.org/abs/2403.03812 · https://doi.org/10.1109/bigdata62323.2024.10825740. Citada en el informe: sí (§71.7). 13 citas verificadas en OpenAlex el 27/11/2026; versión publicada en IEEE BigData 2024.
 
-[19] Pal, N.; Arora, P.; Sundararaman, D.; Kohli, P.; Palakurthy, S. S.. *How much is my car worth? A methodology for predicting used cars prices using Random Forest*. arXiv:1711.06970 (FICC, Camera Ready) (2017). https://arxiv.org/abs/1711.06970 · https://doi.org/10.1007/978-3-030-03402-3_28. Citada en el informe: no. 96 citas verificadas en OpenAlex; discrepancia de año documentada: preprint 2017, publicación 2018.
+[19] Pal, N.; Arora, P.; Sundararaman, D.; Kohli, P.; Palakurthy, S. S.. *How much is my car worth? A methodology for predicting used cars prices using Random Forest*. arXiv:1711.06970 (FICC, Camera Ready) (2017). https://arxiv.org/abs/1711.06970 · https://doi.org/10.1007/978-3-030-03402-3_28. Citada en el informe: sí (§71.6/§71.7). 96 citas verificadas en OpenAlex; discrepancia de año documentada: preprint 2017, publicación 2018.
 
-[20] Arefin, S. E.. *Second Hand Price Prediction for Tesla Vehicles*. arXiv:2101.03788 (2021). https://arxiv.org/abs/2101.03788. Citada en el informe: no. 9 citas verificadas en OpenAlex el 27/11/2026.
+[20] Arefin, S. E.. *Second Hand Price Prediction for Tesla Vehicles*. arXiv:2101.03788 (2021). https://arxiv.org/abs/2101.03788. Citada en el informe: sí (§71.6/§71.7). 9 citas verificadas en OpenAlex el 27/11/2026.
 
 [21] Krotov, V.; Johnson, L.; Silva, L.. *Legality and Ethics of Web Scraping*. Communications of the Association for Information Systems (2020). https://doi.org/10.17705/1cais.04724. Citada en el informe: no.
 
 [22] Brown, M. A.; Gruen, A.; Maldoff, G.; Messing, S.; Sanderson, Z.; Zimmer, M. T.. *Web scraping for research: Legal, ethical, institutional, and scientific considerations*. Big Data & Society (2025). https://doi.org/10.1177/20539517251381686. Citada en el informe: no.
 
-[23] Priestley, M.; O'Donnell, F.; Simperl, E. P. B.. *A Survey of Data Quality Requirements That Matter in ML Development Pipelines*. Journal of Data and Information Quality (2023). https://doi.org/10.1145/3592616. Citada en el informe: no.
+[23] Priestley, M.; O'Donnell, F.; Simperl, E. P. B.. *A Survey of Data Quality Requirements That Matter in ML Development Pipelines*. Journal of Data and Information Quality (2023). https://doi.org/10.1145/3592616. Citada en el informe: sí (§71.6/§71.7).
 
-[24] Hohensinner, R.; Mutlu, B.; Mendoza Estrada, I. G.; Vukovic, M.; Kopeinik, S.; Kern, R.. *Tracing the Data Trail: A Survey of Data Provenance, Transparency and Traceability in LLMs*. arXiv:2601.14311 (manuscrito enviado a ACM Computing Surveys) (2026). https://arxiv.org/abs/2601.14311. Citada en el informe: no.
+[24] Hohensinner, R.; Mutlu, B.; Mendoza Estrada, I. G.; Vukovic, M.; Kopeinik, S.; Kern, R.. *Tracing the Data Trail: A Survey of Data Provenance, Transparency and Traceability in LLMs*. arXiv:2601.14311 (manuscrito enviado a ACM Computing Surveys) (2026). https://arxiv.org/abs/2601.14311. Citada en el informe: sí (§71.6/§71.7).
 
-[25] Wenger, E.; Li, X.; Zhao, B. Y.; Shmatikov, V.. *Data Isotopes for Data Provenance in DNNs*. Proceedings on Privacy Enhancing Technologies (2024). https://doi.org/10.56553/popets-2024-0024. Citada en el informe: no.
+[25] Wenger, E.; Li, X.; Zhao, B. Y.; Shmatikov, V.. *Data Isotopes for Data Provenance in DNNs*. Proceedings on Privacy Enhancing Technologies (2024). https://doi.org/10.56553/popets-2024-0024. Citada en el informe: sí (§71.6/§71.7).
 
 [26] Muça, M.; Bani, K.; Alla, A.. *A Pipeline for Integrating and Analyzing Public Business Data in Albania Using Web Scraping and Machine Learning*. International Journal of Advanced Computer Science and Applications (2026). https://doi.org/10.14569/ijacsa.2026.0170845. Citada en el informe: sí (§71.6 y §71.7).
 
