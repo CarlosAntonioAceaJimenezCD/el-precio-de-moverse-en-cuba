@@ -6,14 +6,14 @@ Página de referencia generada desde los CSV del pipeline. Si cambia el análisi
 
 | metrica | valor |
 |---|---|
-| anuncios_totales | 2177.0 |
-| anuncios_locales | 1486.0 |
+| anuncios_totales | 2187.0 |
+| anuncios_locales | 1496.0 |
 | anuncios_importacion | 691.0 |
-| anuncios_usados_locales | 1465.0 |
+| anuncios_usados_locales | 1475.0 |
 | anuncios_nuevos_locales | 21.0 |
 | marcas_distintas | 50.0 |
-| precio_medio_usd | 28201.68 |
-| precio_mediano_usd | 21000.0 |
+| precio_medio_usd | 28348.95 |
+| precio_mediano_usd | 21500.0 |
 | anio_mediano | 2020.0 |
 | km_medianos | 32569.0 |
 | antiguedad_media | 8.1 |
@@ -24,19 +24,19 @@ Página de referencia generada desde los CSV del pipeline. Si cambia el análisi
 |---|---|---|---|---|
 | importacion | usado | 691 | 26000.0 | 27046.22 |
 | local | nuevo | 21 | 24623.66 | 24729.59 |
-| local | usado | 1465 | 21000.0 | 28201.68 |
+| local | usado | 1475 | 21500.0 | 28348.95 |
 
 ## Coeficientes del modelo
 
 | termino | coeficiente | p_valor | intervalo_bajo | intervalo_alto |
 |---|---|---|---|---|
-| Intercept | 12.0884 | 0.0 | 10.263 | 13.9138 |
-| C(brand_tier)[T.economico] | -1.0208 | 0.1421 | -2.4141 | 0.3726 |
-| C(brand_tier)[T.medio] | -0.978 | 0.0941 | -2.1384 | 0.1825 |
-| C(brand_tier)[T.premium] | 0.1146 | 0.8753 | -1.39 | 1.6193 |
-| car_age | -0.0632 | 0.1504 | -0.1514 | 0.025 |
-| np.log1p(mileage_km) | -0.0333 | 0.4711 | -0.1278 | 0.0612 |
-| hp | -0.0036 | 0.1403 | -0.0085 | 0.0013 |
-| condition_score | -0.0254 | 0.8168 | -0.2508 | 0.2001 |
+| Intercept | 11.548 | 0.0 | 9.7232 | 13.3727 |
+| C(brand_tier)[T.economico] | -1.0725 | 0.1412 | -2.5298 | 0.3848 |
+| C(brand_tier)[T.medio] | -0.7637 | 0.1978 | -1.9564 | 0.429 |
+| C(brand_tier)[T.premium] | 0.6197 | 0.3957 | -0.8639 | 2.1033 |
+| car_age | -0.0819 | 0.0731 | -0.1721 | 0.0083 |
+| np.log1p(mileage_km) | -0.0462 | 0.3353 | -0.1435 | 0.0511 |
+| hp | -0.0007 | 0.7171 | -0.0049 | 0.0034 |
+| condition_score | -0.0392 | 0.7301 | -0.2718 | 0.1934 |
 
 El p_valor mínimo vigente es 0,165: ningún coeficiente es significativo con la base actual.

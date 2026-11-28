@@ -1,12 +1,12 @@
 # El precio de moverse en Cuba
 
-### Cuánto cuesta un carro en Cuba: <!-- kpi:autos_revolico -->982 autos, <!-- kpi:anuncios_totales -->2.177 anuncios y una serie oficial detrás
+### Cuánto cuesta un carro en Cuba: <!-- kpi:autos_revolico -->1.005 autos, <!-- kpi:anuncios_totales -->2.187 anuncios y una serie oficial detrás
 
 **Versión:** 23/11/2026 · Datos reales del mercado automotor cubano.
 
 En Cuba, moverse no se decide por un precio: se decide por cuánto costará mañana. Esta es la historia de un mercado donde el combustible cambia con la divisa, el ómnibus ya no llega como antes y el carro propio se volvió infraestructura doméstica.
 
-[Empieza por el principio](#1-el-punto-de-partida-moverse-en-cuba) · [Mira los números](outputs/tables/kpis.csv) · [Consulta los modelos](MODELOS_Y_FUNCIONES.md)
+[Empieza por el principio](#1-por-qué-moverse-en-cuba-cuesta-más-de-lo-que-parece) · [Mira los números](outputs/tables/kpis.csv) · [Consulta los modelos](MODELOS_Y_FUNCIONES.md)
 
 Datos y método: [informe técnico](../../INFORME_TECNICO.md) · [auditoría de fuentes](../auditoria-fuentes-2026-11-23.md) · [análisis de los anuarios](../fuentes-oficiales/ONEI/ANALISIS_DATO.md).
 
@@ -24,7 +24,7 @@ Durante décadas, esa fue la ecuación: esperar, adaptarse, llegar tarde.
 
 El ONEI lo pone en números: en 2025 se transportaron **781 millones de pasajeros**, un 59 % menos que en 2019. En ómnibus fueron 324 millones, un 71 % menos. Detrás de esa caída no hay una sola causa, sino una cadena de restricciones que cualquier familia reconoce.
 
-*Apoyo: [Cuadro 3](#cuadro-3-pasajeros-transportados).*
+*Apoyo: [Cuadro 3](apendice.md#cuadro-3).*
 
 Y cuando el ómnibus no llega, aparece el taxi. Hoy también aparecen los **triciclos eléctricos**, que se han vuelto una parte común del paisaje urbano.
 
@@ -72,13 +72,13 @@ Al lado de esas redes formales están los talleres independientes que sostienen 
 
 El auto es también un activo, y en Cuba suele tener dos vidas: la de quien lo compra para moverse y la de quien lo pone a trabajar. Algunos se suman al ecosistema y lo convierten en taxi —formal o informal— para tener una fuente de ingresos estable, ocupando el mismo lugar que antes tenían el taxi, el triciclo eléctrico y las gacelas en turnos de noche. Otros lo revenden, lo usan para cargar mercancías o lo mantienen como reserva de valor frente a una moneda que se mueve todos los días.
 
-Nuestra base reúne **<!-- kpi:autos_revolico -->982 autos únicos de Revolico** dentro de **<!-- kpi:anuncios_totales -->2.177 anuncios limpios**: <!-- kpi:anuncios_locales -->1.486 del mercado local y <!-- kpi:anuncios_importacion -->691 de importación. El precio mediano del usado local es de **<!-- kpi:precio_mediano_usd -->21.000 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.201,68 USD**; la antigüedad promedio es de **<!-- kpi:antiguedad_media -->8,1 años** y el kilometraje mediano, de **<!-- kpi:km_medianos -->32.569 km**.
+Nuestra base reúne **<!-- kpi:autos_revolico -->1.005 autos únicos de Revolico** dentro de **<!-- kpi:anuncios_totales -->2.187 anuncios limpios**: <!-- kpi:anuncios_locales -->1.496 del mercado local y <!-- kpi:anuncios_importacion -->691 de importación. El precio mediano del usado local es de **<!-- kpi:precio_mediano_usd -->21.500 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.348,95 USD**; la antigüedad promedio es de **<!-- kpi:antiguedad_media -->8,1 años** y el kilometraje mediano, de **<!-- kpi:km_medianos -->32.569 km**.
 
-Con **<!-- kpi:marcas_distintas -->50 marcas** y **<!-- kpi:grupos_benchmark -->114 grupos** de marca, modelo y año comparables, detectamos **<!-- kpi:infravalorados -->30 oportunidades infravaloradas** y **<!-- kpi:anomalias -->90 anomalías** entre precio y kilometraje. La depreciación ya no se presenta como una cifra única: al corregir el kilometraje, el modelo actual no encuentra una pendiente anual estadísticamente significativa. La edad ya no explica el precio por sí sola; importa de dónde viene el auto, en qué moneda se paga y en qué estado llega. Ese retorno depende también del precio de compra, de la documentación y de la regulación vigente —en particular del Decreto 163/2026—. Cuando el taxi sube con la hora y el combustible cambia con la divisa, el carro propio deja de ser solo un gasto: es una decisión sobre cómo se conserva —o se pierde— el valor.
+Con **<!-- kpi:marcas_distintas -->50 marcas** y **<!-- kpi:grupos_benchmark -->115 grupos** de marca, modelo y año comparables, detectamos **<!-- kpi:infravalorados -->30 oportunidades infravaloradas** y **<!-- kpi:anomalias -->92 anomalías** entre precio y kilometraje. La depreciación ya no se presenta como una cifra única: al corregir el kilometraje, el modelo actual no encuentra una pendiente anual estadísticamente significativa. La edad ya no explica el precio por sí sola; importa de dónde viene el auto, en qué moneda se paga y en qué estado llega. Ese retorno depende también del precio de compra, de la documentación y de la regulación vigente —en particular del Decreto 163/2026—. Cuando el taxi sube con la hora y el combustible cambia con la divisa, el carro propio deja de ser solo un gasto: es una decisión sobre cómo se conserva —o se pierde— el valor.
 
 El uso de herramientas de IA en la redacción y el análisis se declara en §69 del `INFORME_TECNICO.md`.
 
-*Apoyo: [Cuadro 1](#cuadro-1-kpis-del-mercado) y [Cuadro 2](#cuadro-2-mercado-local-e-importación).*
+*Apoyo: [Cuadro 1](apendice.md#cuadro-1) y [Cuadro 2](apendice.md#cuadro-2).*
 
 Estas cuatro preguntas tienen respuesta, pero estaban dispersas en anuncios, catálogos, resoluciones y conversaciones. Este proyecto nace para juntarlas.
 
@@ -90,13 +90,13 @@ Estas cuatro preguntas tienen respuesta, pero estaban dispersas en anuncios, cat
 
 Lo primero que uno debe saber es que el mercado está dividido en dos partes: la de los **marketplaces**, donde vende principalmente el particular o el pequeño comercial, y la de los **concesionarios y tiendas oficiales**, donde el precio lo fija la marca o el importador autorizado. Son dos mercados que conviven, se influyen y no siempre se parecen.
 
-Uno debe prepararse para una proporción incómoda: de unos miles de anuncios que parecen autos, solo unos pocos cientos son realmente autos en venta. En nuestro caso quedaron **<!-- kpi:autos_revolico -->982 autos** con datos suficientes frente a **<!-- kpi:anuncios_marketplaces -->2.232 anuncios** en los marketplaces especializados; en la última revisión aparecieron diez anuncios nuevos en iTENCEL. El resto son otros vehículos —motos, triciclos, utilitarios—, renta, servicios y piezas: ruido para quien busca un carro, pero parte de la historia del transporte cubano.
+Uno debe prepararse para una proporción incómoda: de unos miles de anuncios que parecen autos, solo unos pocos cientos son realmente autos en venta. En nuestro caso quedaron **<!-- kpi:autos_revolico -->1.005 autos** con datos suficientes frente a **<!-- kpi:anuncios_marketplaces -->2.232 anuncios** en los marketplaces especializados; en la última revisión aparecieron diez anuncios nuevos en iTENCEL. El resto son otros vehículos —motos, triciclos, utilitarios—, renta, servicios y piezas: ruido para quien busca un carro, pero parte de la historia del transporte cubano.
 
-Con esa muestra apareció el mercado. El precio mediano del usado local era de **<!-- kpi:precio_mediano_usd -->21.000 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.201,68 USD**; la antigüedad promedio de los anuncios era de **<!-- kpi:antiguedad_media -->8,1 años**, el kilometraje mediano de **<!-- kpi:km_medianos -->32.569 km**, y convivían **<!-- kpi:marcas_distintas -->50 marcas** en un parque donde los modelos recientes se cruzan con clásicos de décadas. El canal importado —<!-- kpi:anuncios_importacion -->691 anuncios— corre en paralelo, con una mediana de <!-- kpi:mediana_importacion -->26.000 USD. La dispersión también es parte del retrato: no hay un solo precio del “auto cubano”, sino muchos precios según marca, estado y documentación.
+Con esa muestra apareció el mercado. El precio mediano del usado local era de **<!-- kpi:precio_mediano_usd -->21.500 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.348,95 USD**; la antigüedad promedio de los anuncios era de **<!-- kpi:antiguedad_media -->8,1 años**, el kilometraje mediano de **<!-- kpi:km_medianos -->32.569 km**, y convivían **<!-- kpi:marcas_distintas -->50 marcas** en un parque donde los modelos recientes se cruzan con clásicos de décadas. El canal importado —<!-- kpi:anuncios_importacion -->691 anuncios— corre en paralelo, con una mediana de <!-- kpi:mediana_importacion -->26.000 USD. La dispersión también es parte del retrato: no hay un solo precio del “auto cubano”, sino muchos precios según marca, estado y documentación.
 
-El dato más fuerte ya no es una curva única, sino una división: el mercado local y el importado no se mueven igual. Con **<!-- kpi:grupos_benchmark -->114 grupos** de marca, modelo y año comparables y **<!-- kpi:infravalorados -->30 oportunidades infravaloradas**, la diferencia entre comprar bien y comprar mal puede medirse en miles de dólares.
+El dato más fuerte ya no es una curva única, sino una división: el mercado local y el importado no se mueven igual. Con **<!-- kpi:grupos_benchmark -->115 grupos** de marca, modelo y año comparables y **<!-- kpi:infravalorados -->30 oportunidades infravaloradas**, la diferencia entre comprar bien y comprar mal puede medirse en miles de dólares.
 
-*Apoyo: [Gráfico 1](#gráfico-1-distribución-de-precios) y [Gráfico 2](#gráfico-2-distribución-por-año).*
+*Apoyo: [Gráfico 1](apendice.md#grafico-1) y [Gráfico 2](apendice.md#grafico-2).*
 
 > *Encontramos un mercado pequeño, sí, pero con suficiente estructura para dejar de improvisar.*
 
@@ -112,7 +112,7 @@ Los autos de uso medio —los que trabajan, cargan y recorren la ciudad todos lo
 
 Esto cambia la decisión de compra. Quien mira solo el precio de entrada puede terminar pagando más al salir. En una primera lectura parecía que la marca funcionaba como un **seguro de valor**; con los datos corregidos, esa prima premium dejó de ser significativa y ya no podemos ponerle un número fijo. Lo que permanece es la dispersión: en un mercado donde la divisa se mueve todos los días, la diferencia termina sintiéndose en la reventa.
 
-*Apoyo: [Cuadro 5](#cuadro-5-modelo-de-depreciación) y [Gráfico 5](#gráfico-5-precio-vs-km).*
+*Apoyo: [Cuadro 5](apendice.md#cuadro-5) y [Gráfico 5](apendice.md#grafico-5).*
 
 ---
 
@@ -132,7 +132,7 @@ La app cubana **Circuitos Habana** sigue los mensajes públicos de la Empresa El
 ### Las expectativas
 La encuesta y las entrevistas muestran un deseo que la oferta no alcanza. Entre las 28 personas a las que les interesaría comprar, 14 prefieren el eléctrico; pero 16 de 18 no pagarían más de 4.000 USD por uno, y el eléctrico más barato del catálogo formal cuesta poco más de 10.000 USD. Kia y Hyundai son las marcas modernas más vistas —28 y 25 de 30 entrevistas— y no aparecen en ese catálogo. Las respuestas son agregadas y anónimas; el grupo documentado en `Data/repos-autos-referencias/ENCUESTAS_Y_ENTREVISTAS.md` que incluye nombres se usa solo como contexto interno y no se publica. El precio no solo refleja costos: también refleja lo que la gente espera y lo que todavía no puede conseguir.
 
-*Apoyo: [Cuadro 2](#cuadro-2-mercado-local-e-importación).*
+*Apoyo: [Cuadro 2](apendice.md#cuadro-2).*
 
 > Cruzar estas cuatro capas convierte un catálogo de anuncios en inteligencia de mercado.
 
@@ -150,7 +150,7 @@ Alrededor de ese mapa se ordenan las demás capas:
 
 El mapa no es un adorno: es la vista desde la que se decide dónde conviene comprar, vender o invertir.
 
-*Apoyo: [Cuadro 4](#cuadro-4-seguridad-vial).*
+*Apoyo: [Cuadro 4](apendice.md#cuadro-4).*
 
 ---
 
@@ -200,14 +200,14 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 
 | Métrica | Valor |
 |---|---:|
-| Anuncios limpios | <!-- kpi:anuncios_totales -->2.177 |
-| Locales | <!-- kpi:anuncios_locales -->1.486 |
+| Anuncios limpios | <!-- kpi:anuncios_totales -->2.187 |
+| Locales | <!-- kpi:anuncios_locales -->1.496 |
 | De importación | <!-- kpi:anuncios_importacion -->691 |
-| Usados locales | <!-- kpi:anuncios_usados_locales -->1.465 |
+| Usados locales | <!-- kpi:anuncios_usados_locales -->1.475 |
 | Nuevos locales | <!-- kpi:anuncios_nuevos_locales -->21 |
 | Marcas distintas | <!-- kpi:marcas_distintas -->50 |
-| Precio medio local | <!-- kpi:precio_medio_usd -->28.201,68 USD |
-| Precio mediano local | <!-- kpi:precio_mediano_usd -->21.000 USD |
+| Precio medio local | <!-- kpi:precio_medio_usd -->28.348,95 USD |
+| Precio mediano local | <!-- kpi:precio_mediano_usd -->21.500 USD |
 | Año mediano | <!-- kpi:anio_mediano -->2020 |
 | Kilometraje mediano | <!-- kpi:km_medianos -->32.569 km |
 | Antigüedad media | <!-- kpi:antiguedad_media -->8,1 años |
@@ -218,7 +218,7 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 |---|---|---:|---:|---:|
 | Importación | Usado | <!-- kpi:anuncios_importacion -->691 | <!-- kpi:mediana_importacion -->26.000 USD | <!-- kpi:media_importacion -->27.046,22 USD |
 | Local | Nuevo | 21 | 24.623,66 | 24.729,59 |
-| Local | Usado | <!-- kpi:anuncios_usados_locales -->1.465 | <!-- kpi:mediana_local -->21.000 USD | <!-- kpi:media_local_usada -->28.201,68 USD |
+| Local | Usado | <!-- kpi:anuncios_usados_locales -->1.475 | <!-- kpi:mediana_local -->21.500 USD | <!-- kpi:media_local_usada -->28.348,95 USD |
 
 ### Cuadro 3. Pasajeros transportados (ONEI, millones)
 
@@ -247,16 +247,16 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 
 | Término | Coeficiente | p_valor |
 |---|---:|---:|
-| Intercepto | <!-- kpi:coef_intercept -->12,0884 | <!-- kpi:p_intercept -->0,000 |
-| Económico | <!-- kpi:coef_tier_economico -->-1,0208 | <!-- kpi:p_tier_economico -->0,142 |
-| Medio | <!-- kpi:coef_tier_medio -->-0,9780 | <!-- kpi:p_tier_medio -->0,094 |
-| Premium | <!-- kpi:coef_tier_premium -->0,1146 | <!-- kpi:p_tier_premium -->0,875 |
-| Antigüedad | <!-- kpi:coef_car_age -->-0,0632 | <!-- kpi:p_car_age -->0,150 |
-| log(km) | <!-- kpi:coef_log_km -->-0,0333 | <!-- kpi:p_log_km -->0,471 |
-| Potencia | <!-- kpi:coef_hp -->-0,0036 | <!-- kpi:p_hp -->0,140 |
-| Condición | <!-- kpi:coef_condition -->-0,0254 | <!-- kpi:p_condition -->0,817 |
+| Intercepto | <!-- kpi:coef_intercept -->11,5480 | <!-- kpi:p_intercept -->0,000 |
+| Económico | <!-- kpi:coef_tier_economico -->-1,0725 | <!-- kpi:p_tier_economico -->0,141 |
+| Medio | <!-- kpi:coef_tier_medio -->-0,7637 | <!-- kpi:p_tier_medio -->0,198 |
+| Premium | <!-- kpi:coef_tier_premium -->0,6197 | <!-- kpi:p_tier_premium -->0,396 |
+| Antigüedad | <!-- kpi:coef_car_age -->-0,0819 | <!-- kpi:p_car_age -->0,073 |
+| log(km) | <!-- kpi:coef_log_km -->-0,0462 | <!-- kpi:p_log_km -->0,335 |
+| Potencia | <!-- kpi:coef_hp -->-0,0007 | <!-- kpi:p_hp -->0,717 |
+| Condición | <!-- kpi:coef_condition -->-0,0392 | <!-- kpi:p_condition -->0,730 |
 
-Ningún coeficiente resulta estadísticamente significativo con la base actual. Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->28 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->587 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
+Ningún coeficiente resulta estadísticamente significativo con la base actual. Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->30 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->590 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
 
 ### Gráficos
 

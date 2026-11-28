@@ -10,14 +10,14 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 
 | Métrica | Valor |
 |---|---:|
-| Anuncios limpios | <!-- kpi:anuncios_totales -->2.177 |
-| Locales | <!-- kpi:anuncios_locales -->1.486 |
+| Anuncios limpios | <!-- kpi:anuncios_totales -->2.187 |
+| Locales | <!-- kpi:anuncios_locales -->1.496 |
 | De importación | <!-- kpi:anuncios_importacion -->691 |
-| Usados locales | <!-- kpi:anuncios_usados_locales -->1.465 |
+| Usados locales | <!-- kpi:anuncios_usados_locales -->1.475 |
 | Nuevos locales | <!-- kpi:anuncios_nuevos_locales -->21 |
 | Marcas distintas | <!-- kpi:marcas_distintas -->50 |
-| Precio medio local | <!-- kpi:precio_medio_usd -->28.201,68 USD |
-| Precio mediano local | <!-- kpi:precio_mediano_usd -->21.000 USD |
+| Precio medio local | <!-- kpi:precio_medio_usd -->28.348,95 USD |
+| Precio mediano local | <!-- kpi:precio_mediano_usd -->21.500 USD |
 | Año mediano | <!-- kpi:anio_mediano -->2020 |
 | Kilometraje mediano | <!-- kpi:km_medianos -->32.569 km |
 | Antigüedad media | <!-- kpi:antiguedad_media -->8,1 años |
@@ -30,7 +30,7 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 |---|---|---:|---:|---:|
 | Importación | Usado | <!-- kpi:anuncios_importacion -->691 | <!-- kpi:mediana_importacion -->26.000 USD | <!-- kpi:media_importacion -->27.046,22 USD |
 | Local | Nuevo | 21 | 24.623,66 | 24.729,59 |
-| Local | Usado | <!-- kpi:anuncios_usados_locales -->1.465 | <!-- kpi:mediana_local -->21.000 USD | <!-- kpi:media_local_usada -->28.201,68 USD |
+| Local | Usado | <!-- kpi:anuncios_usados_locales -->1.475 | <!-- kpi:mediana_local -->21.500 USD | <!-- kpi:media_local_usada -->28.348,95 USD |
 
 <a id="cuadro-3"></a>
 
@@ -65,16 +65,16 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 
 | Término | Coeficiente | p_valor |
 |---|---:|---:|
-| Intercepto | <!-- kpi:coef_intercept -->12,0884 | <!-- kpi:p_intercept -->0,000 |
-| Económico | <!-- kpi:coef_tier_economico -->-1,0208 | <!-- kpi:p_tier_economico -->0,142 |
-| Medio | <!-- kpi:coef_tier_medio -->-0,9780 | <!-- kpi:p_tier_medio -->0,094 |
-| Premium | <!-- kpi:coef_tier_premium -->0,1146 | <!-- kpi:p_tier_premium -->0,875 |
-| Antigüedad | <!-- kpi:coef_car_age -->-0,0632 | <!-- kpi:p_car_age -->0,150 |
-| log(km) | <!-- kpi:coef_log_km -->-0,0333 | <!-- kpi:p_log_km -->0,471 |
-| Potencia | <!-- kpi:coef_hp -->-0,0036 | <!-- kpi:p_hp -->0,140 |
-| Condición | <!-- kpi:coef_condition -->-0,0254 | <!-- kpi:p_condition -->0,817 |
+| Intercepto | <!-- kpi:coef_intercept -->11,5480 | <!-- kpi:p_intercept -->0,000 |
+| Económico | <!-- kpi:coef_tier_economico -->-1,0725 | <!-- kpi:p_tier_economico -->0,141 |
+| Medio | <!-- kpi:coef_tier_medio -->-0,7637 | <!-- kpi:p_tier_medio -->0,198 |
+| Premium | <!-- kpi:coef_tier_premium -->0,6197 | <!-- kpi:p_tier_premium -->0,396 |
+| Antigüedad | <!-- kpi:coef_car_age -->-0,0819 | <!-- kpi:p_car_age -->0,073 |
+| log(km) | <!-- kpi:coef_log_km -->-0,0462 | <!-- kpi:p_log_km -->0,335 |
+| Potencia | <!-- kpi:coef_hp -->-0,0007 | <!-- kpi:p_hp -->0,717 |
+| Condición | <!-- kpi:coef_condition -->-0,0392 | <!-- kpi:p_condition -->0,730 |
 
-Ningún coeficiente resulta estadísticamente significativo con la base actual. Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->28 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->587 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
+Ningún coeficiente resulta estadísticamente significativo con la base actual. Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->30 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->590 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
 
 ### Gráficos
 
