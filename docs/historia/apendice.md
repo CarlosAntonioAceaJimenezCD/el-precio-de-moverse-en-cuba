@@ -10,13 +10,13 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 
 | Métrica | Valor |
 |---|---:|
-| Anuncios limpios | <!-- kpi:anuncios_totales -->2.174 |
-| Locales | <!-- kpi:anuncios_locales -->1.483 |
+| Anuncios limpios | <!-- kpi:anuncios_totales -->2.177 |
+| Locales | <!-- kpi:anuncios_locales -->1.486 |
 | De importación | <!-- kpi:anuncios_importacion -->691 |
-| Usados locales | <!-- kpi:anuncios_usados_locales -->1.462 |
+| Usados locales | <!-- kpi:anuncios_usados_locales -->1.465 |
 | Nuevos locales | <!-- kpi:anuncios_nuevos_locales -->21 |
 | Marcas distintas | <!-- kpi:marcas_distintas -->50 |
-| Precio medio local | <!-- kpi:precio_medio_usd -->28.201,06 USD |
+| Precio medio local | <!-- kpi:precio_medio_usd -->28.201,68 USD |
 | Precio mediano local | <!-- kpi:precio_mediano_usd -->21.000 USD |
 | Año mediano | <!-- kpi:anio_mediano -->2020 |
 | Kilometraje mediano | <!-- kpi:km_medianos -->32.569 km |
@@ -30,7 +30,7 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 |---|---|---:|---:|---:|
 | Importación | Usado | <!-- kpi:anuncios_importacion -->691 | <!-- kpi:mediana_importacion -->26.000 USD | <!-- kpi:media_importacion -->27.046,22 USD |
 | Local | Nuevo | 21 | 24.623,66 | 24.729,59 |
-| Local | Usado | <!-- kpi:anuncios_usados_locales -->1.462 | <!-- kpi:mediana_local -->21.000 USD | <!-- kpi:media_local_usada -->28.201,06 USD |
+| Local | Usado | <!-- kpi:anuncios_usados_locales -->1.465 | <!-- kpi:mediana_local -->21.000 USD | <!-- kpi:media_local_usada -->28.201,68 USD |
 
 <a id="cuadro-3"></a>
 
@@ -74,7 +74,7 @@ Estos apoyos se insertan aquí para que la narrativa no se detenga. Cada cuadro 
 | Potencia | <!-- kpi:coef_hp -->-0,0036 | <!-- kpi:p_hp -->0,140 |
 | Condición | <!-- kpi:coef_condition -->-0,0254 | <!-- kpi:p_condition -->0,817 |
 
-Ningún coeficiente resulta estadísticamente significativo con la base actual. Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->28 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->586 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
+Ningún coeficiente resulta estadísticamente significativo con la base actual. Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->28 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->587 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
 
 ### Gráficos
 

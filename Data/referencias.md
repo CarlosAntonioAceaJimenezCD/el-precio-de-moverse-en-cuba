@@ -80,7 +80,7 @@ referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 [37] Etro, F.. *Product Selection in Online Marketplaces*. Journal of Economics & Management Strategy (2020). https://doi.org/10.1111/jems.12428. Citada en el informe: no.
 
 [38] Quariguasi Frota Neto, J.; Bloemhof-Ruwaard, J. M.; Corbett, C. J.. *Market prices of remanufactured, used and new items: Evidence from eBay*. International Journal of Production Economics (2015). https://doi.org/10.1016/j.ijpe.2015.02.006. Citada en el informe: no. Resumen no indexado en OpenAlex; discrepancia de año documentada: 2015 en OpenAlex, 2016 en Crossref (published-print).
-[39] Department for Transport / DVLA. Vehicle statistics. GOV.UK. https://www.gov.uk/government/organisations/department-for-transport. **(metadata incomplete: URL profunda no confirmada)**. Citada en el informe: sí (§70 y §71.14).
+[39] Department for Transport / DVLA. Vehicle statistics. GOV.UK. https://www.gov.uk/government/organisations/department-for-transport. **(metadata incomplete: URL profunda no confirmada)**. Citada en el informe: sí (§70 y §71.7).
 
 [40] ANFAC. Informes del sector automotriz español. https://anfac.com/. Citada en el informe: sí (fuente institucional en §70).
 

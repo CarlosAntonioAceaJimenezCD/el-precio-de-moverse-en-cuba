@@ -1,13 +1,13 @@
 {
-  "generado_utc": "2026-11-28T10:26:07.718497+00:00",
-  "commit": "6c6aa6c02c461832f20c327c3f97eaf27eb10b14",
+  "generado_utc": "2026-11-28T15:09:30.709778+00:00",
+  "commit": "e694d8135f96a17024e7059b7cb136e1874cdba3",
   "python": "3.14",
   "config_sha256": "e688acdff4a87852fb6d5a894eed1bda65f4ba654614f7acc8476c149b11b514",
   "fuentes": {
     "listings_clean": {
       "ruta": "Data/analisis_rentabilidad/data/listings_clean.parquet",
-      "sha256": "46282813e00852f7e6d48046cffa0a32be78957425944e9dc39047ebc73f5449",
-      "bytes": 1226698
+      "sha256": "cace5e3ee1aa91fc573c2295dba91c4b8c1dfe0183e62e359779700c2e65ed99",
+      "bytes": 1234936
     },
     "revolico_chunks": {
       "ruta": "Data/Revolico/chunks/MANIFEST.json",
@@ -16,12 +16,12 @@
     },
     "kpis": {
       "ruta": "Data/analisis_rentabilidad/outputs/tables/kpis.csv",
-      "sha256": "726df1be86af5559e8f9e4ae497b9aed64e30a695bcbf88c21e731b4aa9fc198",
+      "sha256": "24c56096d5e467d49ac6daa5de53f2a9f1538719d66a75a16f3db7ffc81049d7",
       "bytes": 285
     },
     "benchmark": {
       "ruta": "Data/analisis_rentabilidad/outputs/tables/benchmark.csv",
-      "sha256": "606823110161511a68f8acb1041fad553cd37775cba6337d903137ff26783a54",
+      "sha256": "ec113ada3bc494f431be79e37c16e080c0928f629cb7d01a037417715cb93047",
       "bytes": 5323
     }
   }

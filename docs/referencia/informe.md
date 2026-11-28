@@ -20,6 +20,13 @@
 
 **Hipótesis falsable (H1):** «los precios de los tres tiers de marca en el mercado local provienen de la misma distribución». Es un contraste no ajustado: antigüedad y kilometraje se examinan por separado en el modelo hedónico. Se usa Kruskal-Wallis; se rechaza con p < 0,001 en la corrida vigente.
 
+## Contribuciones
+
+1. **Base compacta reproducible:** Parquet particionado y manifiesto SHA-256.
+2. **Panel interactivo:** HTML autocontenido sin CDN.
+3. **Pipeline desatendido:** timers con bloqueo, estado atómico y salud.
+4. **Expediente de auditoría:** informe narrativo, forense y artefactos de fase.
+
 ## 1. Objetivo
 
 El proyecto se llama **El precio de moverse en Cuba**. Su objetivo actual es realizar un **análisis del mercado automotor cubano**: caracterizar estructura, precios, oferta, segmentos, tendencias, asequibilidad y condiciones de rentabilidad. La definición de un producto interactivo que recomiende la compra más rentable según las preocupaciones del usuario queda diferida a una especialización posterior. El análisis se apoya en dos pilares: la base de datos del mercado cubano y un pipeline de scraping reutilizable que se actualiza para adaptarse al momento en que se revise.
@@ -911,7 +918,7 @@ A petición del usuario, el objetivo inmediato deja de ser la recomendación int
 
 Se creó `Auxiliares/herramientas/analisis_mercado.py`, que genera en `Data/analisis/`: `resumen_general.csv`, `precios_por_marca.csv`, `precios_por_municipio.csv`, `precios_por_anio.csv`, `outliers.csv`, `cobertura.csv`, `informe_descriptivo.md` y `dashboard.html`.
 
-Resultados sobre 323 autos: 248 precios USD válidos (≥500 USD); 74 precios <500 USD marcados como inválidos y 1 en CUP excluidos. Precio mediano **22.000 USD**, media 24.416,59 USD, IQR 11.375–35.000 USD, rango 600–95.000 USD. Marca más frecuente: Hyundai (n=75); municipio con más oferta: Playa (n=53). Cobertura de campos derivados: marca 68,4 %, año 63,5 %, km 6,2 % (heurísticos, extraídos solo de título/descripción). Detectados 5 outliers por IQR.
+Resultados sobre 323 autos: 248 precios USD válidos (≥500 USD); 74 precios <500 USD marcados como inválidos y 1 en CUP excluidos. Precio mediano **22.000 USD**, media 24.416,59 USD, IQR 11.375–35.000 USD, rango 600–95.000 USD. Marca más frecuente: Hyundai (n=55); municipio con más oferta: Playa (n=46). Cobertura de campos derivados: marca 68,4 %, año 63,5 %, km 6,2 % (heurísticos, extraídos solo de título/descripción). Detectados 5 outliers por IQR.
 
 **EN.** Initial descriptive analysis: 323 cars, 248 valid USD prices, median 22,000 USD, IQR 11,375–35,000, Hyundai and Playa leading, 5 IQR outliers. Derived year/km fields remain partial and heuristic.
 
@@ -977,7 +984,7 @@ Corrida final (50 páginas): **152 mensajes**, **54 anuncios de autos** del cana
 
 ## 29. Base de datos de Telegram (17/11/2026)
 
-Se creó `Auxiliares/herramientas/telegram_db.py` con `Data/integraciones/telegram/telegram.sqlite` y tres tablas: `canales`, `anuncios` y `estado`. Ambos scripts escriben en ella **mientras corren**: `descubrir_canales_telegram.py` guarda cada canal validado y `scraper_telegram_publico.py` guarda cada anuncio de auto.
+Se creó `Auxiliares/herramientas/telegram_db.py` con `Data/integraciones/telegram/telegram.sqlite` —hoy un puntero LFS de 131 bytes, no reconstruido en este checkout— y tres tablas: `canales`, `anuncios` y `estado`. Ambos scripts escriben en ella **mientras corren**: `descubrir_canales_telegram.py` guarda cada canal validado y `scraper_telegram_publico.py` guarda cada anuncio de auto.
 
 Backfill inicial completado:
 
@@ -1223,7 +1230,7 @@ Fuentes: Cubadebate (07/02/2026), Directorio Cubano (12 y 15/05/2026), CubaTrám
 Se reescribieron los dos párrafos restantes de la sección 2 con el mismo nivel de detalle que el apartado del combustible:
 
 - **¿Quién lo mantiene?**: incorpora los **22 talleres** y **25 concesionarios** geolocalizados, las redes formales (BDC One, Dongfeng, ATR, SASA) y los talleres independientes (CarFix, Taller Calle 8, Taller VÉLO, Trisolinera Habana, Tecni-Motos, Taller Manolito), además del costo de inmovilización por piezas importadas.
-- **¿Qué devuelve la inversión?**: incorpora el uso del vehículo como **taxi formal o informal** para ingresos estables, en continuidad con taxis, triciclos y gacelas; la depreciación de **−5,43 % anual** obtenida en la primera corrida (p < 0,001; §34), cifra que la corrida vigente ya no sostiene, junto con las primas premium de **+21 %**, los descuentos del **−22 %** para tier medio, **30 infravalorados**, **<!-- kpi:anomalias -->89 anomalías** y el marco del **Decreto 163/2026**; las primas y descuentos citados pertenecen a la primera corrida y la vigente no los sostiene.
+- **¿Qué devuelve la inversión?**: incorpora el uso del vehículo como **taxi formal o informal** para ingresos estables, en continuidad con taxis, triciclos y gacelas; la depreciación de **−5,43 % anual** obtenida en la primera corrida (p < 0,001; §34), cifra que la corrida vigente ya no sostiene, junto con las primas premium de **+21 %**, los descuentos del **−22 %** para tier medio, **30 infravalorados**, **<!-- kpi:anomalias -->90 anomalías** y el marco del **Decreto 163/2026**; las primas y descuentos citados pertenecen a la primera corrida y la vigente no los sostiene.
 
 **EN.** Rewrote the maintenance and ROI storytelling sections with mapped workshops/dealerships, immobilization costs, taxi-income use, depreciation metrics and the 2026 regulatory framework.
 
@@ -1231,7 +1238,7 @@ Se reescribieron los dos párrafos restantes de la sección 2 con el mismo nivel
 
 ## 45. Reescritura de la sección 3 del storytelling (18/11/2026)
 
-Se transformó la sección **Lo que encontramos** de una tabla de datos en una narrativa de hallazgos (cifras de la corrida del 18/11/2026, posteriores a las que se recogen en §59): la proporción de anuncios que resisten el filtro de auto real, la mediana de 23.000 USD, la antigüedad media de 6,3 años, las 34 marcas, la depreciación de −5,43 % anual, los 27 grupos comparables y las 30 oportunidades infravaloradas. El cierre deja la idea central: un mercado pequeño pero con estructura suficiente para dejar de improvisar.
+Se transformó la sección **Lo que encontramos** de una tabla de datos en una narrativa de hallazgos (cifras de la corrida del 18/11/2026, anteriores a la corrida vigente de §59): la proporción de anuncios que resisten el filtro de auto real, la mediana de 23.000 USD, la antigüedad media de 6,3 años, las 34 marcas, la depreciación de −5,43 % anual, los 27 grupos comparables y las 30 oportunidades infravaloradas. El cierre deja la idea central: un mercado pequeño pero con estructura suficiente para dejar de improvisar.
 
 **EN.** Rewrote the findings section of the storytelling as a narrative: signal-to-noise ratio, median price, fleet age, brands, depreciation curve and undervalued opportunities.
 
@@ -1396,11 +1403,11 @@ La BD pasó de 951 a **961 anuncios** (961 URLs únicas, `integrity_check=ok`). 
 
 ## 59. Storytelling alineado con los datos finales (23/11/2026)
 
-Se actualizó `PRESENTACION_STORYTELLING.md` con la narrativa vigente, conservando la voz y la estructura originales. El relato ahora usa **<!-- kpi:autos_revolico -->974 autos únicos**, **<!-- kpi:anuncios_totales -->2.174 anuncios limpios** (<!-- kpi:anuncios_locales -->1.483 locales y <!-- kpi:anuncios_importacion -->691 de importación), mediana local de **<!-- kpi:precio_mediano_usd -->21.000 USD**, kilometraje mediano de **<!-- kpi:km_medianos -->32.569 km**, <!-- kpi:marcas_distintas -->50 marcas, <!-- kpi:grupos_benchmark -->114 grupos comparables y <!-- kpi:anomalias -->89 anomalías (corrida vigente del 27/11/2026; los valores se actualizan solos en `outputs/tables/kpis.csv`). La caída del transporte de pasajeros según el ONEI y los diez anuncios nuevos de iTENCEL entraron en la historia sin convertirla en una explicación técnica.
+Se actualizó `PRESENTACION_STORYTELLING.md` con la narrativa vigente, conservando la voz y la estructura originales. El relato ahora usa **<!-- kpi:autos_revolico -->979 autos únicos**, **<!-- kpi:anuncios_totales -->2.177 anuncios limpios** (<!-- kpi:anuncios_locales -->1.486 locales y <!-- kpi:anuncios_importacion -->691 de importación), mediana local de **<!-- kpi:precio_mediano_usd -->21.000 USD**, kilometraje mediano de **<!-- kpi:km_medianos -->32.569 km**, <!-- kpi:marcas_distintas -->50 marcas, <!-- kpi:grupos_benchmark -->114 grupos comparables y <!-- kpi:anomalias -->90 anomalías (corrida vigente del 27/11/2026; los valores se actualizan solos en `outputs/tables/kpis.csv`). La caída del transporte de pasajeros según el ONEI y los diez anuncios nuevos de iTENCEL entraron en la historia sin convertirla en una explicación técnica.
 
-La depreciación se reformuló con honestidad: el modelo actual no encuentra una pendiente anual significativa tras corregir el kilometraje, y la prima premium dejó de afirmarse como cifra. El modelo completo (con `hp`), frente al modelo principal sin ese término, dispone de **<!-- kpi:modelo_n_completo -->28 observaciones completas** de <!-- kpi:modelo_candidatas -->993 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,274; p del F = <!-- kpi:modelo_pf_completo -->0,411), límite que se registra explícitamente en `MODELOS_Y_FUNCIONES.md`. Se aplicaron las skills de marketing y SEO para cifras concretas y enlaces internos, y las de voz propia y edición quirúrgica para preservar el estilo del autor. Se añadió además un **apéndice visual** con cinco cuadros y seis gráficos reales; el texto solo deja referencias discretas entre paréntesis, de modo que las tablas y figuras puedan insertarse sin romper la narrativa.
+La depreciación se reformuló con honestidad: el modelo actual no encuentra una pendiente anual significativa tras corregir el kilometraje, y la prima premium dejó de afirmarse como cifra. El modelo completo (con `hp`), frente al modelo principal sin ese término, dispone de **<!-- kpi:modelo_n_completo -->28 observaciones completas** de <!-- kpi:modelo_candidatas -->995 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,274; p del F = <!-- kpi:modelo_pf_completo -->0,411), límite que se registra explícitamente en `MODELOS_Y_FUNCIONES.md`. Se aplicaron las skills de marketing y SEO para cifras concretas y enlaces internos, y las de voz propia y edición quirúrgica para preservar el estilo del autor. Se añadió además un **apéndice visual** con cinco cuadros y seis gráficos reales; el texto solo deja referencias discretas entre paréntesis, de modo que las tablas y figuras puedan insertarse sin romper la narrativa.
 
-**EN.** Updated the storytelling to the final dataset while preserving the author's voice: <!-- kpi:autos_revolico -->974 unique cars, <!-- kpi:anuncios_totales -->2.174 clean listings, <!-- kpi:precio_mediano_usd -->21.000 USD median and a statistically honest depreciation narrative.
+**EN.** Updated the storytelling to the final dataset while preserving the author's voice: <!-- kpi:autos_revolico -->979 unique cars, <!-- kpi:anuncios_totales -->2.177 clean listings, <!-- kpi:precio_mediano_usd -->21.000 USD median and a statistically honest depreciation narrative.
 
 ---
 
@@ -1494,9 +1501,9 @@ La API de GitHub reporta **205.002 KB (0,20 GB)** para el historial normal; los 
 
 ## 70. Referencias verificadas / Verified references
 
-**ES.** Referencias citadas y verificadas externamente durante la auditoría: Akerlof (1970), *The Market for "Lemons"* (identidad y DOI 10.2307/1879431 verificados en OpenAlex/Crossref; solo el resumen indexado está incompleto, de ahí su flag `(metadata incomplete: resumen)`); UK Department for Transport / DVLA, estadísticas de vehículos (GOV.UK); ANFAC, informes del sector automotriz español (sitio oficial); AEADE, estadísticas de matriculaciones (sitio oficial). Las fuentes restantes figuran con estado `(metadata incomplete)` en `reviews/informe-tecnico-2026-11-27.e2-literature.md` y no se presentan como referencias verificadas. La convención numerada de 41 referencias y su estado de verificación están en `Data/referencias.md`; la correspondencia entre afirmación y fuente se documenta en el expediente forense.
+**ES.** Referencias citadas y verificadas externamente durante la auditoría: Akerlof (1970), *The Market for "Lemons"* (identidad y DOI 10.2307/1879431 verificados; el flag `(metadata incomplete: resumen)` se refiere solo al resumen, no a la obra); UK Department for Transport / DVLA, estadísticas de vehículos (GOV.UK); ANFAC, informes del sector automotriz español (sitio oficial); AEADE, estadísticas de matriculaciones (sitio oficial). Las fuentes restantes figuran con estado `(metadata incomplete)` en `reviews/informe-tecnico-2026-11-27.e2-literature.md` y no se presentan como referencias verificadas. La convención numerada de 41 referencias y su estado de verificación están en `Data/referencias.md`; la correspondencia entre afirmación y fuente se documenta en el expediente forense.
 
-**EN.** Externally verified references cited during the audit: Akerlof (1970), *The Market for "Lemons"* (identity and DOI 10.2307/1879431 verified in OpenAlex/Crossref; only the indexed abstract is incomplete, hence `(metadata incomplete: abstract)`); UK Department for Transport / DVLA vehicle statistics (GOV.UK); ANFAC Spanish automotive reports (official site); AEADE registration statistics (official site). Remaining sources are marked `(metadata incomplete)` in `reviews/informe-tecnico-2026-11-27.e2-literature.md` and are not presented as verified references. A numbered list of 41 references and their verification status is available in `Data/referencias.md`; claim-to-source correspondence is documented in the forensic assembly.
+**EN.** Externally verified references cited during the audit: Akerlof (1970), *The Market for "Lemons"* (identity and DOI 10.2307/1879431 verified; the `(metadata incomplete: abstract)` flag refers only to the abstract, not to the work); UK Department for Transport / DVLA vehicle statistics (GOV.UK); ANFAC Spanish automotive reports (official site); AEADE registration statistics (official site). Remaining sources are marked `(metadata incomplete)` in `reviews/informe-tecnico-2026-11-27.e2-literature.md` and are not presented as verified references. A numbered list of 41 references and their verification status is available in `Data/referencias.md`; claim-to-source correspondence is documented in the forensic assembly.
 
 ---
 
@@ -1508,24 +1515,24 @@ La API de GitHub reporta **205.002 KB (0,20 GB)** para el historial normal; los 
 
 | Base / Baseline | Descripción | Métrica observada |
 |---|---|---|
-| Mediana global ( ingenua ) | Predice la mediana de los usados locales | MAE <!-- kpi:mae_mediana_global -->18.188,34 USD sobre <!-- kpi:n_mediana_global -->1.462 anuncios |
-| Mediana por marca | Predice la mediana de cada marca | MAE <!-- kpi:mae_mediana_por_marca -->16.603,28 USD sobre <!-- kpi:n_mediana_por_marca -->1.462 anuncios |
-| Egyptian-Used-Cars | Referencia de ingeniería del campo: 23.500 anuncios y series mensuales | Contraste cualitativo de cobertura y frescura |
+| Mediana global ( ingenua ) | Predice la mediana de los usados locales | MAE <!-- kpi:mae_mediana_global -->18.166,45 USD sobre <!-- kpi:n_mediana_global -->1.465 anuncios |
+| Mediana por marca | Predice la mediana de cada marca | MAE <!-- kpi:mae_mediana_por_marca -->16.584,64 USD sobre <!-- kpi:n_mediana_por_marca -->1.465 anuncios |
+| Egyptian-Used-Cars | Referencia de ingeniería del campo: 23.500 anuncios y series mensuales | Contraste cualitativo: su esquema no es compatible con la muestra local, por lo que no se calcula MAE propio |
 
-Las <!-- kpi:modelo_candidatas -->993 candidatas y las 8 fuentes se registran en `Data/analisis_rentabilidad/config.py`, `scripts/01_ingest.py` y `outputs/tables/kpis_canal.csv`; los MAE se calculan en `scripts/03b_baselines.py` y se publican en `outputs/tables/baselines.csv`.
-| Modelo principal propio | OLS de log-precio con antigüedad, km, condición y tier | R² <!-- kpi:modelo_r2_principal -->0,101 sobre <!-- kpi:modelo_n_principal -->586 observaciones |
+Las <!-- kpi:modelo_candidatas -->995 candidatas y las 8 fuentes se registran en `Data/analisis_rentabilidad/config.py`, `scripts/01_ingest.py` y `outputs/tables/modelo_muestra.csv`; los MAE se calculan en `scripts/03b_baselines.py` y se publican en `outputs/tables/baselines.csv`.
+| Modelo principal propio | OLS de log-precio con antigüedad, km, condición y tier | R² <!-- kpi:modelo_r2_principal -->0,101 sobre <!-- kpi:modelo_n_principal -->587 observaciones |
 
-**EN.** Baseline 1 is the naive global median (MAE <!-- kpi:mae_mediana_global -->18.188,34 USD on <!-- kpi:n_mediana_global -->1.462 listings); baseline 1b is the brand median (MAE <!-- kpi:mae_mediana_por_marca -->16.603,28 USD); baseline 2 is the Egyptian-Used-Cars engineering reference (23,500 listings, monthly series); the local principal model is reported alongside both.
+**EN.** Baseline 1 is the naive global median (MAE <!-- kpi:mae_mediana_global -->18.166,45 USD on <!-- kpi:n_mediana_global -->1.465 listings); baseline 1b is the brand median (MAE <!-- kpi:mae_mediana_por_marca -->16.584,64 USD); baseline 2 is the Egyptian-Used-Cars engineering reference (23,500 listings, monthly series); the local principal model is reported alongside both.
 
 ### 71.2 Ablación explícita / Explicit ablation
 
-`modelo_muestra.csv` documenta la ablación del término `hp`: al retirarlo, la muestra pasa de <!-- kpi:modelo_n_completo -->28 a <!-- kpi:modelo_n_principal -->586 observaciones de <!-- kpi:modelo_candidatas -->993 candidatas y el R² baja de 0,274 a 0,101. El cambio de especificación y el cambio de muestra se informan juntos. La pendiente positiva de antigüedad en el modelo principal se atribuye a la selección de anuncios con kilometraje declarado y no se interpreta como una tasa de depreciación.
+`modelo_muestra.csv` documenta la ablación del término `hp`: al retirarlo, la muestra pasa de <!-- kpi:modelo_n_completo -->28 a <!-- kpi:modelo_n_principal -->587 observaciones de <!-- kpi:modelo_candidatas -->995 candidatas y el R² baja de 0,274 a 0,101. El cambio de especificación y el cambio de muestra se informan juntos. La pendiente positiva de antigüedad en el modelo principal se atribuye a la selección de anuncios con kilometraje declarado y no se interpreta como una tasa de depreciación.
 
-**EN.** Removing `hp` changes the sample from 28 to 584 observations and R² from 0.274 to 0.101; both changes are reported together. The positive age slope in the principal model is attributed to selection into the mileage-reported subsample, not to a depreciation rate.
+**EN.** Removing `hp` changes the sample from <!-- kpi:modelo_n_completo -->28 to <!-- kpi:modelo_n_principal -->587 observations and R² from 0.274 to 0.101; both changes are reported together. The positive age slope in the principal model is attributed to selection into the mileage-reported subsample, not to a depreciation rate.
 
 ### 71.3 Pruebas y tamaño muestral / Tests and sample size
 
-No hay diseño pareado: los anuncios son observaciones independientes, por lo que no se aplican Wilcoxon de pares ni t de diferencias; se usan Kruskal-Wallis y Welch para grupos independientes. El tamaño se mide en anuncios (<!-- kpi:modelo_candidatas -->993 candidatas de 8 marketplaces), no en ensayos experimentales. El contraste central se cuantifica con H = 44,313 y un intervalo bootstrap de la diferencia de medianas premium−económico de <!-- kpi:ci_bajo -->10.000 a <!-- kpi:ci_alto -->29.500 USD (`comparaciones.csv`, 2.000 réplicas).
+No hay diseño pareado: los anuncios son observaciones independientes, por lo que no se aplican Wilcoxon de pares ni t de diferencias; se usan Kruskal-Wallis y Welch para grupos independientes. El tamaño se mide en anuncios (<!-- kpi:modelo_candidatas -->995 candidatas de 8 marketplaces), no en ensayos experimentales. El contraste incluye la categoría `desconocido` (248 anuncios); el mismo cálculo excluyéndola se reporta en el modelo hedónico. Se cuantifica con H = 44,313 y un intervalo bootstrap de la diferencia de medianas premium−económico de <!-- kpi:ci_bajo -->10.000 a <!-- kpi:ci_alto -->29.500 USD (`comparaciones.csv`, 2.000 réplicas).
 
 **EN.** There is no paired design: listings are independent, so Kruskal-Wallis and Welch are used. Sample size is measured in listings, not trials; an operationalised SOTA baseline is still missing.
 
@@ -1547,9 +1554,9 @@ La semilla `SEED = 20261127` está declarada en `run_all.py` y se propaga a cada
 
 ### 71.6 Posicionamiento frente a trabajos cercanos / Positioning against prior work
 
-Gegić y otros [14] predicen precios con aprendizaje automático sobre catálogos estructurados; aquí las variables se extraen de anuncios en lenguaje libre, así que el aporte es de procedencia y normalización, no de algoritmo. Muça, Bani y Alla [26] integran datos públicos albaneses por scraping; en este trabajo el énfasis está en la conversión con TRMI fechada y en auditar la procedencia. Du y otros [9] modelan depreciación no lineal y heterogeneidad de marca con evaluación fuera de muestra; este informe no estima una tasa anual y reporta la pérdida de muestra como hallazgo. Vidal Alejandro y otros [29] estudian el mercado informal de divisas en Cuba; aquí esa tasa es una convención de conversión fechada, no el objeto de estudio.
+Priestley [23], Hohensinner [24] y Wenger [25] son los antecedentes directos del diferenciador de procedencia y calidad, citados aquí como marco sin discusión de resultados; Hulten [12] y Akerlof [1] permanecen en el mapa sin entrar en este contraste. Gegić y otros [14] predicen precios con aprendizaje automático sobre catálogos estructurados; aquí las variables se extraen de anuncios en lenguaje libre, así que el aporte es de procedencia y normalización, no de algoritmo. Muça, Bani y Alla [26] integran datos públicos albaneses por scraping; en este trabajo el énfasis está en la conversión con TRMI fechada y en auditar la procedencia. Du y otros [9] modelan depreciación no lineal y heterogeneidad de marca con evaluación fuera de muestra; este informe no estima una tasa anual y reporta la pérdida de muestra como hallazgo. Vidal Alejandro y otros [29] estudian el mercado informal de divisas en Cuba; aquí esa tasa es una convención de conversión fechada, no el objeto de estudio.
 
-### 71.15 Obras del mapa literario citadas en el cuerpo / Prior work cited in the body
+### 71.7 Obras del mapa literario citadas en el cuerpo / Prior work cited in the body
 
 | Ref. | Clúster | Autor (año) | Obra |
 |---|---|---|---|
@@ -1597,11 +1604,11 @@ Gegić y otros [14] predicen precios con aprendizaje automático sobre catálogo
 
 Los trabajos [14], [26], [9] y [29] se discuten en §71.6; [1] aparece en §17/§19 y §70, y [12] en el clúster 2 del mapa; el resto se registra aquí con su marcador numérico y se enlaza a `Data/referencias.md`.
 
-### 71.14 Declaraciones / Declarations
+### 71.8 Declaraciones / Declarations
 
-**ES.** No se reclutaron sujetos humanos: la encuesta de 33 respuestas y las entrevistas se tratan como documentación de contexto, no como datos experimentales; no se requirió un procedimiento de anonimización ejecutado. Se declara ausencia de conflicto de intereses. El tema no se considera de doble uso sensible, con la salvedad de que los anuncios contienen datos de contacto que se excluyen de la publicación. La disponibilidad de datos y código se documenta en §71.5; la licencia está declarada en §71.5 y en el archivo `LICENSE` (MIT para código, CC BY 4.0 para datos derivados).
+**ES.** Las encuestas y entrevistas proceden de instrumentos documentados en `Data/repos-autos-referencias/ENCUESTAS_Y_ENTREVISTAS.md`, que registra consentimiento informado explícito y anonimización del grupo nominal; no se reclutaron sujetos nuevos para este informe: la encuesta de 33 respuestas y las entrevistas se tratan como documentación de contexto, no como datos experimentales; no se requirió un procedimiento de anonimización ejecutado. Se declara ausencia de conflicto de intereses. El tema no se considera de doble uso sensible, con la salvedad de que los anuncios contienen datos de contacto que se excluyen de la publicación. La disponibilidad de datos y código se documenta en §71.5; la licencia está declarada en §71.5 y en el archivo `LICENSE` (MIT para código, CC BY 4.0 para datos derivados).
 
-**EN.** No human subjects were recruited: the 33-response survey and interviews are context documentation, not experimental data, so no executed anonymisation procedure was required. No conflict of interest is declared. The topic is not considered sensitive dual-use, except that listing contact details are excluded from publication. Data and code availability are documented in §71.5; a license is still pending.
+**EN.** No human subjects were recruited: the 33-response survey and interviews are context documentation, not experimental data, so no executed anonymisation procedure was required. No conflict of interest is declared. The topic is not considered sensitive dual-use, except that listing contact details are excluded from publication. Data and code availability are documented in §71.5; the license is MIT for code and CC BY 4.0 for derived data (file `LICENSE`).
 
 
 ---

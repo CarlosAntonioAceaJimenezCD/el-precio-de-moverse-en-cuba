@@ -69,9 +69,16 @@ def main() -> None:
     if bench.exists():
         lineas = bench.read_text(encoding="utf-8").splitlines()
         filas = max(0, len(lineas) - 1)
+        bases = TABLAS / "baselines.csv"
+        mae = ""
+        if bases.exists():
+            import csv
+            filas_csv = list(csv.DictReader(bases.open(encoding="utf-8")))
+            if filas_csv:
+                mae = filas_csv[0]["mae_usd"]
         (TABLAS / "benchmark_result.csv").write_text(
             "modelo,grupos,observaciones,mae_usd,generado_utc\n"
-            f"benchmark_actual,{filas},{filas},no calculado (rollup pendiente),{ahora}\n",
+            f"benchmark_actual,{filas},{filas},{mae or 'sin dato'},{ahora}\n",
             encoding="utf-8",
         )
     print("ARTEFACTOS DE REPRODUCIBILIDAD:", commit[:9], "| fuentes:", len(fuentes))

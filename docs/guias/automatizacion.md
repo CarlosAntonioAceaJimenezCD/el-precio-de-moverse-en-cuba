@@ -1,3 +1,5 @@
+El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME_TECNICO.md`.
+
 # Automatización sin mantenimiento diario (23/11/2026)
 
 Objetivo: que una persona abra el proyecto **dos años después** y lo encuentre como fuente confiable, sin haber tenido que hacer mantenimiento diario.

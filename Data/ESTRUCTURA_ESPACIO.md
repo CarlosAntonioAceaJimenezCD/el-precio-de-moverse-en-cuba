@@ -1,3 +1,5 @@
+El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME_TECNICO.md`.
+
 # Dónde está el espacio (23/11/2026)
 
 ## Cuánto pesa en GitHub
