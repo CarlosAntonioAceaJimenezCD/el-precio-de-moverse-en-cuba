@@ -1,7 +1,7 @@
 # Informe técnico / Technical report
 
 **Proyecto / Project:** El precio de moverse en Cuba (antes / formerly *AutoDecide Habana* e *ICD Automotive Market Project*)  
-**Autor / Author:** responsable del proyecto / project owner  
+**Autor / Author:** Carlos Antonio Acea Jimenez  
 **Fecha / Date:** 23 de noviembre de 2026  
 **Ubicación / Location:** `~/Proyectos/El precio de moverse en Cuba`  
 **Estado / Status:** Fase 6 — scraping y captura de catálogos y anuncios, en curso / Phase 6 — scraping and capture, in progress  
@@ -1230,7 +1230,7 @@ Fuentes: Cubadebate (07/02/2026), Directorio Cubano (12 y 15/05/2026), CubaTrám
 Se reescribieron los dos párrafos restantes de la sección 2 con el mismo nivel de detalle que el apartado del combustible:
 
 - **¿Quién lo mantiene?**: incorpora los **22 talleres** y **25 concesionarios** geolocalizados, las redes formales (BDC One, Dongfeng, ATR, SASA) y los talleres independientes (CarFix, Taller Calle 8, Taller VÉLO, Trisolinera Habana, Tecni-Motos, Taller Manolito), además del costo de inmovilización por piezas importadas.
-- **¿Qué devuelve la inversión?**: incorpora el uso del vehículo como **taxi formal o informal** para ingresos estables, en continuidad con taxis, triciclos y gacelas; la depreciación de **−5,43 % anual** obtenida en la primera corrida (p < 0,001; §34), cifra que la corrida vigente ya no sostiene, junto con las primas premium de **+21 %**, los descuentos del **−22 %** para tier medio, **30 infravalorados**, **<!-- kpi:anomalias -->92 anomalías** y el marco del **Decreto 163/2026**; las primas y descuentos citados pertenecen a la primera corrida y la vigente no los sostiene.
+- **¿Qué devuelve la inversión?**: incorpora el uso del vehículo como **taxi formal o informal** para ingresos estables, en continuidad con taxis, triciclos y gacelas; la depreciación de **−5,43 % anual** obtenida en la primera corrida (p < 0,001; §34), cifra que la corrida vigente ya no sostiene, junto con las primas premium de **+21 %**, los descuentos del **−22 %** para tier medio, **30 infravalorados**, **<!-- kpi:anomalias -->93 anomalías** y el marco del **Decreto 163/2026**; las primas y descuentos citados pertenecen a la primera corrida y la vigente no los sostiene.
 
 **EN.** Rewrote the maintenance and ROI storytelling sections with mapped workshops/dealerships, immobilization costs, taxi-income use, depreciation metrics and the 2026 regulatory framework.
 
@@ -1403,11 +1403,11 @@ La BD pasó de 951 a **961 anuncios** (961 URLs únicas, `integrity_check=ok`). 
 
 ## 59. Storytelling alineado con los datos finales (23/11/2026)
 
-Se actualizó `PRESENTACION_STORYTELLING.md` con la narrativa vigente, conservando la voz y la estructura originales. El relato ahora usa **<!-- kpi:autos_revolico -->1.005 autos únicos**, **<!-- kpi:anuncios_totales -->2.187 anuncios limpios** (<!-- kpi:anuncios_locales -->1.496 locales y <!-- kpi:anuncios_importacion -->691 de importación), mediana local de **<!-- kpi:precio_mediano_usd -->21.500 USD**, kilometraje mediano de **<!-- kpi:km_medianos -->32.569 km**, <!-- kpi:marcas_distintas -->50 marcas, <!-- kpi:grupos_benchmark -->115 grupos comparables y <!-- kpi:anomalias -->92 anomalías (corrida vigente del 27/11/2026; los valores se actualizan solos en `outputs/tables/kpis.csv`). La caída del transporte de pasajeros según el ONEI y los diez anuncios nuevos de iTENCEL entraron en la historia sin convertirla en una explicación técnica.
+Se actualizó `PRESENTACION_STORYTELLING.md` con la narrativa vigente, conservando la voz y la estructura originales. El relato ahora usa **<!-- kpi:autos_revolico -->1.014 autos únicos**, **<!-- kpi:anuncios_totales -->2.191 anuncios limpios** (<!-- kpi:anuncios_locales -->1.500 locales y <!-- kpi:anuncios_importacion -->691 de importación), mediana local de **<!-- kpi:precio_mediano_usd -->21.500 USD**, kilometraje mediano de **<!-- kpi:km_medianos -->30.400 km**, <!-- kpi:marcas_distintas -->50 marcas, <!-- kpi:grupos_benchmark -->115 grupos comparables y <!-- kpi:anomalias -->93 anomalías (corrida vigente del 27/11/2026; los valores se actualizan solos en `outputs/tables/kpis.csv`). La caída del transporte de pasajeros según el ONEI y los diez anuncios nuevos de iTENCEL entraron en la historia sin convertirla en una explicación técnica.
 
-La depreciación se reformuló con honestidad: el modelo actual no encuentra una pendiente anual significativa tras corregir el kilometraje, y la prima premium dejó de afirmarse como cifra. El modelo completo (con `hp`), frente al modelo principal sin ese término, dispone de **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.004 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228), límite que se registra explícitamente en `MODELOS_Y_FUNCIONES.md`. Se aplicaron las skills de marketing y SEO para cifras concretas y enlaces internos, y las de voz propia y edición quirúrgica para preservar el estilo del autor. Se añadió además un **apéndice visual** con cinco cuadros y seis gráficos reales; el texto solo deja referencias discretas entre paréntesis, de modo que las tablas y figuras puedan insertarse sin romper la narrativa.
+La depreciación se reformuló con honestidad: el modelo actual no encuentra una pendiente anual significativa tras corregir el kilometraje, y la prima premium dejó de afirmarse como cifra. El modelo completo (con `hp`), frente al modelo principal sin ese término, dispone de **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.006 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228), límite que se registra explícitamente en `MODELOS_Y_FUNCIONES.md`. Se aplicaron las skills de marketing y SEO para cifras concretas y enlaces internos, y las de voz propia y edición quirúrgica para preservar el estilo del autor. Se añadió además un **apéndice visual** con cinco cuadros y seis gráficos reales; el texto solo deja referencias discretas entre paréntesis, de modo que las tablas y figuras puedan insertarse sin romper la narrativa.
 
-**EN.** Updated the storytelling to the final dataset while preserving the author's voice: <!-- kpi:autos_revolico -->1.005 unique cars, <!-- kpi:anuncios_totales -->2.187 clean listings, <!-- kpi:precio_mediano_usd -->21.500 USD median and a statistically honest depreciation narrative.
+**EN.** Updated the storytelling to the final dataset while preserving the author's voice: <!-- kpi:autos_revolico -->1.014 unique cars, <!-- kpi:anuncios_totales -->2.191 clean listings, <!-- kpi:precio_mediano_usd -->21.500 USD median and a statistically honest depreciation narrative.
 
 ---
 
@@ -1515,24 +1515,24 @@ La API de GitHub reporta **205.002 KB (0,20 GB)** para el historial normal; los 
 
 | Base / Baseline | Descripción | Métrica observada |
 |---|---|---|
-| Mediana global ( ingenua ) | Predice la mediana de los usados locales | MAE <!-- kpi:mae_mediana_global -->18.266,11 USD sobre <!-- kpi:n_mediana_global -->1.475 anuncios |
-| Mediana por marca | Predice la mediana de cada marca | MAE <!-- kpi:mae_mediana_por_marca -->16.679,15 USD sobre <!-- kpi:n_mediana_por_marca -->1.475 anuncios |
+| Mediana global ( ingenua ) | Predice la mediana de los usados locales | MAE <!-- kpi:mae_mediana_global -->18.257,48 USD sobre <!-- kpi:n_mediana_global -->1.479 anuncios |
+| Mediana por marca | Predice la mediana de cada marca | MAE <!-- kpi:mae_mediana_por_marca -->16.666,23 USD sobre <!-- kpi:n_mediana_por_marca -->1.479 anuncios |
 | Egyptian-Used-Cars | Referencia de ingeniería del campo: 23.500 anuncios y series mensuales | Contraste cualitativo: su esquema no es compatible con la muestra local, por lo que no se calcula MAE propio |
 
-Las <!-- kpi:modelo_candidatas -->1.004 candidatas y las 8 fuentes se registran en `Data/analisis_rentabilidad/config.py`, `scripts/01_ingest.py` y `outputs/tables/modelo_muestra.csv`; los MAE se calculan en `scripts/03b_baselines.py` y se publican en `outputs/tables/baselines.csv`.
-| Modelo principal propio | OLS de log-precio con antigüedad, km, condición y tier | R² <!-- kpi:modelo_r2_principal -->0,103 sobre <!-- kpi:modelo_n_principal -->590 observaciones |
+Las <!-- kpi:modelo_candidatas -->1.006 candidatas y las 8 fuentes se registran en `Data/analisis_rentabilidad/config.py`, `scripts/01_ingest.py` y `outputs/tables/modelo_muestra.csv`; los MAE se calculan en `scripts/03b_baselines.py` y se publican en `outputs/tables/baselines.csv`.
+| Modelo principal propio | OLS de log-precio con antigüedad, km, condición y tier | R² <!-- kpi:modelo_r2_principal -->0,101 sobre <!-- kpi:modelo_n_principal -->591 observaciones |
 
-**EN.** Baseline 1 is the naive global median (MAE <!-- kpi:mae_mediana_global -->18.266,11 USD on <!-- kpi:n_mediana_global -->1.475 listings); baseline 1b is the brand median (MAE <!-- kpi:mae_mediana_por_marca -->16.679,15 USD); baseline 2 is the Egyptian-Used-Cars engineering reference (23,500 listings, monthly series); the local principal model is reported alongside both.
+**EN.** Baseline 1 is the naive global median (MAE <!-- kpi:mae_mediana_global -->18.257,48 USD on <!-- kpi:n_mediana_global -->1.479 listings); baseline 1b is the brand median (MAE <!-- kpi:mae_mediana_por_marca -->16.666,23 USD); baseline 2 is the Egyptian-Used-Cars engineering reference (23,500 listings, monthly series); the local principal model is reported alongside both.
 
 ### 71.2 Ablación explícita / Explicit ablation
 
-`modelo_muestra.csv` documenta la ablación del término `hp`: al retirarlo, la muestra pasa de <!-- kpi:modelo_n_completo -->30 a <!-- kpi:modelo_n_principal -->590 observaciones de <!-- kpi:modelo_candidatas -->1.004 candidatas y el R² baja de 0,274 a 0,101. El cambio de especificación y el cambio de muestra se informan juntos. La pendiente positiva de antigüedad en el modelo principal se atribuye a la selección de anuncios con kilometraje declarado y no se interpreta como una tasa de depreciación.
+`modelo_muestra.csv` documenta la ablación del término `hp`: al retirarlo, la muestra pasa de <!-- kpi:modelo_n_completo -->30 a <!-- kpi:modelo_n_principal -->591 observaciones de <!-- kpi:modelo_candidatas -->1.006 candidatas y el R² baja de 0,274 a 0,101. El cambio de especificación y el cambio de muestra se informan juntos. La pendiente positiva de antigüedad en el modelo principal se atribuye a la selección de anuncios con kilometraje declarado y no se interpreta como una tasa de depreciación.
 
-**EN.** Removing `hp` changes the sample from <!-- kpi:modelo_n_completo -->30 to <!-- kpi:modelo_n_principal -->590 observations and R² from 0.274 to 0.101; both changes are reported together. The positive age slope in the principal model is attributed to selection into the mileage-reported subsample, not to a depreciation rate.
+**EN.** Removing `hp` changes the sample from <!-- kpi:modelo_n_completo -->30 to <!-- kpi:modelo_n_principal -->591 observations and R² from 0.274 to 0.101; both changes are reported together. The positive age slope in the principal model is attributed to selection into the mileage-reported subsample, not to a depreciation rate.
 
 ### 71.3 Pruebas y tamaño muestral / Tests and sample size
 
-No hay diseño pareado: los anuncios son observaciones independientes, por lo que no se aplican Wilcoxon de pares ni t de diferencias; se usan Kruskal-Wallis y Welch para grupos independientes. El tamaño se mide en anuncios (<!-- kpi:modelo_candidatas -->1.004 candidatas de 8 marketplaces), no en ensayos experimentales. El modelo completo, con 28 observaciones, queda por debajo del umbral de 30 filas y se reporta como límite, no como cumplimiento. El intervalo bootstrap mide una diferencia de medianas no ajustada; el coeficiente premium es un parámetro log-lineal ajustado, por lo que no son la misma cantidad. El contraste incluye la categoría `desconocido` (248 anuncios); el mismo cálculo excluyéndola se reporta en el modelo hedónico. Se cuantifica con H = <!-- kpi:kw_h -->45,712 y un intervalo bootstrap de la diferencia de medianas premium−económico de <!-- kpi:ci_bajo -->10.000 a <!-- kpi:ci_alto -->30.000 USD (`comparaciones.csv`, 2.000 réplicas).
+No hay diseño pareado: los anuncios son observaciones independientes, por lo que no se aplican Wilcoxon de pares ni t de diferencias; se usan Kruskal-Wallis y Welch para grupos independientes. El tamaño se mide en anuncios (<!-- kpi:modelo_candidatas -->1.006 candidatas de 8 marketplaces), no en ensayos experimentales. El modelo completo, con 28 observaciones, queda por debajo del umbral de 30 filas y se reporta como límite, no como cumplimiento. El intervalo bootstrap mide una diferencia de medianas no ajustada; el coeficiente premium es un parámetro log-lineal ajustado, por lo que no son la misma cantidad. El contraste incluye la categoría `desconocido` (248 anuncios); el mismo cálculo excluyéndola se reporta en el modelo hedónico. Se cuantifica con H = <!-- kpi:kw_h -->45,881 y un intervalo bootstrap de la diferencia de medianas premium−económico de <!-- kpi:ci_bajo -->10.000 a <!-- kpi:ci_alto -->30.000 USD (`comparaciones.csv`, 2.000 réplicas).
 
 **EN.** There is no paired design: listings are independent, so Kruskal-Wallis and Welch are used. Sample size is measured in listings, not trials; an operationalised SOTA baseline is still missing.
 
@@ -1613,5 +1613,5 @@ Los trabajos [14], [26], [9] y [29] se discuten en §71.6; [1] aparece en §17/�
 
 ---
 
-**Firma / Signature:** responsable del proyecto / project owner.  
+**Firma / Signature:** Carlos Antonio Acea Jimenez.  
 **Última actualización / Last update:** 27/11/2026.

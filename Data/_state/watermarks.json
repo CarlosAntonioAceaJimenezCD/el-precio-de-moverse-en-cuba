@@ -1,22 +1,22 @@
 {
   "listings_clean": {
-    "sha256": "0980f9f92a79ea286b0a7999fdddffdf0557f2e003871780a8200d98e504ed17",
-    "actualizado_utc": "2026-11-28T17:07:34.328367+00:00",
-    "bytes": 1223305
+    "sha256": "78d43b155afc701a2e389facfad06c537cf592a2bef5c97ca086a770361d6c67",
+    "actualizado_utc": "2026-11-28T18:10:40.554792+00:00",
+    "bytes": 1227441
   },
   "revolico_chunks": {
     "sha256": "cfa7b46bd32974f5b67bef8934f90b3be340e1b75fc7d221b184b49541fb3edd",
-    "actualizado_utc": "2026-11-28T17:07:34.328367+00:00",
+    "actualizado_utc": "2026-11-28T18:10:40.554792+00:00",
     "bytes": 16421
   },
   "kpis": {
-    "sha256": "fb9c4d2b56781fcfc31ab64b3a6619493c7e7ee81731592c103df5fca0b60c23",
-    "actualizado_utc": "2026-11-28T17:07:34.328367+00:00",
+    "sha256": "e9786dc3f556794f988fbc500e2224d742008ed23400543ba360b44c5d7be9c3",
+    "actualizado_utc": "2026-11-28T18:10:40.554792+00:00",
     "bytes": 285
   },
   "benchmark": {
-    "sha256": "890d0ea83c77fcce31055cd7f9770260183e76b2f435caeb37f04711392de652",
-    "actualizado_utc": "2026-11-28T17:07:34.328367+00:00",
-    "bytes": 5375
+    "sha256": "8d58d7b99d4c83d46445763b51ea1ebc49aa11fcc09efda385be3b9c66d5b274",
+    "actualizado_utc": "2026-11-28T18:10:40.554792+00:00",
+    "bytes": 5376
   }
 }

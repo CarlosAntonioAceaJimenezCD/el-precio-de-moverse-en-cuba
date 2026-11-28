@@ -3,41 +3,41 @@
   "compresion": "zstd",
   "tablas": {
     "anuncios": {
-      "filas": 10410,
-      "exportadas": 10410,
+      "filas": 10419,
+      "exportadas": 10419,
       "particiones": 1,
-      "bytes": 24166214,
+      "bytes": 24186588,
       "archivos": [
         {
           "ruta": "anuncios/year=2026/month=11/parte-000.parquet",
-          "bytes": 24166214,
-          "sha256": "09cf2f4ebfe9a69aee1733e886ee4b2132e7db66ac12c0ecb711fb3c2dc35b3d"
+          "bytes": 24186588,
+          "sha256": "d75dbd770afe4e43836096617c608871eb533eaf0e03f87789e6f4eae0572006"
         }
       ]
     },
     "autos": {
-      "filas": 1005,
-      "exportadas": 1005,
+      "filas": 1014,
+      "exportadas": 1014,
       "particiones": 1,
-      "bytes": 1512191,
+      "bytes": 1525310,
       "archivos": [
         {
           "ruta": "autos/year=2026/month=11/parte-000.parquet",
-          "bytes": 1512191,
-          "sha256": "3489df14877bc06a8025df4b606eee533500f5abf54e8ee36dc971e4b46c34fa"
+          "bytes": 1525310,
+          "sha256": "03865adec0f693f91239399c77cb46e6b47779072045bfb96d855f8fb0687870"
         }
       ]
     },
     "revision": {
-      "filas": 14954,
-      "exportadas": 14954,
+      "filas": 15097,
+      "exportadas": 15097,
       "particiones": 1,
-      "bytes": 571638,
+      "bytes": 578002,
       "archivos": [
         {
           "ruta": "revision/year=2026/month=11/parte-000.parquet",
-          "bytes": 571638,
-          "sha256": "9bb974ee64635a122d6ef6560cd96b82b8f1768c1c3efda13a2a94a9d27b58f8"
+          "bytes": 578002,
+          "sha256": "61b7a9b540ff3da096a9692b0b543b209fa7b4c39003dd1805600a987cb605a2"
         }
       ]
     },
@@ -55,28 +55,28 @@
       ]
     },
     "imagenes": {
-      "filas": 23798,
-      "exportadas": 23798,
+      "filas": 23829,
+      "exportadas": 23829,
       "particiones": 1,
-      "bytes": 2006167,
+      "bytes": 2008650,
       "archivos": [
         {
           "ruta": "imagenes/year=sin_fecha/month=sin_fecha/parte-000.parquet",
-          "bytes": 2006167,
-          "sha256": "caca384167e6d006983701a56303b93a6edc4a4f65a55b1e3b8b360b452037bd"
+          "bytes": 2008650,
+          "sha256": "dcc97c139594a05de1ca879728de1d18d4bbdedd0de6e4d6ab6ef5330fc10b2d"
         }
       ]
     },
     "telefonos": {
-      "filas": 12579,
-      "exportadas": 12579,
+      "filas": 12588,
+      "exportadas": 12588,
       "particiones": 1,
-      "bytes": 133464,
+      "bytes": 133531,
       "archivos": [
         {
           "ruta": "telefonos/year=sin_fecha/month=sin_fecha/parte-000.parquet",
-          "bytes": 133464,
-          "sha256": "59c0ffce5bea0d8db0eeaa8d73169ce581adbcdce9fd9d2509cf8d6662ede8ff"
+          "bytes": 133531,
+          "sha256": "aaf2c8fe258f98f5bff536e7d103393ecda7b5ee4700b5adc81e7420dea19f6c"
         }
       ]
     }
