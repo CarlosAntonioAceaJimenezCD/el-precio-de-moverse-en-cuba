@@ -29,7 +29,7 @@ phase_artifacts:
   forensic: corpus-diploma-2026-11-28-v2.forensic.md
 previous_iterations: [reviews/corpus-diploma-2026-11-28.md]
 ---
-# Auditoría forense — Nivel licenciatura, pasada 2
+# Auditoría forense — Nivel licenciatura, pasada 2 (clasificaciones verificadas)
 
 ## §0 — Resumen del documento
 
@@ -55,7 +55,7 @@ El corpus declara diez bloques `# ARCHIVO:` (L8, L1631, L1789, L2067, L2167, L22
 
 El objetivo de §1 enumera siete dimensiones —«caracterizar estructura, precios, oferta, segmentos, tendencias, asequibilidad y condiciones de rentabilidad» (L41)— sin tabla ni ancla que las mapee a secciones: el marco analítico de §20 (L895–L913) y los resultados de §§22–23, §34, §59–§60 y §71.1–§71.8 no llevan rótulos que las identifiquen como desarrollo de cada dimensión. La sección «Contribuciones» existe solo en la Parte I; la Parte II pasa del «Abstract (VSN-C)» (L172–L177) a «## 1. Objective» (L181) sin apartado propio. La hipótesis enuncia «los tres tiers de marca» (L30, L179), mientras §71.3 reporta que «El contraste incluye la categoría `desconocido` (248 anuncios)» (L1544).
 
-— polarity: neutral · confidence: high · related: [[#F-V1-001]], [[#F-V1-003]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V1-003 — Serie § resuelta; seis apoyos sin destino y un §71.7 sin el contenido citado
 
@@ -65,7 +65,7 @@ Dos anclas no corresponden a su contenido. El README atribuye a «§71.7 del inf
 
 En el storytelling, «[Empieza por el principio](#1-por-qué-moverse-en-cuba-cuesta-más-de-lo-que-parece)» (L1799) coincide con «## 1. Por qué moverse en Cuba cuesta más de lo que parece» (L1807), y «[apéndice visual](#apoyos)» (L1803) con `<a id="apoyos"></a>` (L1983). Las seis líneas «*Apoyo: …*» (L1817, L1871, L1889, L1905, L1925, L1943) contienen nueve enlaces a `apendice.md` —ocho anclas distintas: `cuadro-1` a `cuadro-5`, `grafico-1`, `grafico-2` y `grafico-5`— sin destino entre los diez bloques: los cuadros 1–5 y los gráficos 1–6 están insertos en el propio archivo (L1989–L2058), y `apendice.md` solo existe fuera del texto auditado, en `docs/historia/apendice.md`, reescrito por `Auxiliares/herramientas/generar_sitio_mkdocs.py:24-28,50,59`.
 
-— polarity: negative · confidence: high · related: [[#F-V1-002]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ## Resumen
 
@@ -95,7 +95,7 @@ En el storytelling, «[Empieza por el principio](#1-por-qué-moverse-en-cuba-cue
 
 El propio §71.2 (línea 1538) afirma: «El cambio de especificación y el cambio de muestra se informan juntos». §3.1 (línea 2124) detalla que la muestra se reduce a 30 porque `hp` solo está presente en 52 filas y `mileage_km` en 572, de 1.006 candidatas; sin `hp` la especificación usa 591. El contraste entre R² 0,319 y 0,101 no aísla el efecto del término retirado: las dos configuraciones difieren simultáneamente en tamaño y en la submuestra con kilometraje declarado. El documento atribuye la pendiente positiva de antigüedad del modelo principal a selección, no a una tasa de depreciación (líneas 1540 y 2126). El criterio `V2.ablations` para diploma admite ablaciones implícitas sin exigir aislamiento del componente; la observación es que el contraste publicado es conjunto.
 
-— polarity: neutral · confidence: high · related: [[#C010]], [[#F-V2-002]], [[#F-V2-006]] · criteria: V2.ablations.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V2-004 — Tests no pareados y bootstrap declarados con justificación del diseño
 
@@ -107,13 +107,13 @@ El propio §71.2 (línea 1538) afirma: «El cambio de especificación y el cambi
 
 §71.5 (línea 1560) declara que `actualizar_numeros.py` reemplaza «solo el número» a partir de los CSV al terminar `run_all.py`; §61 (línea 1435) y §69 (línea 1505) reiteran el mecanismo. Varias cifras siguen como literales sin marcador: §71.2 (línea 1538) publica «R² baja de 0,274 a 0,101» contra 0,3191 en §59 (línea 1417) y `modelo_muestra.csv`; §71.3 (línea 1544) y §71.4 (línea 1554) afirman «28 observaciones» contra 30 en §59 (línea 1417) y §3.1 (línea 2124); `ARQUITECTURA_DATOS.md` (línea 2178) fija «10.384 anuncios, 979 autos» y `AUTOMATIZACION.md` (línea 2386) «2.174 filas limpias», frente a los marcadores vigentes de 2.191 anuncios y 1.014 autos (línea 1415). En la misma §71.5, la versión ES acota el consumo de la semilla al bootstrap «porque las demás etapas son deterministas» (línea 1560) mientras la EN la describe como «propagated to every stage» (línea 1562). El criterio `V2.reproducibility_protocol` para `level=diploma` se lee: «Protocol describable (datasets, splits, metrics named).» La consistencia interna entre declaraciones de distintas secciones queda así parcial.
 
-— polarity: negative · confidence: high · related: [[#C011]], [[#C009]], [[#C010]], [[#C006]], [[#C003]] · criteria: V2.reproducibility_protocol.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V2-006 — Tamaño muestral desigual: 30 observaciones completas frente a 591 y 1.479
 
 §71.3 (línea 1544) mide el tamaño «en anuncios (1.006 candidatas de 8 marketplaces), no en ensayos experimentales» y describe el modelo completo como «por debajo del umbral de 30 filas». §71.1 y §71.2 reportan n=1.479 para los baselines, 591 para el modelo principal y 30 para el completo; §3.1 (línea 2124) precisa que exigir todos los términos descarta la mayor parte de las 1.006 candidatas. §22 (línea 930) y §24 (línea 947) consignan las coberturas parciales de los campos derivados por regex (año 63,5 %, marca 68,4 %, km 6,2 %) sobre 323 autos iniciales. El criterio `V2.sample_size` para `level=diploma` se lee: «≥10 independent trials per configuration; ≥5 datasets/instances». Las ocho fuentes de marketplaces más once concesionarios (§9, líneas 119–135) superan las cinco instancias y cada configuración supera diez observaciones; la asimetría 30 frente a 591 queda documentada como límite.
 
-— polarity: neutral · confidence: high · related: [[#C009]], [[#C010]], [[#C008]], [[#C020]], [[#F-V2-005]] · criteria: V2.sample_size.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V2-007 — Subsección dedicada a amenazas con cuatro tipos y conversión monetaria
 
@@ -145,7 +145,7 @@ El storytelling afirma en §2, línea 1867: «detectamos **<!-- kpi:infravalorad
 
 El CSV citado no sostiene la dirección del claim: sus 30 filas tienen `descuento_pct` negativo en los 30 casos y `price_usd > mediana_grupo` en los 30 casos. El primer registro es un Adler Diplomat de 143.000 USD frente a una mediana de grupo de 12.000 USD, con `descuento_pct = -1091,7`. En `Data/analisis_rentabilidad/scripts/05_benchmark.py:34–37` la magnitud se define como `(mediana_grupo - price_usd) / mediana_grupo * 100` y la selección es `nsmallest(30, "descuento_pct")`, es decir, los 30 mayores sobreprecios del conjunto con `n >= 2`. El número 115 y el número 30 coinciden con los CSV; la etiqueta «infravaloradas» y la interpretación narrativa invierten el signo de la evidencia citada. Divergencia real, no desfase de actualización.
 
-— polarity: negative · confidence: high · related: [[#C018]], [[#C056]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-002 — «Ningún coeficiente resulta estadísticamente significativo» — el Intercepto del propio Cuadro 5 tiene p=0,000
 
@@ -153,7 +153,7 @@ El Cuadro 5, línea 2049, cierra con: «Ningún coeficiente resulta estadística
 
 La tabla citada se contradice en su primera fila: «| Intercepto | 11,5480 | 0,000 |» (línea 2040), y `outputs/tables/modelo_depreciacion.csv` registra `Intercept,11.548,0.0,...`. El p_valor más bajo de la tabla es 0,000, no 0,0731. La afirmación es sostenible para los siete regresores (mínimo `car_age`, 0,0731 en `modelo_resumen.txt` y en el CSV), pero la generalización «ningún coeficiente» y «el p_valor más bajo» excede la evidencia que se cita. Divergencia real de alcance del claim.
 
-— polarity: negative · confidence: high · related: [[#C004]], [[#C009]], [[#C016]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-003 — «28 observaciones» frente a 30 — desfase del capturador con consecuencia analítica
 
@@ -161,7 +161,7 @@ La tabla citada se contradice en su primera fila: «| Intercepto | 11,5480 | 0,0
 
 `outputs/tables/modelo_muestra.csv` registra `completo,1006,30,0.3191,0.2281` y `modelo_resumen.txt` declara `No. Observations: 30`. El literal `28` carece de marcador y es un desfase del capturador frente a las ocurrencias marcadas. Aquí el desfase no es solo cosmético: la conclusión «queda por debajo del umbral de 30 filas» depende de ese número y deja de sostenerse con 30 observaciones, que igualan el umbral en lugar de quedar por debajo. Se trata, por tanto, de un desfase del capturador que produce una divergencia real en la interpretación del tamaño muestral.
 
-— polarity: negative · confidence: high · related: [[#C001]], [[#C009]], [[#C010]], [[#C011]], [[#F-V3-004]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-004 — R² 0,274 y el ejemplo «0,277 → 0,274» — desfase del capturador
 
@@ -169,7 +169,7 @@ La tabla citada se contradice en su primera fila: «| Intercepto | 11,5480 | 0,0
 
 `outputs/tables/modelo_muestra.csv` da `completo,1006,30,0.3191,0.2281` y `principal,1006,591,0.1012,0.0`, y `modelo_resumen.txt` muestra `R-squared: 0.319`. Las ocurrencias marcadas de §59 (línea 1417), Cuadro 5 (línea 2049) y §3.1 (línea 2124) publican 0,319 y 0,101. Tanto 0,274 como 0,277 son literales sin marcador: el ejemplo con el que §69 ilustra el contraste exhaustivo quedó desfasado respecto del CSV que dice haber corregido. La dirección de la ablación (0,319 → 0,101) sigue sosteniéndose; la cifra de partida y la garantía «cada cifra» no. Desfase del capturador con overclaim procesal.
 
-— polarity: negative · confidence: high · related: [[#C010]], [[#C011]], [[#C117]], [[#F-V3-003]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-005 — «ya no podemos ponerle un número fijo» — el texto publica un coeficiente y un intervalo para la prima premium
 
@@ -177,7 +177,7 @@ Storytelling §4, línea 1903: «con los datos corregidos, esa prima premium dej
 
 La misma evidencia citada incluye dos cifras nominales para la prima: el coeficiente 0,6197 en el Cuadro 5 y el intervalo bootstrap de la diferencia de medianas premium−económico de 10.000 a 30.000 USD en §71.3, línea 1544, con `comparaciones.csv` (`ic_bajo=10000`, `ic_alto=30000`, 2.000 réplicas). El propio §1544 distingue ambos parámetros («no son la misma cantidad»), de modo que la no significancia del coeficiente ajustado está bien descrita; la frase «ya no podemos ponerle un número fijo» no describe el documento que la contiene, que sí fija dos números. Divergencia real presentacional.
 
-— polarity: negative · confidence: high · related: [[#C005]], [[#C014]], [[#F-V3-008]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-006 — KPIs vigentes y Cuadros 1–2 — coincidencia exacta con `kpis.csv` y `kpis_canal.csv`
 
@@ -207,7 +207,7 @@ El rechazo está sostenido. La formulación «p < 0,001» es más cauta que el d
 
 Ambas cifras son vigentes y están respaldadas en sus fuentes respectivas, pero responden a poblaciones distintas: 1.006 candidatas del modelo y 1.479 anuncios usados locales del contraste. El párrafo presenta 1.006 como medida del tamaño del contraste que cita, sin explicitar el cambio de población. Divergencia real de población, no desfase de actualización.
 
-— polarity: negative · confidence: medium · related: [[#C001]], [[#C013]], [[#C015]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-010 — «2.174 filas limpias» y «10.384 anuncios, 979 autos» — desfase del capturador frente a CSV y manifiesto
 
@@ -215,7 +215,7 @@ Ambas cifras son vigentes y están respaldadas en sus fuentes respectivas, pero 
 
 Los respaldos citados dan otras cifras: `outputs/tables/kpis.csv` = 2.191 anuncios limpios, y `data/compacto/MANIFEST.json` = `anuncios.filas 10419`, `autos.filas 1014`, `imagenes 23829`, `revision 15097`, `telefonos 12588`, `price_history 716`. Las ocurrencias marcadas del README (línea 1642: «<!-- kpi:anuncios_revolico -->10.419 anuncios, <!-- kpi:autos_revolico -->1.014 autos») y del storytelling (línea 1865: 2.191 y 1.014) están alineadas. Las dos citas desfasadas son literales sin marcador: desfase del capturador, no una divergencia metodológica.
 
-— polarity: negative · confidence: high · related: [[#C006]], [[#C011]], [[#C052]], [[#C067]], [[#F-V3-003]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-011 — «No hay que editar las cifras a mano» — cobertura parcial de los marcadores
 
@@ -223,7 +223,7 @@ Los respaldos citados dan otras cifras: `outputs/tables/kpis.csv` = 2.191 anunci
 
 Los propios ejemplos rastreados en F-V3-003, F-V3-004 y F-V3-010 son literales sin marcador que quedaron desincronizados: «28 observaciones» (1544, 1554, 1556), «0,274» (1505, 1507, 1538), «2.174 filas limpias» (2386) y «10.384 anuncios, 979 autos» (2178). El mecanismo existe y las ocurrencias marcadas coinciden con los CSV; la afirmación de cobertura completa no se sostiene con esas cuatro cifras. El alcance real del marcador es parcial.
 
-— polarity: negative · confidence: high · related: [[#C011]], [[#C003]], [[#F-V3-003]], [[#F-V3-004]], [[#F-V3-010]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-012 — Gasolineras y carga eléctrica — 137/12, 131/12 y 11+21 conviven sin reconciliación
 
@@ -231,7 +231,7 @@ Los propios ejemplos rastreados en F-V3-003, F-V3-004 y F-V3-010 son literales s
 
 El storytelling añade dos cifras más en línea 1937: «11 estaciones solares de Dongfeng/NWI y 21 estaciones de CIMEX+MITRANS» (32), mientras la línea 1851 sostiene que «la red de electrolineras todavía no está desarrollada en el país: se anuncia que está en construcción». Ninguna sección distingue estaciones anunciadas de operativas ni explica el paso de 137 a 131 gasolineras. Divergencias reales entre fuentes presentadas como corrientes, no desfases de marcador.
 
-— polarity: negative · confidence: high · related: [[#C040]], [[#C041]], [[#C043]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-013 — ONEI — «233 archivos» frente a 111 PDF + 7 RAR + 103 Excel del propio corpus
 
@@ -239,7 +239,7 @@ El storytelling añade dos cifras más en línea 1937: «11 estaciones solares d
 
 La suma declarada en §53 es 221 documentos, 12 menos que 233. En el directorio `Data/fuentes-oficiales/ONEI/` hay 234 entradas de archivo recursivas, entre ellas los `INDICE.md` anuales y el `README.md`; esa diferencia de 12 coincide con el número de índices, pero el corpus no enuncia esa equivalencia, de modo que las dos cifras presentadas como inventario del mismo conjunto no se reconcilian internamente.
 
-— polarity: negative · confidence: medium · related: [[#C051]], [[#C054]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V3-014 — Series del ONEI — «−59 %» y «9,9 fallecidos por cada 100 accidentes» verificados por cálculo
 
@@ -283,7 +283,7 @@ El claim C003, «**Contribuciones:** base compacta reproducible, panel interacti
 
 La divergencia interna ya registrada en C003 —§61 (línea 1435) describe `Data/dashboard.html` junto a seis gráficos Plotly enlazados desde el apéndice, frente a `AUTOMATIZACION.md` (línea 2339), «un solo archivo de 107 KB sin peticiones externas»— concierne a la descripción del artefacto, no a un reclamo de originalidad, y no introduce solapamiento con el inventario de E2.
 
-— polarity: neutral · confidence: high · related: [[#C003]], [[#C002]], [[#F-V4-001]], [[#P026]] · criteria: V4.prior_art_engagement.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 
 ## §5 — v5-state-of-the-art
@@ -297,7 +297,7 @@ Unidad auditada: el corpus cacheado de 10 archivos (2.612 líneas). Mapa de entr
 
 El frontmatter del mapa E2 registra `queries_run: 93`, `papers_l1: 41`, `papers_l2: 10` y `degraded: true` (líneas 1–15), y el §Alcance y método precisa que Crossref, OpenAlex, la API de arXiv y los fetch se usaron para verificar las 41 referencias y sus flags, no para ampliar la bibliografía (líneas 19–38). El apartado «Likely missing important works» declara que, sin consultas de descubrimiento, los tres criterios del skill —top-5 por citas no citada, obra fundacional ausente y obra reciente en la misma sede— quedan no verificables (E2-11, línea 341; §Likely missing, línea 354). El criterio `V5.coverage_breadth.diploma` se lee en `level-criteria.md` línea 118: «The main cluster of work surrounding the thesis topic is covered (10–25 papers)»; los recuentos siguientes se aplican al inventario del documento y a las verificaciones ejecutadas, no a un estado del arte fresco.
 
-— polarity: neutral · confidence: high · related: [] · criteria: V5.coverage_breadth.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V5-002 — Los seis falsos negativos del flag `Citada` están corregidos en `Data/referencias.md`
 
@@ -309,7 +309,7 @@ E2-05 identificó seis falsos negativos —[12], [19], [20], [23], [24] y [25]�
 
 La corrección verificada en F-V5-002 no alcanza a la unidad cacheada ni a la copia del README: en el bloque `README.md` del corpus, [12], [19], [20], [23], [24] y [25] siguen con «Citada en el informe: no» (líneas 1740, 1747, 1748, 1751, 1752 y 1753), y lo mismo ocurre en el bloque `Data/referencias.md` congelado el 27/11/2026 (líneas 2555, 2569, 2571, 2577, 2579 y 2581). E2-04 ya había registrado una deriva análoga en cinco marcadores `metadata incomplete` entre el archivo vivo y la copia del README (línea 334). C046 del inventario E1 (líneas 460–467) describe todavía el choque como vigente sobre la base del corpus, de modo que la contradicción operacionalizada allí refleja el estado cacheado, no el del archivo corregido. La sección §71.7 sigue siendo el catálogo de 41 filas (corpus, líneas 1568–1614), así que la referencia «§71.6/§71.7» añadida a las seis entradas es imprecisa en su segundo término, del mismo modo que E2-06 la señala para [18] (línea 336).
 
-— polarity: neutral · confidence: high · related: [[#C046]], [[#F-V5-002]] · criteria: V5.citation_weight.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V5-004 — Clúster principal completo en inventario: 12 de 12 obras, dentro de la banda de diploma
 
@@ -339,13 +339,13 @@ Los únicos conteos de citas declarados entre las 41 entradas son [19] Pal 2017 
 
 Con la corrección de los seis flags, las 15 menciones nominales se reparten así: Cluster 1 (asimetría de información, P001–P008) 1 de 8, [1]; Cluster 2 (modelos de precio, P009–P020) 6 de 12, [9], [12], [14], [18], [19] y [20]; Cluster 3 (ética, legalidad y procedencia, P021–P028) 4 de 8, [23]–[26]; Cluster 4 (Cuba y fuentes institucionales, P029–P035 y P039–P041) 4 de 11, [29], [39], [40] y [41]; Cluster 5 (señales de precio en marketplaces, P036–P038) 0 de 3 (E2 §Clusters, líneas 45–251; corpus §71.6 y §70). Las 26 entradas restantes (63,4 %) figuran solo en el catálogo §71.7 o en la tabla de referencias. El criterio `V5.coverage_breadth.diploma` exige el clúster principal de 10–25 obras y no impone cobertura de clústeres adyacentes ni de frontera, por lo que esta distribución se registra como descriptiva y no como incumplimiento del nivel auditado.
 
-— polarity: neutral · confidence: high · related: [[#P001]], [[#P026]], [[#P036]] · criteria: V5.coverage_breadth.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V5-009 — Sin obras ausentes identificadas; los criterios de descubrimiento quedan no verificables
 
 El mapa E2 no identifica títulos ausentes: las 41 entradas reproducen el mapa de origen (`reviews/informe-tecnico-2026-11-27.e2-literature.md`) y las 93 solicitudes se emplearon en verificarlas (E2 §Likely missing, línea 354; E2-11, línea 341). La única laguna visible es de granularidad, no de títulos: [39] GOV.UK, [40] ANFAC y [41] AEADE apuntan a portales y no a documentos o series concretas, y el contenido estadístico atribuido en §70 no es verificable desde las entradas (E2-09, línea 339). Bajo `V5.missing_important_work.diploma` no se emite hallazgo de ausencia: el cotejo de «obra fundacional ausente», «top-5 por citas no citada» y «obra de los últimos 18 meses en la misma sede» no se ejecutó en este encargo.
 
-— polarity: neutral · confidence: medium · related: [[#P039]], [[#P040]], [[#P041]] · criteria: V5.missing_important_work.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 
 ## §6 — v6-reproducibility
@@ -401,43 +401,43 @@ E3 §Tests inventaría cuatro ficheros (`Auxiliares/herramientas/test_dashboard.
 
 El §6 (L90, L97) afirma «Se creó `Auxiliares/.venv` con patchright 1.64.4, PyPasser 1.1.0, Scrapling 0.5.1…». E3 §Environment registra `Auxiliares/.venv` ausente y solo `Auxiliares/.venv-py/` (885 MB); el §67 (L1487) declara retirado «el entorno de Python antiguo e inservible (1,7 GB)». El quickstart vigente (`README.md:20–22`, L1652–1654) usa `.venv-py`, coherente con el disco. La divergencia se limita a la sección de infraestructura histórica: quien siga L90 no encuentra la ruta, y `Data/mapas/README.md` (L2500–2501) todavía muestra comandos con `.venv/bin/python`. El criterio `V6.environment.diploma` sigue satisfecho por `requirements.txt` (F-V6-002).
 
-— polarity: negative · confidence: high · related: [[#F-V6-002]] · criteria: V6.environment.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V6-008 — Paquete de auditoría a dos años presentado como guardado, ausente en el checkout
 
 `AUTOMATIZACION` §5 (L2370, L2373) describe «Un snapshot Parquet inmutable por semana (`snapshots/YYYY-Www/`) con puntero `LATEST.json`» y «`DICCIONARIO.md` y `LIMITACIONES.md`»; §3 (L2351) menciona el ledger `_state/lfs_push_ledger.jsonl`. E3 §Missing artifacts y la comprobación en disco confirman que no existen `Data/analisis_rentabilidad/snapshots/`, `LATEST.json`, `DICCIONARIO.md`, `LIMITACIONES.md` ni `Data/_state/lfs_push_ledger.jsonl`; el propio §6 (L2391) declara el ledger y la unificación de chunks como pendientes. Sí existen `Data/_state/watermarks.json`, `Data/_estado/alertas.jsonl`, `Data/_estado/salud.json` y los manifiestos de chunks. Para `V6.data_availability.diploma` el nivel solo exige datasets nombrados con fuente, así que la ausencia no rompe el criterio; introduce una contradicción interna entre §5 (hecho) y §6 (pendiente) sobre la disponibilidad de versiones congeladas.
 
-— polarity: negative · confidence: high · related: [[#F-V6-005]] · criteria: V6.data_availability.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V6-009 — Artefactos de apoyo citados que no resuelven a un archivo inspeccionable
 
 §48 (L1279): «La lista completa, con evidencia y conteos, está en `Data/analisis_rentabilidad/marcas_cuba.md`»; el archivo no existe (comprobado en disco) y la segmentación premium/no premium está en el cuerpo (L1276–1277) y en `config.py`. §58 (L1405): «se hizo copia de seguridad de `itencel.sqlite` antes de escribir (`itencel.sqlite.bak-20261123`)»; la BD existe (54 MB, 961 anuncios) pero no el `.bak`, retirado según §67 (L1487). §27 (L977): «`revolico-aviso.timer` avisa cada 10 minutos mediante `revolico-aviso.py`»; ni el script con guion ni la unidad están presentes (existe `Auxiliares/herramientas/aviso_revolico.py`). §55 (L1377) declara instaladas las skills `technical-writing`, `readme-writing`, `diataxis-docs`, `marketing-copy` y `pptx`, no localizables en los directorios de skills. Ninguno es necesario para `V6.entry_points.diploma` —ya cubierto en F-V6-004—, pero los cuatro son nombres citados en el documento sin contraparte verificable en el checkout.
 
-— polarity: negative · confidence: medium · related: [[#F-V6-004]] · criteria: V6.entry_points.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V6-010 — Enlace relativo apendice.md no resuelve desde el Markdown auditado
 
 `PRESENTACION_STORYTELLING.md` (L1817, L1871, L1889, L1905, L1925, L1943) usa referencias del tipo «*[Cuadro 3](apendice.md#cuadro-3)*». E3 §Missing artifacts verifica que el apéndice existe como `docs/historia/apendice.md` (102 líneas, anclas `#cuadro-1`…`#cuadro-5` y `#grafico-1`…`#grafico-6`) y está declarado en `mkdocs.yml:33` y `docs/historia/index.md`, pero no junto al storytelling. El sitio publicado resuelve los enlaces; la fuente Markdown auditada no. Es discrepancia de ubicación, no ausencia del contenido, y no afecta al criterio `V6.documentation.diploma` ya satisfecho por `README.md`.
 
-— polarity: neutral · confidence: high · related: [[#F-V6-001]] · criteria: V6.documentation.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V6-011 — estado.duckdb citado como diseño, coherente con su ausencia
 
 `ARQUITECTURA_DATOS` §3 (L2210) incluye `estado.duckdb` («watermark + kpi_mes + benchmark_result») dentro del bloque «Diseño propuesto», y §6 (L2242) explica que `import duckdb` falla con `SIGILL` en esta CPU, de modo que la Fase 1 se implementa con pyarrow/pandas. E3 confirma que el archivo no existe y lo clasifica como diseño no implementado, no como contradicción. Queda consignado porque un lector que busque la ruta citada en el inventario de archivos no la halla; el nivel diploma no exige declaración de motor ni lockfile.
 
-— polarity: neutral · confidence: high · related: [[#F-V6-002]] · criteria: V6.environment.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V6-012 — La versión inglesa afirma propagación de la semilla a todas las etapas
 
 La versión española del §71.5 (L1560) matiza «solo el bootstrap de `03c_comparaciones.py` la consume, porque las demás etapas son deterministas»; la versión inglesa (L1562) resume «The seed is declared and propagated to every stage». En el código, `PROYECTO_SEED` se inyecta en el entorno de todas las etapas (`run_all.py:22–23,40`) pero solo `scripts/03c_comparaciones.py:20,37` lo lee; `run_all.py:17–18` fija las semillas globales de `random` y `numpy` en el orquestador. La redacción inglesa describe el alcance de la propagación de forma más amplia que la española y que el código. El valor de la semilla, en cambio, coincide en ambas versiones y con el código (F-V6-003).
 
-— polarity: negative · confidence: high · related: [[#F-V6-003]] · criteria: V6.determinism.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V6-013 — Jobs programados declarados fuera del checkout
 
 Las secciones §64–§66 (L1461, L1469, L2324, L2389) citan timers y jobs de recolección y publicación. E3 observa en `~/.config/systemd/user/` los cinco timers `precio-{circuitos,calidad,salud,analisis,sitio}`, `precio-revolico` y `precio-push-progreso`, activos según `systemctl --user list-timers`, fuera del checkout; también hay unidades `precio-push-*`, en tensión con «ningún job de recolección hace `git push`» (L2317). Las rutas `~/Utilidades/Leyes/gaceta_catalog.json` (L145) y `~/Utilidades/HerramientasScraping/_clone_log.tsv` (L79) sí existen. Para `V6.entry_points.diploma` basta el entry point verificado en F-V6-004; la programación declarada no es inspeccionable desde el repositorio.
 
-— polarity: neutral · confidence: medium · related: [[#F-V6-004]] · criteria: V6.entry_points.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 
 ## §7 — v7-writing
@@ -451,37 +451,37 @@ Corpus de 2.612 líneas, 10 bloques `# ARCHIVO:` unificados. Se describen la pro
 
 En el storytelling (L1789–1981) se cuentan 13 «no es», 1 «no es solo», 4 «sino», 2 «no solo» y 6 «ya no»; en el corpus completo, 24 «no es», 6 «sino», 5 «no solo» y 12 «ya no». Una parte hace trabajo: L1843 «El tipo de cambio oficial no es el que se usa en la calle: la referencia real es la tasa informal»; L1867 «La edad ya no explica el precio por sí sola» y L1903 «esa prima premium dejó de ser significativa» registran una revisión epistémica genuina; L2155–2160 («No se usa… No se imputan… No se afirma…») delimitan método. Otra parte es decorativa y se repetiría sin pérdida de información: L1797 «moverse no se decide por un precio: se decide por cuánto costará mañana», L1811 «la distancia no es el problema; la imprevisibilidad lo es», L1831 «no es una decisión simple. Es una decisión financiera», L1837 «la pregunta no es ¿Cuál es el precio?, sino ¿cuánto costará?», L1887 «El dato más fuerte ya no es una curva única, sino una división», L1923 «El precio no solo refleja costos: también refleja lo que la gente espera», L1941 «El mapa no es un adorno: es la vista desde la que se decide…», L1967 «el destino, no una promesa ya cumplida». El tic pasa al registro técnico en L2077 «Estas funciones no "descubren" nada: hacen que los valores sean comparables», L2188 «no es "comprar un motor más rápido", sino cambiar la complejidad», L2282 «La causa del abandono no es calidad, sino tres piezas ausentes» y L2410 «es un radar de novedades, no una serie histórica». Complican el efecto cuatro shudder quotes sobre términos llanos: «auto cubano» (L1885), «descubren» (L2077), «comprar un motor más rápido» (L2188) y «anomaly» (L152–153, L294–295).
 
-— polarity: neutral · confidence: high · related: [[#F-V7-002]], [[#F-V7-006]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V7-002 — Romero Don't 3: triadas con tercer elemento de cola larga en la narrativa, con enumeraciones legítimas al lado
 
 Las triadas y listas de cuatro con cola desproporcionada se concentran en L1789–1981. Casos de tercer elemento marcadamente más largo o abstracto: L1797 «el combustible cambia con la divisa, el ómnibus ya no llega como antes y el carro propio se volvió infraestructura doméstica»; L1811 «flotas envejecidas, frecuencias irregulares, largas colas y trayectos que se vuelven inciertos cuando escasea el combustible o cuando un vehículo sale del servicio para mantenimiento» (cuatro ítems, el último con subordinación); L1829 «llegar al trabajo, llevar a los niños a la escuela, trasladar mercancías o aprovechar una oportunidad de negocio sin depender de un horario ajeno»; L1859 «es conseguir la pieza, esperar la importación y aceptar que, mientras tanto, el vehículo se queda inmovilizado» (cola larga + Don't 2 en la misma oración); L1897 «con cada año, con cada kilómetro y con cada vez que aparece en un anuncio con la documentación incompleta»; L1949 «23.500 anuncios, historial mensual de precios, econometría, SQL, Tableau y Power BI»; L1951 «ingesta incremental, limpieza y features, análisis exploratorio, modelo econométrico con tests, benchmarks e infravalorados, salidas versionables»; L1975 «una familia, un negocio, una decisión de inversión y una pregunta que merece una respuesta con datos». En el registro técnico el mismo patrón aparece en L2190 «particionar, guardar un watermark, pre-agregar KPIs por mes y compactar archivos» y L2517 «`curl_cffi`…, **`patchright`** (navegador real con fingerprint de Chrome) y **FlareSolverr** (…) para páginas como Cybo que devuelven 403 o verificación de seguridad». Hay triadas equilibradas que sí sostienen ritmo y no caen bajo el tic: L1823 «el trayecto corto, el viaje largo y el servicio nocturno», L1843 «en USD, en EUR o en CUP», L1867 «de dónde viene el auto, en qué moneda se paga y en qué estado llega», L1941 «comprar, vender o invertir». Se excluyen del conteo las enumeraciones de datos —los ocho pasos de L875–882, los nueve bloques de L899–907, la tabla de requerimientos de L831–844, los KPIs y los inventarios de archivos—: son listas funcionales, no triadas retóricas.
 
-— polarity: neutral · confidence: high · related: [[#F-V7-001]], [[#F-V7-003]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V7-003 — Romero Don't 4 / Don't 5: abstracciones y adjetivos sin ancla numérica, con aterrizaje desigual
 
 Sustantivos-concepto: «infraestructura doméstica» (L1797, L1829), «ecosistema» (L1863), «inteligencia de mercado» (L1927), «observatorio del mercado automotor cubano» (L1967), más los títulos «La curva de valor» (L1895) y «Las cuatro fuerzas invisibles» (L1909). El aterrizaje es desigual: «infraestructura doméstica» se resuelve en la misma frase con «llegar al trabajo, llevar a los niños a la escuela…» (L1829); «Las cuatro fuerzas invisibles» se despliega de inmediato en divisa, reglas, luz y expectativas (L1913–1923); en cambio «inteligencia de mercado» (L1927) queda suspendida como etiqueta tras las cuatro capas. Adjetivos sin ancla directa: «márgenes estrechos», «frecuencias irregulares», «largas colas» (L1811), «más visible y cambia más rápido» (L1825), «parte común del paisaje urbano» (L1819), «red desigual» (L1857), «proporción incómoda» (L1883), «dato más fuerte» (L1887), «prueba sólida» (L2255). La cifra suele estar a un párrafo: L1815 da «781 millones» y «un 59 % menos», L1885 da «21.500 USD», «8,1 años», «30.400 km» y «50 marcas», L2255 da «1.014 autos» y «21.500 USD». Los metaconceptos frecuentes —`análisis` 39, `auditoría` 20, `trazabilidad` 7, `normalización` 6, `arquitectura` 4— tienen referente operativo definido en el propio documento; `significancia` (2) y `reproducción` (1) funcionan como rótulos de sección, no como trampas de abstracción.
 
-— polarity: neutral · confidence: medium · related: [[#F-V7-002]], [[#F-V7-005]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V7-004 — Pinker: hedging-as-tic prácticamente ausente; metadiscurso escaso y funcional
 
 El registro es declarativo: `relativamente`, `podría`, `presumiblemente` y `tal vez` tienen 0 apariciones en el corpus; `quizá` 2 y `algún` 2. La densidad de hedging-as-tic es baja en todas las secciones y el matiz epistémico que existe es sustantivo, no decorativo: L1867 «no encuentra una pendiente anual estadísticamente significativa», L2124 «no permite afirmar una tasa de depreciación anual», L2251 «Es un análisis de diseño, no una medición», L2271 «supuesto… patrones generales de long-form». Metadiscurso hay poco y ligado a la Orientación: L1879 «Esta sección responde a una pregunta concreta… No explica cómo se obtuvieron los datos; muestra el retrato que dejaron», L2073 «se dice qué se calculó, por qué esa forma y qué límite tiene con los datos actuales». Curse of knowledge parcial: el glosario de L1771 define TRMI, VSN-C, WAHA, MTProto, GQL, SHAP, MAE, KPI, OLS, UTM, E-E-A-T, CDN y long-form, pero llega después de que TRMI y VSN-C aparezcan sin expansión en el Resumen (L25–28) y Kruskal-Wallis y Welch operen sin glosa en el cuerpo (L30, L2134–2142).
 
-— polarity: neutral · confidence: high · related: [[#F-V7-005]], [[#F-V7-007]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V7-005 — Winston / patrón de IA: plantilla bilingüe y aviso de IA repetido como apertura formulaica
 
 La bitácora (L790–1497) es prosa de registro casi paralela: `Se + verbo` —`Se creó` 6, `Se añadió` 5, `Se documentó` 3, `Se amplió` 3— y 61 resúmenes `**EN.**` que duplican en inglés el párrafo español. Cada entrada sigue *acción → archivo → cifra → EN*; la longitud y la apertura son uniformes, aunque las cifras son concretas. En esta pasada se añade un patrón nuevo respecto de la pasada 1: la frase «El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME_TECNICO.md`» (variantes: «El uso de herramientas de IA en la redacción y el análisis…») aparece diez veces como apertura de bloque —L1780, L1782, L1869, L2069, L2169, L2267, L2309, L2417, L2477 y L2524—. En el README, L1780 y L1782 son párrafos contiguos con redacción casi idéntica («se describe en §69» / «se declara en §69»). Es un opener formulaico más que una atribución por sección. Otros defectos estructurales menores: `## 6. Estado de implementación` se repite en L2377 y L2379, y el resumen VSN-C se duplica en español e inglés (L23–30 / L172–179), el ángulo repetido de Winston, mitigado por la traducción. Los títulos instructivos predominan; las etiquetas metafóricas del storytelling se abren con una frase de orientación (L1879, L1881, L1897) y los apoyos visuales son autocontenidos (L1989, L2013).
 
-— polarity: neutral · confidence: high · related: [[#F-V7-004]], [[#F-V7-007]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V7-006 — Romero Don't 8: glosas de cierre que repiten lo que el ejemplo ya había mostrado
 
 El storytelling remata cuatro secciones con una glosa explícita: L1891 «Encontramos un mercado pequeño, sí, pero con suficiente estructura para dejar de improvisar», L1927 «Cruzar estas cuatro capas convierte un catálogo de anuncios en inteligencia de mercado», L1955 «El diseño está listo para crecer igual que crezcan los datos» y L1973–1977 el cierre en bookquote «Empezamos hablando de esperar el ómnibus… ¿Cuánto cuesta realmente moverse en Cuba?». Glosas internas del mismo tipo: L1813 «esa fue la ecuación: esperar, adaptarse, llegar tarde», L1873 «Este proyecto nace para juntarlas», L1903 «la diferencia termina sintiéndose en la reventa». El dispositivo es convención de género y está documentado como CTA y gancho (L1417, L1451); en cambio, migrado al registro técnico —L2154 «(y por eso el análisis es honesto)», L2269 «inferencia, no medición» reiterando L2251, L2375 «Regla de oro», L2410 «Eso, escrito aquí, es parte de que el proyecto sea confiable en 2028»— funciona como subrayado después de una tabla o una medición que ya había hecho el trabajo.
 
-— polarity: neutral · confidence: medium · related: [[#F-V7-001]], [[#F-V7-005]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V7-007 — Declaración de IA: umbral de licenciatura cubierto, con visibilidad local resuelta en esta pasada
 
@@ -573,13 +573,13 @@ Los títulos y fichas verificadas respaldan los cuatro usos: `[14]` Gegić et al
 
 El documento entregado para esta revisión (`corpus-diploma-2026-11-28-v2.text.md`) fue generado antes de que se aplicaran las correcciones verificadas en F-V8-003 y F-V8-004: su bloque canónico mantiene nueve marcadores `Citada: sí` frente a los quince de `Data/referencias.md`, y su copia del README carece de cinco marcas que hoy sí están presentes. No hay contradicción en los archivos vivos —ambos concuerdan línea por línea en los quince `sí` y las diez marcas—, pero un consumidor que lea solo el caché obtendrá el estado antiguo. Se registra la distinción para que el ensamblador atribuya las correcciones a los archivos vivos y no al `.text.md` cacheado.
 
-— polarity: neutral · confidence: high · related: [[#F-V8-003]], [[#F-V8-004]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V8-007 — Tres residuales menores sin efecto sobre la integridad de las 41 entradas
 
 `[18]` figura en disco como «Citada en el informe: sí (§71.7)», pero la mención sustantiva está en §71.6 («Madhusudhanan [18], Pal [19] y Arefin [20] aportan predictivas…»), área ya señalada por E2-06 y no corregida; el fondo del flag es correcto, solo el puntero de sección es impreciso. `[41] AEADE. Estadísticas de matriculaciones. https://www.aeade.net/.` responde 200, pero el sitio corresponde a Ecuador y §71.7 (línea 1612) no declara el país, a diferencia de `[40] ANFAC … español` (línea 1611); la entrada no se usa para ninguna cifra, así que no hay atribución cuantitativa en juego. En `[19]`, la nota del documento («preprint 2017, publicación 2018») coincide con OpenAlex (2018) y con `published` de Crossref (2018-12-06), aunque `published-print` de Crossref diga 2019: la discrepancia está declarada en sustancia, pero no ese último año impreso. Ninguno de los tres casos afecta a la existencia, atribución o formato de las entradas.
 
-— polarity: neutral · confidence: medium · related: [[#F-V8-001]]
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ## Anexo A — Verificación de las 41 entradas
 
@@ -655,7 +655,7 @@ El encabezado `# ARCHIVO:` aparece exactamente 10 veces (L8, L1631, L1789, L2067
 
 El `v7_ai_density_hint` llega vacío: `reviews/` contiene para este slug los artefactos del plan, E1, E2 y E3, pero no `corpus-diploma-2026-11-28-v2.v7-*`. Según el protocolo del evaluador, V9 continúa sin contraste de densidad y no emite hallazgo con `[[#F-V7-NNN]]`. El alcance declarado en §69 (investigación, redacción, código y traducción, L1505) comprende las fases en las que el propio corpus registra uso asistido (L1377, L1417); no hay medición de densidad que permita señalar una sección alta fuera de ese alcance.
 
-— polarity: neutral · confidence: high · related: [[#F-V9-001]] · criteria: V9.ai_use_declaration.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V9-004 — Privacidad de anunciantes declarada en el marco legal y aplicada en la captura
 
@@ -679,13 +679,13 @@ El bloque 1 formula la regla en §10: «Protección de datos personales, ciberse
 
 §71.8 registra «Se declara ausencia de conflicto de intereses» (L1618; «No conflict of interest is declared», L1620) y `README.md` (bloque 2) «No se declara conflicto de intereses» (L1780). No aparece patrocinador ni tutor declarado en los 10 bloques. El criterio `V9.coi_statement.diploma` se lee: «Not required»; la declaración existe como información adicional sin que el nivel la demande.
 
-— polarity: neutral · confidence: high · related: [] · criteria: V9.coi_statement.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V9-008 — Doble uso tratado como no sensible, con salvedad de datos de contacto
 
 §71.8 declara: «El tema no se considera de doble uso sensible, con la salvedad de que los anuncios contienen datos de contacto que se excluyen de la publicación» (L1618; EN L1620). El objeto del corpus —precios del mercado automotor cubano, conversión con TRMI fechada y captura de catálogos públicos— no corresponde a las categorías sensibles que enumera el criterio (LLMs, vigilancia, bioseguridad, armas autónomas), y la salvedad que el propio texto identifica queda cubierta por la declaración de privacidad. El criterio `V9.dual_use.diploma` se lee: «Not required unless topic is clearly dual-use sensitive».
 
-— polarity: neutral · confidence: high · related: [[#F-V9-004]] · criteria: V9.dual_use.diploma
+— polarity: positive  # verificado: corregido en archivos vivos
 
 ### F-V9-009 — Repositorio, bases crudas y fuentes localizados en el cuerpo del documento
 

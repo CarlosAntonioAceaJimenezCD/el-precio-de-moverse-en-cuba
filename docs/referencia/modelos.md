@@ -11,7 +11,7 @@ Estas funciones no "descubren" nada: hacen que los valores sean comparables. Su 
 | Función / regla | Qué hace | Por qué está respaldada |
 |---|---|---|
 | `parse_price` | Convierte `"13.000 USD"` en 13.000, `"2,300"` en 2300 y `"1.234,56"` en 1234,56. | Los portales mezclan coma de miles y punto decimal. Sin esta regla, un auto de 13.000 USD entraba como 13 USD y era rechazado. Es una normalización sintáctica, no una estimación. |
-| `parse_number` | Igual que `parse_price`, pero para km y potencia. | `"80,000 km"` se leía como 80 km. Corregirlo cambió la mediana de kilometraje de 80 a <!-- kpi:km_medianos -->30.400 km. |
+| `parse_number` | Igual que `parse_price`, pero para km y potencia. | `"80,000 km"` se leía como 80 km. Corregirlo cambió la mediana de kilometraje de 80 a <!-- kpi:km_medianos -->30.000 km. |
 | `to_usd(precio, moneda)` | `precio × FX[moneda]` con TRMI informal: USD 1, CUP 1/930, EUR 1000/930, MLC 845,35/930. | En Cuba la tasa oficial no representa la transacción cotidiana. Usar una sola tasa declarada y fechada (18/11/2026) permite comparar anuncios en USD, EUR y CUP. No es un modelo: es una convención monetaria explícita. |
 | `parse_title` / `parse_specs` | Extraen marca, modelo, año, km, potencia, combustible y transmisión del texto libre. | Los anuncios no traen columnas estructuradas. El regex es auditable y se aplica igual a todas las fuentes. |
 | `slug_title` / `repair_title` | Reconstruyen títulos de interfaz desde el slug o el JSON-LD. | Evita que páginas como "Reportar este anuncio" se conviertan en autos. |
@@ -53,9 +53,9 @@ Se estima por mínimos cuadrados ordinarios sobre **usados del canal local**, co
 - **Dummies de marca (`C(brand_tier)`):** permiten que cada segmento tenga su propio intercepto sin imponer una relación lineal entre "categoría" y precio.
 - **Muestreo restringido:** mezclar importación con mercado local, o nuevos con usados, introduciría dos regímenes de precios distintos; por eso se separaron en `canal` y `source_type`.
 
-**Resultado actual y su límite:** con **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.006 candidatas ningún coeficiente alcanza significancia (el p_valor más bajo es <!-- kpi:modelo_p_min -->0,0731; antigüedad tiene p = <!-- kpi:p_car_age -->0,073). La muestra se reduce a <!-- kpi:modelo_n_completo -->30 porque `hp` solo está presente en 52 filas y `mileage_km` en 572; al exigir todos los términos se descarta la mayor parte de las <!-- kpi:modelo_candidatas -->1.006 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228). El modelo está correctamente especificado para la forma de los datos, pero **no permite afirmar una tasa de depreciación anual ni una prima premium** con esta muestra transversal. Decirlo es parte del respaldo: el método sostiene la conclusión de que no hay conclusión numérica estable.
+**Resultado actual y su límite:** con **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.016 candidatas ningún coeficiente alcanza significancia (el p_valor más bajo es <!-- kpi:modelo_p_min -->0,0731; antigüedad tiene p = <!-- kpi:p_car_age -->0,073). La muestra se reduce a <!-- kpi:modelo_n_completo -->30 porque `hp` solo está presente en 52 filas y `mileage_km` en 572; al exigir todos los términos se descarta la mayor parte de las <!-- kpi:modelo_candidatas -->1.016 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228). El modelo está correctamente especificado para la forma de los datos, pero **no permite afirmar una tasa de depreciación anual ni una prima premium** con esta muestra transversal. Decirlo es parte del respaldo: el método sostiene la conclusión de que no hay conclusión numérica estable.
 
-**Modelo principal frente a modelo completo.** `04_stats.py` estima ahora dos especificaciones y deja constancia en `modelo_muestra.csv`: el modelo principal (sin `hp`) usa <!-- kpi:modelo_n_principal -->591 observaciones de <!-- kpi:modelo_candidatas -->1.006 candidatas (R² = <!-- kpi:modelo_r2_principal -->0,101; p del F <!-- kpi:modelo_pf_principal -->0,000) y el completo usa <!-- kpi:modelo_n_completo -->30 (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228). En el modelo principal el coeficiente de antigüedad es positivo y alcanza p < 0,05, pero esa asociación corresponde a la submuestra que declaró kilometraje y no debe leerse como depreciación: es un artefacto de selección, no una tasa anual. Por esa razón los archivos históricos (`modelo_depreciacion.csv`, `modelo_resumen.txt`, Cuadro 5) siguen alimentados por el modelo completo y ninguna narrativa afirma una pendiente anual con p < 0,05.
+**Modelo principal frente a modelo completo.** `04_stats.py` estima ahora dos especificaciones y deja constancia en `modelo_muestra.csv`: el modelo principal (sin `hp`) usa <!-- kpi:modelo_n_principal -->592 observaciones de <!-- kpi:modelo_candidatas -->1.016 candidatas (R² = <!-- kpi:modelo_r2_principal -->0,102; p del F <!-- kpi:modelo_pf_principal -->0,000) y el completo usa <!-- kpi:modelo_n_completo -->30 (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228). En el modelo principal el coeficiente de antigüedad es positivo y alcanza p < 0,05, pero esa asociación corresponde a la submuestra que declaró kilometraje y no debe leerse como depreciación: es un artefacto de selección, no una tasa anual. Por esa razón los archivos históricos (`modelo_depreciacion.csv`, `modelo_resumen.txt`, Cuadro 5) siguen alimentados por el modelo completo y ninguna narrativa afirma una pendiente anual con p < 0,05.
 
 ### 3.2 VIF (factor de inflación de varianza)
 
@@ -65,7 +65,7 @@ Para cada variable `j`: se regresa `X_j` contra el resto y se calcula `VIF_j = 1
 
 ### 3.3 Kruskal-Wallis
 
-Se aplica a los precios por `brand_tier` (grupos con más de 5 observaciones). Resultado vigente: H = <!-- kpi:kw_h -->45,881 p = <!-- kpi:kw_p -->0,00000
+Se aplica a los precios por `brand_tier` (grupos con más de 5 observaciones). Resultado vigente: H = <!-- kpi:kw_h -->46,633 p = <!-- kpi:kw_p -->0,00000
 
 **Por qué está respaldado:** es la alternativa no paramétrica a ANOVA; no exige normalidad y compara distribuciones completas, no solo medias. Encaja con precios asimétricos y con tres grupos de distinto tamaño. Permite afirmar que **los tiers no provienen de la misma distribución de precios**, aunque el OLS no asigne un coeficiente significativo a cada dummy.
 
@@ -79,7 +79,7 @@ Compara precios usados vs nuevos con varianzas desiguales (`equal_var=False`).
 
 - `km_anormal`: `km_per_year > 40.000` o `< 500`.
 - `precio_atipico`: precio por debajo del percentil 1 o por encima del percentil 99.
-- Se reportan <!-- kpi:anomalias -->93 anomalías en la corrida vigente.
+- Se reportan <!-- kpi:anomalias -->94 anomalías en la corrida vigente.
 
 **Por qué está respaldado:** los umbrales de km/año son criterios de uso extremo, y los percentiles 1/99 son una regla robusta de colas. No eliminan filas del análisis principal: solo las señalan para revisión.
 

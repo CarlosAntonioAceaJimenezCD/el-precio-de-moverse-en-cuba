@@ -21,8 +21,8 @@ El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME
 ```bash
 cd Auxiliares
 .venv-py/bin/python herramientas/generar_mapa_ofline.py --tipos all
-.venv/bin/python herramientas/generar_mapa_ofline.py --tipos gasolinera,estacion_carga
-.venv/bin/python herramientas/generar_mapa_ofline.py --tipos concesionario,taller --out ../Data/mapas/mapa_talleres.html
+.venv-py/bin/python herramientas/generar_mapa_ofline.py --tipos gasolinera,estacion_carga
+.venv-py/bin/python herramientas/generar_mapa_ofline.py --tipos concesionario,taller --out ../Data/mapas/mapa_talleres.html
 ```
 
 `mapa_ofline.html` incluye Plotly embebido, así que funciona sin internet. Los elementos sin coordenadas se exportan a `elementos_sin_coordenadas.csv`.

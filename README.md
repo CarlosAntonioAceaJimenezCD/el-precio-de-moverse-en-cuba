@@ -1,13 +1,13 @@
 # El precio de moverse en Cuba
 
-Análisis reproducible del mercado automotor cubano: **<!-- kpi:autos_revolico -->1.014 autos únicos** de Revolico, **<!-- kpi:anuncios_marketplaces -->2.232 anuncios** de 8 marketplaces y **256 vehículos** de 11 concesionarios, consolidados con fuentes oficiales (ONEI, Gaceta Oficial, BCC) y una serie de entrevistas y encuestas.
+Análisis reproducible del mercado automotor cubano: **<!-- kpi:autos_revolico -->1.054 autos únicos** de Revolico, **<!-- kpi:anuncios_marketplaces -->2.232 anuncios** de 8 marketplaces y **256 vehículos** de 11 concesionarios, consolidados con fuentes oficiales (ONEI, Gaceta Oficial, BCC) y una serie de entrevistas y encuestas.
 
 *Ubicación:* `~/Proyectos/El precio de moverse en Cuba` · *Repositorio:* `el-precio-de-moverse-en-cuba` (https://github.com/CarlosAntonioAceaJimenezCD/el-precio-de-moverse-en-cuba) · *Actualizado:* 28/11/2026.
 
 ## Qué incluye
 
 - **Datos crudos y auditables**: anuncios, enlaces, colas de descarga y descartes exportados por categoría en `Data/CRUDO_POR_CATEGORIA/`.
-- **Base consolidada**: `Data/Revolico/revolico.sqlite` (<!-- kpi:anuncios_revolico -->10.419 anuncios, <!-- kpi:autos_revolico -->1.014 autos) y `Data/repos-autos-referencias/referencias_autos.sqlite` (25 tablas).
+- **Base consolidada**: `Data/Revolico/revolico.sqlite` (<!-- kpi:anuncios_revolico -->10.459 anuncios, <!-- kpi:autos_revolico -->1.054 autos) y `Data/repos-autos-referencias/referencias_autos.sqlite` (25 tablas).
 - **Análisis regenerable**: KPIs, benchmarks, depreciación y gráficos en `Data/analisis_rentabilidad/`.
 - **Fuentes oficiales**: los 12 anuarios del ONEI (2014–2025), 233 archivos, en `Data/fuentes-oficiales/ONEI/`.
 - **Documentación**: informe técnico, storytelling, auditoría de fuentes e índices de datos.
@@ -30,7 +30,7 @@ Data/analisis_rentabilidad/outputs/tables/kpis.csv
 Data/analisis_rentabilidad/outputs/tables/kpis_canal.csv
 ```
 
-**Resultado esperado:** <!-- kpi:anuncios_totales -->2.191 anuncios limpios (<!-- kpi:anuncios_locales -->1.500 locales + <!-- kpi:anuncios_importacion -->691 de importación), mediana local <!-- kpi:precio_mediano_usd -->21.500 USD.
+**Resultado esperado:** <!-- kpi:anuncios_totales -->2.211 anuncios limpios (<!-- kpi:anuncios_locales -->1.520 locales + <!-- kpi:anuncios_importacion -->691 de importación), mediana local <!-- kpi:precio_mediano_usd -->21.300 USD.
 
 ## Estructura
 
@@ -57,7 +57,7 @@ Los repositorios auxiliares y `Copias/` se conservan en disco pero **no se suben
 |---|---|---:|
 | Marketplaces | Autocubana, iTENCEL, Cogetucarro, Cubisima, Timbirichi, Carros.com, Apululu, VentaCuba | 2.232 anuncios |
 | Concesionarios | BDC One, Dongfeng, Changan, Chinautos, MCV, Finauto, ATR Export y otros | 256 vehículos |
-| Revolico | `autos` (tabla canónica) | <!-- kpi:autos_revolico -->1.014 autos únicos |
+| Revolico | `autos` (tabla canónica) | <!-- kpi:autos_revolico -->1.054 autos únicos |
 | Referencias externas | Repos ICD, AutosxCuba, Mercado-automotriz y otros | 3.958 anuncios ICD |
 | Oficiales | ONEI, Gaceta Oficial 65/2026, BCC, elTOQUE | 12 anuarios + normas |
 
@@ -138,7 +138,7 @@ El resultado queda en `site/` (ignorado por Git) y la configuración en `mkdocs.
 - **Alcance de la novedad:** el diferenciador declarado es de procedencia y normalización sobre datos cubanos, no de método; la última pasada no hizo búsqueda bibliográfica nueva ni lectura de texto completo (§71.7 del informe).
 - **Términos:** TRMI (tasa de cambio informal), VSN-C (visión, pasos, novedad, contribuciones), WAHA (API de WhatsApp), MTProto (protocolo de Telegram), GQL (GraphQL), SHAP (explicación de modelos), MAE (error absoluto medio), KPI (indicador), OLS (mínimos cuadrados ordinarios), UTM (parámetros de seguimiento), E-E-A-T (experiencia, pericia, autoridad y confianza), CDN (red de distribución de contenidos), long-form (texto extenso).
 - **Arquitectura y evolución:** `Data/analisis_rentabilidad/ARQUITECTURA_DATOS.md`, `Data/analisis_rentabilidad/ALCANCE_Y_RETENCION.md`, `Data/AUTOMATIZACION.md`, `Data/ESTRUCTURA_ESPACIO.md`, `Data/mapas/README.md`.
-- **Referencia:** `INFORME_TECNICO.md` (secciones 1–71.15), `Data/referencias.md` (41 entradas), `Data/CRUDO_POR_CATEGORIA/INDICE.md`, `Data/fuentes-oficiales/ONEI/README.md`, `Data/analisis_rentabilidad/MODELOS_Y_FUNCIONES.md`.
+- **Referencia:** `INFORME_TECNICO.md` (secciones 1–71.8), `Data/referencias.md` (41 entradas), `Data/CRUDO_POR_CATEGORIA/INDICE.md`, `Data/fuentes-oficiales/ONEI/README.md`, `Data/analisis_rentabilidad/MODELOS_Y_FUNCIONES.md`.
 - **Cómo hacerlo:** `Data/analisis_rentabilidad/README.md`, `Data/Revolico/chunks/README.md`.
 - **Explicación:** `Data/analisis_rentabilidad/PRESENTACION_STORYTELLING.md`, `Data/auditoria-fuentes-2026-11-23.md`, `Data/auditoria-fuentes-contenido.md`, `Data/novedades-fuentes-2026-11-23.md`, `Data/fuentes-adicionales-2026-11-20.md`, `Data/fuentes-oficiales/ONEI/ANALISIS_DATO.md`, `Data/estructura_github.md`, `Data/mapas/TIMELAPSE_CIRCUITOS.md`.
 - **Necesidades pendientes:** `Data/analisis_rentabilidad/NECESIDADES.md`.

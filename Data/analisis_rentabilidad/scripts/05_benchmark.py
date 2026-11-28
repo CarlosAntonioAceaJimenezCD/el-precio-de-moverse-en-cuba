@@ -34,7 +34,7 @@ def main():
     merged["descuento_pct"] = (
         (merged["mediana_grupo"] - merged["price_usd"]) / merged["mediana_grupo"] * 100
     ).round(1)
-    infra = merged[merged["n"] >= 2].nsmallest(30, "descuento_pct")[
+    infra = merged[merged["n"] >= 2].nlargest(30, "descuento_pct")[
         ["url", "title", "brand", "model", "year", "price_usd", "mediana_grupo", "descuento_pct"]
     ]
     infra.to_csv(cfg.TABLES / "infravalorados.csv", index=False)
