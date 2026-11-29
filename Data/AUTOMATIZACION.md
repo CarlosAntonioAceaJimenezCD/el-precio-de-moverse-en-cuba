@@ -13,7 +13,8 @@ Objetivo: que una persona abra el proyecto **dos años después** y lo encuentre
 | Job | Frecuencia | Por qué |
 |---|---|---|
 | Radar Telegram (circuitos y anuncios, 2–3 páginas) | Diario | La vista pública solo conserva mensajes recientes |
-| Revolico incremental | Cada 10 minutos | Timer `precio-revolico.timer`, sin `git push` |
+| Descubrimiento de Revolico | Cada 30 minutos | Timer `precio-revolico.timer`, 3 páginas, sin `git push` |
+| Drenaje de Revolico | Cada 5 minutos | Timer `precio-revolico-colas.timer`, 4 descargadores, comparte lock |
 | Snapshots de precio (`price_history`) | Semanal, tras Revolico | series mensuales previstas; aún no hay estimación temporal publicada |
 | Marketplaces (8 sitios) | Semanal | Más frecuencia aumenta bloqueos sin señal nueva |
 | TRMI / tipo de cambio | Semanal, con fecha de vigencia | Evita el `FX=930` clavado en `config.py` |
@@ -23,6 +24,8 @@ Objetivo: que una persona abra el proyecto **dos años después** y lo encuentre
 | Validación de calidad + `SALUD.md` | Diario | Dead-man's switch visible en el repo |
 | Metadatos pequeños a Git | Diario | Separado de los binarios grandes |
 | Publicación LFS | Bajo demanda | Chunks de 10 MiB reanudables; push por bloques cuando hay cambios |
+
+**Contrapresión:** el pipeline no supera `--max-en-vuelo` (50 anuncios sin commitear); el descubrimiento y la descarga esperan a que el procesamiento y el commit drenen. Las decisiones se vuelcan cada 20 s aunque no haya anuncios nuevos, y los estados en vuelo de corridas anteriores se recuperan al arrancar.
 
 Todo se programa en **UTC**, con `Persistent=true` y `RandomizedDelaySec=5m` para recuperarse tras apagones sin picos de carga. La semilla `SEED = 20261127` está declarada en `run_all.py` y se propaga por la variable `PROYECTO_SEED`; solo el bootstrap de `03c_comparaciones.py` la consume, porque las demás etapas son deterministas.
 

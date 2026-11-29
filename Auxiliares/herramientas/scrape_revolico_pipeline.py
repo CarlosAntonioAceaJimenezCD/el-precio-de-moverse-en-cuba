@@ -43,6 +43,27 @@ ensure_db(OUT / "pipeline_chunks" / "MANIFEST.json", QUEUE_DB)
 SNAP_DIR = OUT / "snapshots"
 SNAP_FILE = SNAP_DIR / "ultimo.json"
 BATCH = 25
+# Contrapresión: nunca tener más anuncios en vuelo de los que el pipeline puede
+# procesar y commitear. Se ajusta con --max-en-vuelo.
+MAX_EN_VUELO = 50
+
+
+def en_vuelo(c: sqlite3.Connection) -> int:
+    """Anuncios que ya entraron al pipeline y aún no se han commiteado."""
+    return int(
+        c.execute(
+            """SELECT
+               (SELECT count(*) FROM url_queue WHERE status IN ('pending','downloading') AND es_auto_candidato=1) +
+               (SELECT count(*) FROM download_queue WHERE status IN ('pending','processing')) +
+               (SELECT count(*) FROM process_queue WHERE status='pending')"""
+        ).fetchone()[0]
+    )
+
+
+def esperar_hueco(c: sqlite3.Connection) -> None:
+    """Espera a que baje la carga antes de descubrir o descargar más."""
+    while not STOP.is_set() and en_vuelo(c) >= MAX_EN_VUELO:
+        time.sleep(1)
 
 
 def conn_queue() -> sqlite3.Connection:
@@ -250,6 +271,9 @@ def discover(max_pages: int) -> None:
     for page in range(max_pages, 0, -1):
         if STOP.is_set():
             break
+        esperar_hueco(c)
+        if STOP.is_set():
+            break
         html = sr.get_html(sr.SEARCH.format(page=page))
         st = sr.state_from(html)
         found = {}
@@ -301,6 +325,7 @@ def _retry_exec(c, sql, params=()):
 def download_loop() -> None:
     c = conn_queue()
     while not STOP.is_set():
+        esperar_hueco(c)
         row = c.execute(
             "SELECT path,ad_id,sig FROM url_queue WHERE status='pending' AND es_auto_candidato=1 LIMIT 1"
         ).fetchone()
@@ -456,13 +481,16 @@ def main() -> None:
     ap.add_argument("--downloaders", type=int, default=8)
     ap.add_argument("--processors", type=int, default=4)
     ap.add_argument("--batch-size", type=int, default=25)
+    ap.add_argument("--max-en-vuelo", type=int, default=50,
+                    help="tope de anuncios sin commitear: la captura espera al procesamiento")
     ap.add_argument("--skip-unchanged", action="store_true", help="omitir anuncios cuya firma de listado no cambió (no fiable para precio)")
     ap.add_argument("--solo-colas", action="store_true", help="no descubre páginas nuevas; solo drena las colas pendientes")
     ap.add_argument("--solo-descubrimiento", action="store_true", help="solo recorre páginas hasta 2021-01-01 o fin; sin descarga ni BD")
     args = ap.parse_args()
-    global BATCH, SKIP_UNCHANGED
+    global BATCH, SKIP_UNCHANGED, MAX_EN_VUELO
     BATCH = args.batch_size
     SKIP_UNCHANGED = args.skip_unchanged
+    MAX_EN_VUELO = max(1, args.max_en_vuelo)
 
     OUT.mkdir(parents=True, exist_ok=True)
     init_queues()
@@ -519,8 +547,15 @@ def main() -> None:
 
     signal.signal(signal.SIGTERM, lambda *_: STOP.set())
     try:
+        ultimo_commit = time.monotonic()
         while not STOP.is_set():
             time.sleep(2)
+            # Las decisiones ya tomadas se vuelcan aunque no haya anuncios
+            # nuevos: sin esto la contrapresión podría esperar para siempre.
+            if time.monotonic() - ultimo_commit >= 20:
+                with lock_commit:
+                    commit_batch()
+                ultimo_commit = time.monotonic()
             q = conn_queue()
             pending = q.execute(
                 """SELECT

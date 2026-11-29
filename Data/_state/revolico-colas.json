@@ -1,0 +1,12 @@
+{
+  "status": "running",
+  "inicio": 1795981242,
+  "heartbeat_utc": "2026-11-29T19:40:42.252626+00:00",
+  "fin_utc": null,
+  "duracion_s": null,
+  "exit_code": null,
+  "ultimo_error": null,
+  "last_success_utc": null,
+  "last_failure_utc": "2026-11-29T19:40:31.994915+00:00",
+  "fallos_consecutivos": 3
+}
