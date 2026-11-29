@@ -519,11 +519,11 @@ def main() -> None:
     try:
         q.execute(
             """UPDATE url_queue SET status='pending'
-               WHERE status='downloading' AND discovered_at < datetime('now','-15 minutes')"""
+               WHERE status='downloading' AND julianday(discovered_at) < julianday('now','-15 minutes')"""
         )
         q.execute(
             """UPDATE download_queue SET status='pending'
-               WHERE status='processing' AND downloaded_at < datetime('now','-15 minutes')"""
+               WHERE status='processing' AND julianday(downloaded_at) < julianday('now','-15 minutes')"""
         )
         q.execute(
             """UPDATE url_queue SET status='pending'

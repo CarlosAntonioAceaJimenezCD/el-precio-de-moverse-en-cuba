@@ -77,12 +77,36 @@ def test_espera_y_liberacion():
         resultado["ok"] = True
 
 
+def test_recuperacion_fechas_iso():
+    """Las fechas ISO con T y zona no se comparan con datetime('now')."""
+    with tempfile.TemporaryDirectory() as d:
+        ruta = Path(d) / "q.sqlite"
+        c = preparar(ruta)
+        c.execute("ALTER TABLE url_queue ADD COLUMN discovered_at TEXT")
+        c.execute("ALTER TABLE download_queue ADD COLUMN downloaded_at TEXT")
+        c.execute("INSERT INTO url_queue (path,status,es_auto_candidato) VALUES ('/viejo','downloading',1)")
+        c.execute("UPDATE url_queue SET discovered_at='2026-11-28T21:00:00+00:00'")
+        c.execute("INSERT INTO download_queue (id,status) VALUES ('viejo','processing')")
+        c.execute("UPDATE download_queue SET downloaded_at='2026-11-28T21:00:00+00:00'")
+        c.commit(); c.close()
+        for sql in (
+            "UPDATE url_queue SET status='pending' WHERE status='downloading' AND julianday(discovered_at) < julianday('now','-15 minutes')",
+            "UPDATE download_queue SET status='pending' WHERE status='processing' AND julianday(downloaded_at) < julianday('now','-15 minutes')",
+        ):
+            c2 = sqlite3.connect(ruta)
+            c2.execute(sql); c2.commit()
+            assert c2.total_changes == 1, sql
+            c2.close()
+
+
 def main():
     test_conteo()
     print("OK test_conteo")
     test_espera_y_liberacion()
     print("OK test_espera_y_liberacion")
-    print("2 pruebas superadas")
+    test_recuperacion_fechas_iso()
+    print("OK test_recuperacion_fechas_iso")
+    print("3 pruebas superadas")
 
 
 if __name__ == "__main__":
