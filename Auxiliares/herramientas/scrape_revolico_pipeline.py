@@ -485,6 +485,26 @@ def main() -> None:
     ensure_main_tables(m)
     m.close()
 
+    # Recuperación de estados en vuelo de corridas anteriores terminadas por
+    # timeout: sin esto el bucle nunca ve las colas vacías y no hace commit final.
+    q = conn_queue()
+    try:
+        q.execute(
+            """UPDATE url_queue SET status='pending'
+               WHERE status='downloading' AND discovered_at < datetime('now','-15 minutes')"""
+        )
+        q.execute(
+            """UPDATE download_queue SET status='pending'
+               WHERE status='processing' AND downloaded_at < datetime('now','-15 minutes')"""
+        )
+        q.execute(
+            """UPDATE url_queue SET status='pending'
+               WHERE status='failed' AND error LIKE '%locked%'"""
+        )
+        print(f"Recuperados en vuelo: {q.total_changes}", flush=True)
+    finally:
+        q.close()
+
     threads = []
     if args.solo_colas:
         print("Modo solo-colas: sin descubrimiento de páginas nuevas", flush=True)
@@ -499,7 +519,7 @@ def main() -> None:
 
     signal.signal(signal.SIGTERM, lambda *_: STOP.set())
     try:
-        while True:
+        while not STOP.is_set():
             time.sleep(2)
             q = conn_queue()
             pending = q.execute(

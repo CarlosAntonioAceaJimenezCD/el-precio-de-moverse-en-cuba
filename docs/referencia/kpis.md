@@ -6,14 +6,14 @@ Página de referencia generada desde los CSV del pipeline. Si cambia el análisi
 
 | metrica | valor |
 |---|---|
-| anuncios_totales | 2211.0 |
-| anuncios_locales | 1520.0 |
+| anuncios_totales | 2218.0 |
+| anuncios_locales | 1527.0 |
 | anuncios_importacion | 691.0 |
-| anuncios_usados_locales | 1499.0 |
+| anuncios_usados_locales | 1506.0 |
 | anuncios_nuevos_locales | 21.0 |
 | marcas_distintas | 50.0 |
-| precio_medio_usd | 28190.92 |
-| precio_mediano_usd | 21300.0 |
+| precio_medio_usd | 28149.96 |
+| precio_mediano_usd | 21400.0 |
 | anio_mediano | 2020.0 |
 | km_medianos | 30000.0 |
 | antiguedad_media | 8.1 |
@@ -24,7 +24,7 @@ Página de referencia generada desde los CSV del pipeline. Si cambia el análisi
 |---|---|---|---|---|
 | importacion | usado | 691 | 26000.0 | 27046.22 |
 | local | nuevo | 21 | 24623.66 | 24729.59 |
-| local | usado | 1499 | 21300.0 | 28190.92 |
+| local | usado | 1506 | 21400.0 | 28149.96 |
 
 ## Coeficientes del modelo
 

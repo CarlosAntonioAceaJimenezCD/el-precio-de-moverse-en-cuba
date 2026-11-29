@@ -13,7 +13,7 @@ SALUD_MD = ROOT / "Data/auditoria/SALUD.md"
 ALERTAS = ROOT / "Data/_estado/alertas.jsonl"
 STALE = ROOT / "Data/_estado/ALERTA.stale"
 PERIODOS = {
-    "revolico": 1.5, "circuitos": 24, "marketplaces": 168, "snapshots": 168,
+    "revolico": 1.5, "revolico-colas": 0.2, "circuitos": 24, "marketplaces": 168, "snapshots": 168,
     "fx": 168, "onei": 2160, "analisis": 168, "sitio": 168, "salud": 24,
     "calidad": 168,
 }
