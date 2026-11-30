@@ -787,7 +787,7 @@ The database is **not versioned as a single file**. Every 10 minutes a systemd t
 | Última ejecución / Last run | Tamaño / Size | Partes / Chunks | SHA-256 (inicio) | Reconstrucción / Rebuild |
 |---|---|---|---|---|
 <!-- SYNC_REVOLICO -->
-| 2026-11-29T20:03:21+00:00 | 904740864 B | 54 partes de 16 MiB | `9147f5d8162102b4…` | Reconstruir con `reconstruir_revolico.py` / Rebuild with `reconstruir_revolico.py` |
+| 2026-11-30T19:37:00+00:00 | 912211968 B | 55 partes de 16 MiB | `081db6869f56de07…` | Reconstruir con `reconstruir_revolico.py` / Rebuild with `reconstruir_revolico.py` |
 
 ## 15. Eficiencia de Telegram, WhatsApp y Facebook / Efficiency of Telegram, WhatsApp and Facebook
 
@@ -1403,11 +1403,11 @@ La BD pasó de 951 a **961 anuncios** (961 URLs únicas, `integrity_check=ok`). 
 
 ## 59. Storytelling alineado con los datos finales (23/11/2026)
 
-Se actualizó `PRESENTACION_STORYTELLING.md` con la narrativa vigente, conservando la voz y la estructura originales. El relato ahora usa **<!-- kpi:autos_revolico -->1.069 autos únicos**, **<!-- kpi:anuncios_totales -->2.218 anuncios limpios** (<!-- kpi:anuncios_locales -->1.527 locales y <!-- kpi:anuncios_importacion -->691 de importación), mediana local de **<!-- kpi:precio_mediano_usd -->21.400 USD**, kilometraje mediano de **<!-- kpi:km_medianos -->30.000 km**, <!-- kpi:marcas_distintas -->50 marcas, <!-- kpi:grupos_benchmark -->117 grupos comparables y <!-- kpi:anomalias -->94 anomalías (corrida vigente del 27/11/2026; los valores se actualizan solos en `outputs/tables/kpis.csv`). La caída del transporte de pasajeros según el ONEI y los diez anuncios nuevos de iTENCEL entraron en la historia sin convertirla en una explicación técnica.
+Se actualizó `PRESENTACION_STORYTELLING.md` con la narrativa vigente, conservando la voz y la estructura originales. El relato ahora usa **<!-- kpi:autos_revolico -->1.190 autos únicos**, **<!-- kpi:anuncios_totales -->2.218 anuncios limpios** (<!-- kpi:anuncios_locales -->1.527 locales y <!-- kpi:anuncios_importacion -->691 de importación), mediana local de **<!-- kpi:precio_mediano_usd -->21.400 USD**, kilometraje mediano de **<!-- kpi:km_medianos -->30.000 km**, <!-- kpi:marcas_distintas -->50 marcas, <!-- kpi:grupos_benchmark -->117 grupos comparables y <!-- kpi:anomalias -->94 anomalías (corrida vigente del 27/11/2026; los valores se actualizan solos en `outputs/tables/kpis.csv`). La caída del transporte de pasajeros según el ONEI y los diez anuncios nuevos de iTENCEL entraron en la historia sin convertirla en una explicación técnica.
 
 La depreciación se reformuló con honestidad: el modelo actual no encuentra una pendiente anual significativa tras corregir el kilometraje, y la prima premium dejó de afirmarse como cifra. El modelo completo (con `hp`), frente al modelo principal sin ese término, dispone de **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.018 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228), límite que se registra explícitamente en `MODELOS_Y_FUNCIONES.md`. Se aplicaron las skills de marketing y SEO para cifras concretas y enlaces internos, y las de voz propia y edición quirúrgica para preservar el estilo del autor. Se añadió además un **apéndice visual** con cinco cuadros y seis gráficos reales; el texto solo deja referencias discretas entre paréntesis, de modo que las tablas y figuras puedan insertarse sin romper la narrativa.
 
-**EN.** Updated the storytelling to the final dataset while preserving the author's voice: <!-- kpi:autos_revolico -->1.069 unique cars, <!-- kpi:anuncios_totales -->2.218 clean listings, <!-- kpi:precio_mediano_usd -->21.400 USD median and a statistically honest depreciation narrative.
+**EN.** Updated the storytelling to the final dataset while preserving the author's voice: <!-- kpi:autos_revolico -->1.190 unique cars, <!-- kpi:anuncios_totales -->2.218 clean listings, <!-- kpi:precio_mediano_usd -->21.400 USD median and a statistically honest depreciation narrative.
 
 ---
 
