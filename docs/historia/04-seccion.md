@@ -8,7 +8,28 @@ Los autos de uso medio —los que trabajan, cargan y recorren la ciudad todos lo
 
 Esto cambia la decisión de compra. Quien mira solo el precio de entrada puede terminar pagando más al salir. En una primera lectura parecía que la marca funcionaba como un **seguro de valor**; con los datos corregidos, esa prima premium dejó de ser significativa y ya no podemos ponerle un número fijo. Lo que permanece es la dispersión: en un mercado donde la divisa se mueve todos los días, la diferencia termina sintiéndose en la reventa.
 
-*Apoyo: [Cuadro 5](apendice.md#cuadro-5) y [Gráfico 5](apendice.md#grafico-5).*
+??? info "Cuadro 5 — ver datos"
+
+<a id="cuadro-5"></a>
+
+    Modelo de depreciación (coeficientes vigentes)
+
+    | Término | Coeficiente | p_valor |
+    |---|---:|---:|
+    | Intercepto | <!-- kpi:coef_intercept -->11,5480 | <!-- kpi:p_intercept -->0,000 |
+    | Económico | <!-- kpi:coef_tier_economico -->-1,0725 | <!-- kpi:p_tier_economico -->0,141 |
+    | Medio | <!-- kpi:coef_tier_medio -->-0,7637 | <!-- kpi:p_tier_medio -->0,198 |
+    | Premium | <!-- kpi:coef_tier_premium -->0,6197 | <!-- kpi:p_tier_premium -->0,396 |
+    | Antigüedad | <!-- kpi:coef_car_age -->-0,0819 | <!-- kpi:p_car_age -->0,073 |
+    | log(km) | <!-- kpi:coef_log_km -->-0,0462 | <!-- kpi:p_log_km -->0,335 |
+    | Potencia | <!-- kpi:coef_hp -->-0,0007 | <!-- kpi:p_hp -->0,717 |
+    | Condición | <!-- kpi:coef_condition -->-0,0392 | <!-- kpi:p_condition -->0,730 |
+
+    Ningún coeficiente resulta estadísticamente significativo con la base actual. Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->30 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->593 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
+
+??? tip "Gráfico 5 — ver precio vs km"
+
+    <a id="grafico-5"></a> [Gráfico 5. Precio vs km](../graficos/05_km_precio.html)
 
 ---
 

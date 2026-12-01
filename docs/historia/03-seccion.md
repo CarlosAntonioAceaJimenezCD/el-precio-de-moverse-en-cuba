@@ -10,7 +10,9 @@ Con esa muestra apareció el mercado. El precio mediano del usado local era de *
 
 El dato más fuerte ya no es una curva única, sino una división: el mercado local y el importado no se mueven igual. Con **<!-- kpi:grupos_benchmark -->117 grupos** de marca, modelo y año comparables y **<!-- kpi:infravalorados -->30 oportunidades infravaloradas**, la diferencia entre comprar bien y comprar mal puede medirse en miles de dólares.
 
-*Apoyo: [Gráfico 1](apendice.md#grafico-1) y [Gráfico 2](apendice.md#grafico-2).*
+??? tip "Gráficos 1 y 2 — ver distribución"
+
+    <a id="grafico-1"></a> [Gráfico 1. Distribución de precios](../graficos/01_precios.html) · <a id="grafico-2"></a> [Gráfico 2. Distribución por año](../graficos/02_anios.html)
 
 > *Encontramos un mercado pequeño, sí, pero con suficiente estructura para dejar de improvisar.*
 

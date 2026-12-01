@@ -34,6 +34,11 @@ Data/Revolico/.revolico_sync.lock
 Data/Revolico/revolico.sqlite
 Data/Revolico/pipeline.sqlite
 Data/Revolico/partes/
+
+# Partes de trabajo del capturador: se reconstruyen desde chunks/*.bin (LFS).
+# Nunca se versionan: cada parte mide 16 MiB y un git add -A las arrastraba.
+Data/Revolico/revolico_parts_*/
+
 Data/mapas/circuitos_estado.sqlite
 
 # Estado interno del script de informe / Internal report script state

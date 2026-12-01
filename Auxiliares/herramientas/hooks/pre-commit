@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Guardia de commits: impide versionar derivados de SQLite y blobs grandes.
+# Instalado como .git/hooks/pre-commit (symlink), sin tocar core.hooksPath.
+set -euo pipefail
+
+# Medido en este repositorio: el blob legítimo más grande son 28,3 MB (anuario ONEI).
+LIMITE_BYTES=$((32 * 1024 * 1024))
+
+mapfile -d '' -t rutas < <(git diff --cached --name-only -z --diff-filter=ACMR)
+((${#rutas[@]} > 0)) || exit 0
+
+derivados=()
+for ruta in "${rutas[@]}"; do
+  case "$ruta" in
+    Data/Revolico/revolico_parts_*/*) derivados+=("$ruta") ;;
+  esac
+done
+if ((${#derivados[@]} > 0)); then
+  printf 'pre-commit: las partes de revolico.sqlite no se versionan:\n' >&2
+  printf '  %s\n' "${derivados[@]}" >&2
+  printf 'Usá Data/Revolico/chunks/*.bin (Git LFS) o reconstruí las partes.\n' >&2
+  exit 1
+fi
+
+total=0
+for ruta in "${rutas[@]}"; do
+  oid=$(git rev-parse ":$ruta" 2>/dev/null) || continue
+  total=$((total + $(git cat-file -s "$oid")))
+done
+if ((total > LIMITE_BYTES)); then
+  printf 'pre-commit: el commit suma %d B de blobs (límite %d B).\n' "$total" "$LIMITE_BYTES" >&2
+  printf 'Los datos grandes van a chunks/*.bin con Git LFS, no como archivos normales.\n' >&2
+  exit 1
+fi

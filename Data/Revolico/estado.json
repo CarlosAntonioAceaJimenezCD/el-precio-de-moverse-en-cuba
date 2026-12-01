@@ -1,12 +1,12 @@
 {
-  "actualizado_utc": "2026-11-30T23:26:20+00:00",
-  "db_bytes": 912211968,
-  "db_sha256": "081db6869f56de07096d7a2319bad0d20a9aa17a6b6f8b55f20a0ddfdea25b27",
+  "actualizado_utc": "2026-12-01T01:00:48+00:00",
+  "db_bytes": 912539648,
+  "db_sha256": "40496eb0c8f950ecbe2473a26fe1f041cf7aedfdcc6200dc256e4d7792bf21b3",
   "tamano_parte": 16777216,
   "partes": [
     {
       "name": "revolico.sqlite.part001",
-      "sha256": "e31ab9d87226c380155767f5992176a8fbbd895a74fa5ed8f230c5905b12831e",
+      "sha256": "dc15a48453245e46e7d46a0a9fe227617f564947fab2d40bfd5b5ab84953e236",
       "orden": 1
     },
     {
@@ -21,12 +21,12 @@
     },
     {
       "name": "revolico.sqlite.part004",
-      "sha256": "2a0db0ddf7b2eb6dc5eb90ad2894f8fbe03128aa65b8feca7d5e7c432a1c9d3c",
+      "sha256": "9ec57241bc1d98b38521dfee4c058d44249ffabdfa0a5760f36b85f5cd95d750",
       "orden": 4
     },
     {
       "name": "revolico.sqlite.part005",
-      "sha256": "92a86368314ad87c32022b9c82af1c5928dc27916c829c40a618401a09cb5bd8",
+      "sha256": "6a0dba168c2366846f9851b9e0248027c5d72000586f023c6319ebe91fc1b482",
       "orden": 5
     },
     {
@@ -46,22 +46,22 @@
     },
     {
       "name": "revolico.sqlite.part009",
-      "sha256": "6285c0ca34682f471ff2658fe68ecf58fdb3dd81bee6a69b6166e7255e63414d",
+      "sha256": "6ead4aad78791bab20244fd475ee25451e77e8ceb2d6bf32b9f03814a2879ffa",
       "orden": 9
     },
     {
       "name": "revolico.sqlite.part010",
-      "sha256": "0e27ff61ca8e61b59d62c0262ac3567f86dcc864b635eb672038870ed3ca0706",
+      "sha256": "c12ea20a937876369972bcdc21a69f4b31e70ae82cb2bafc1e0d4b82a7ebdbe5",
       "orden": 10
     },
     {
       "name": "revolico.sqlite.part011",
-      "sha256": "13aa21926d0ec67b3ed4c7f542ac5eb29f7e9fc75913663be7df288394d55589",
+      "sha256": "759f4936f8ddccf40ca6f1ef2cd3f9d85e6df7d4df511d10a4b5120cc5c7874c",
       "orden": 11
     },
     {
       "name": "revolico.sqlite.part012",
-      "sha256": "2d13b34ab0c158b3b917a532c9e3d71daac047b84c51ec1e9f2f009da4b6a540",
+      "sha256": "c74c03caa65caa2863d58efc815add6cf61ebb16c62a6f7defcf87ad926bc992",
       "orden": 12
     },
     {
@@ -91,17 +91,17 @@
     },
     {
       "name": "revolico.sqlite.part018",
-      "sha256": "2b9b45d1160c4012376f1f742120efc9b540e15a6e3603fc3d72fd9d5c50dfeb",
+      "sha256": "59316af7fb2098141e7c332a11c5be4661d58117ab699e173e059f7de93cb7c9",
       "orden": 18
     },
     {
       "name": "revolico.sqlite.part019",
-      "sha256": "f86ccf8e8d2347b0aa0f6db3c313d0fcc1f63eab564eb6849f83cea680a5bd84",
+      "sha256": "571f86e713f43663167e31afe866b41ee0570cb9bafcc2eb629aea3c4f941863",
       "orden": 19
     },
     {
       "name": "revolico.sqlite.part020",
-      "sha256": "311524da890955efc7ab67dc007fc79a91745ba77fedf7f671fe13e5a59a8fa8",
+      "sha256": "d175e3488628db579b12860ffe2fc1943084ebccf8536ca9957ec8013acdfe7b",
       "orden": 20
     },
     {
@@ -121,7 +121,7 @@
     },
     {
       "name": "revolico.sqlite.part024",
-      "sha256": "7dda41f08b8246a9d3d5e1b042687efd6562a2a2cc0271e6972c57ecd8fd22d9",
+      "sha256": "54fe9b1842a5e969bec12286bd3831d1c9c5a662fac07dd5c1ea0610487515c3",
       "orden": 24
     },
     {
@@ -161,17 +161,17 @@
     },
     {
       "name": "revolico.sqlite.part032",
-      "sha256": "8cfbe550559cf899ca41eceb12a987973672741cda940da047022e423e9f703d",
+      "sha256": "e867133b90f158abc12c685a8c3258b2709853e90adec4730976803d697bccdd",
       "orden": 32
     },
     {
       "name": "revolico.sqlite.part033",
-      "sha256": "ff59954c990e2f200d976604235f3d8411bd3f479d9bedb1822f2760b24a24b5",
+      "sha256": "769ca1d44a501778c18d0958916de99caf2edfbde4932d1f04e24690dc0971f0",
       "orden": 33
     },
     {
       "name": "revolico.sqlite.part034",
-      "sha256": "029fd25fab8fe374114ae249e0ecba6a60215112293141758fc92d2859621a17",
+      "sha256": "8d84b8b9267874dcf10c68ee6ff3310e3b34ec0e26ab7abb2f9ef2f038039ef8",
       "orden": 34
     },
     {
@@ -201,7 +201,7 @@
     },
     {
       "name": "revolico.sqlite.part040",
-      "sha256": "92c89ce5c76ac6c763c34cd7d5ec675cf70def84c6c126260ba322c665a0c5ba",
+      "sha256": "651ecf6bc75fdf3a38048d60a26df300dd4f6a42ad1e37d7591c863f98e197df",
       "orden": 40
     },
     {
@@ -231,7 +231,7 @@
     },
     {
       "name": "revolico.sqlite.part046",
-      "sha256": "dd4e61883375a9f0da3916db2acc605e2179d325aefbe4da682a06ad21b48591",
+      "sha256": "cfd9c06aae3d4fdce9dbb4d39bffc805e6e6485d9ad3e74efac1da962526620c",
       "orden": 46
     },
     {
@@ -246,37 +246,37 @@
     },
     {
       "name": "revolico.sqlite.part049",
-      "sha256": "cb453d2ebf60f2669d04704c175daec9ab2caee35922b1e042f772dc81fdd288",
+      "sha256": "b7192710c68fc8c50ff9535d81040e03cdf9d02d54f72e1fbac473d745bc5eea",
       "orden": 49
     },
     {
       "name": "revolico.sqlite.part050",
-      "sha256": "de6e88c8506347832194472c5b113375760570f2090c027a0417685d12b422d3",
+      "sha256": "d1eeea1c5b15cfb1cd035e016ef3d0c6e8f716858db03b11856cd6f9dd624f54",
       "orden": 50
     },
     {
       "name": "revolico.sqlite.part051",
-      "sha256": "38636b20632d728157eaaad7f8850b07f75f6a434b63508f9a7ad5b305ab5f94",
+      "sha256": "65f8e2053e5917fd1dc46949c49e8950cdc5ba01d7648e41407f3eb1223468e2",
       "orden": 51
     },
     {
       "name": "revolico.sqlite.part052",
-      "sha256": "8489790e9c3804bbc88ce3c983dd4b2abd4aaefaa3a119ac19adbe259044e08f",
+      "sha256": "1388d79e2b22dc948b12c16370fd665cf68e52648d6e94865622c0a828f9cd87",
       "orden": 52
     },
     {
       "name": "revolico.sqlite.part053",
-      "sha256": "e89bb4cf1ab6b7b96eb95ddf519f6e54c01eb62305aa6adb480bf405ec008658",
+      "sha256": "017f6ba0aa39af87f5480bbe4826ad3256ab728020559dd07cd6152ad8624c38",
       "orden": 53
     },
     {
       "name": "revolico.sqlite.part054",
-      "sha256": "fe4662c3486bd552214c92092f71fd1c7608c0f9a7c4b770abe51b55114e9aef",
+      "sha256": "c60625ecce0947a4892dbd1e8a4917c6daafbf78ef49300dbac144a622fea033",
       "orden": 54
     },
     {
       "name": "revolico.sqlite.part055",
-      "sha256": "3aeb423861c7c3e6f56d2817c4690374441d64dd3dd7e0ee6c33bd5a499e606e",
+      "sha256": "7ba95aa118ed67b475248f8c8a6e200903678abb5538cfd5c0a503a485abaa09",
       "orden": 55
     }
   ],

@@ -15,10 +15,12 @@ markdown_extensions:
   - toc:
       permalink: true
   - admonition
+  - pymdownx.details
   - attr_list
 nav:
   - Inicio: index.md
   - Panel interactivo: dashboard.html
+  - Galería de gráficos: graficos/index.md
   - Historia:
     - Introducción: historia/index.md
     - "1. El punto de partida: moverse en Cuba": historia/01-seccion.md

@@ -6,7 +6,7 @@
 
 En Cuba, moverse no se decide por un precio: se decide por cuánto costará mañana. Esta es la historia de un mercado donde el combustible cambia con la divisa, el ómnibus ya no llega como antes y el carro propio se volvió infraestructura doméstica.
 
-[Empieza por el principio](#1-por-qué-moverse-en-cuba-cuesta-más-de-lo-que-parece) · [Mira los números](../referencia/kpis.md) · [Consulta los modelos](../referencia/modelos.md)
+[Empieza por el principio](01-seccion.md) · [Mira los números](../referencia/kpis.md) · [Consulta los modelos](../referencia/modelos.md)
 
 Datos y método: [informe técnico](../referencia/informe.md) · [auditoría de fuentes](../fuentes/auditoria.md) · [análisis de los anuarios](../fuentes/anuarios.md).
 

@@ -34,7 +34,37 @@ Con **<!-- kpi:marcas_distintas -->50 marcas** y **<!-- kpi:grupos_benchmark -->
 
 El uso de herramientas de IA en la redacción y el análisis se declara en §69 del `INFORME_TECNICO.md`.
 
-*Apoyo: [Cuadro 1](apendice.md#cuadro-1) y [Cuadro 2](apendice.md#cuadro-2).*
+??? info "Cuadro 1 — ver datos"
+
+<a id="cuadro-1"></a>
+
+    KPIs del mercado
+
+    | Métrica | Valor |
+    |---|---:|
+    | Anuncios limpios | <!-- kpi:anuncios_totales -->2.218 |
+    | Locales | <!-- kpi:anuncios_locales -->1.527 |
+    | De importación | <!-- kpi:anuncios_importacion -->691 |
+    | Usados locales | <!-- kpi:anuncios_usados_locales -->1.506 |
+    | Nuevos locales | <!-- kpi:anuncios_nuevos_locales -->21 |
+    | Marcas distintas | <!-- kpi:marcas_distintas -->50 |
+    | Precio medio local | <!-- kpi:precio_medio_usd -->28.149,96 USD |
+    | Precio mediano local | <!-- kpi:precio_mediano_usd -->21.400 USD |
+    | Año mediano | <!-- kpi:anio_mediano -->2020 |
+    | Kilometraje mediano | <!-- kpi:km_medianos -->30.000 km |
+    | Antigüedad media | <!-- kpi:antiguedad_media -->8,1 años |
+
+??? info "Cuadro 2 — ver datos"
+
+<a id="cuadro-2"></a>
+
+    Mercado local e importación
+
+    | Canal | Tipo | Anuncios | Mediana USD | Media USD |
+    |---|---|---:|---:|---:|
+    | Importación | Usado | <!-- kpi:anuncios_importacion -->691 | <!-- kpi:mediana_importacion -->26.000 USD | <!-- kpi:media_importacion -->27.046,22 USD |
+    | Local | Nuevo | 21 | 24.623,66 | 24.729,59 |
+    | Local | Usado | <!-- kpi:anuncios_usados_locales -->1.506 | <!-- kpi:mediana_local -->21.400 USD | <!-- kpi:media_local_usada -->28.149,96 USD |
 
 Estas cuatro preguntas tienen respuesta, pero estaban dispersas en anuncios, catálogos, resoluciones y conversaciones. Este proyecto nace para juntarlas.
 

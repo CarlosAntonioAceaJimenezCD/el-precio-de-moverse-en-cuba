@@ -8,7 +8,22 @@ Durante décadas, esa fue la ecuación: esperar, adaptarse, llegar tarde.
 
 El ONEI lo pone en números: en 2025 se transportaron **781 millones de pasajeros**, un 59 % menos que en 2019. En ómnibus fueron 324 millones, un 71 % menos. Detrás de esa caída no hay una sola causa, sino una cadena de restricciones que cualquier familia reconoce.
 
-*Apoyo: [Cuadro 3](apendice.md#cuadro-3).*
+??? info "Cuadro 3 — ver datos"
+
+<a id="cuadro-3"></a>
+
+    Pasajeros transportados (ONEI, millones)
+
+    | Año | Total | En ómnibus |
+    |---|---:|---:|
+    | 2014 | 1.855,8 | 1.037,4 |
+    | 2019 | 1.899,9 | 1.102,2 |
+    | 2020 | 1.118,7 | 622,8 |
+    | 2021 | 749,5 | 502,2 |
+    | 2022 | 1.010,6 | 557,9 |
+    | 2023 | 1.006,4 | 479,0 |
+    | 2024 | 880,9 | 357,5 |
+    | 2025 | 781,1 | 324,0 |
 
 Y cuando el ómnibus no llega, aparece el taxi. Hoy también aparecen los **triciclos eléctricos**, que se han vuelto una parte común del paisaje urbano.
 
