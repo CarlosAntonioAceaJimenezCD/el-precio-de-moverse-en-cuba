@@ -100,6 +100,25 @@ Consumo estimado con las peticiones condicionales ya implementadas:
 
 Son estimaciones de diseño, no mediciones de facturación. El punto clave: con ETag/Last-Modified el coste de **comprobar** si hay novedades es despreciable; el ancho de banda se gasta solo cuando el contenido cambia. Para reducirlo más: limitar páginas por sitio, programar de madrugada y guardar solo HTML que cambió. Cada fase tiene criterio de «listo» medible en el informe técnico.
 
+## 6c. Publicar sin subir cientos de MB
+
+El capturador escribe `Data/Revolico/revolico_parts_*/` con partes de 16 MiB de la base viva. Son **derivados de trabajo**: se reconstruyen desde `chunks/*.bin` (Git LFS) y no se versionan. Un `git add -A` los metió una vez como blobs crudos (896 MiB) y la subida se truncó a mitad. Hay tres barreras:
+
+1. `.gitignore` excluye `Data/Revolico/revolico_parts_*/`. No aparecen en `git status` ni entran con `git add -A`.
+2. `Auxiliares/herramientas/hooks/pre-commit`, instalado como symlink en `.git/hooks/pre-commit`, rechaza esa ruta aunque se fuerce con `git add -f` y rechaza cualquier commit cuyos blobs superen 32 MiB. El umbral se fijó midiendo el blob legítimo más grande del repositorio: 28,3 MB (anuario del ONEI). Los punteros LFS pesan ~130 B, así que pasan sin problema. El guardia tarda ~12 ms y no toca `core.hooksPath`, por lo que los hooks de Git LFS siguen activos.
+3. `Auxiliares/herramientas/publicar.sh "mensaje"` hace `git add` solo de texto, código y configuración, ejecuta el guardia, commitea y pushea. Si se le pasan rutas, usa solo esas.
+
+```bash
+Auxiliares/herramientas/publicar.sh "docs: tema"
+Auxiliares/herramientas/publicar.sh "datos: tema" ruta/a/archivo.csv
+```
+
+En un clon nuevo hay que reinstalar el symlink: `ln -s ../../Auxiliares/herramientas/hooks/pre-commit .git/hooks/pre-commit`. Para publicar datos grandes se usa `db_chunks.py split` → `Data/Revolico/chunks/*.bin` con LFS y su `MANIFEST.json`, nunca las carpetas de trabajo.
+
+`precio-push-migas.service` quedó inactivo con un override que lo deja en `/bin/true`: su script original terminaba en `git reset --hard` y podía descartar trabajo local. Se revierte borrando `~/.config/systemd/user/precio-push-migas.service.d/override.conf`.
+
+Prueba sin red: `bash Auxiliares/herramientas/test_publicar_seguro.sh` verifica las cuatro barreras.
+
 ## 7. Límites que hay que aceptar
 
 La vista pública de Telegram es un **radar de novedades**, no una serie histórica: ~20 mensajes por página, ventana de ~8 días, sin garantía de ediciones o borrados. Los selectores y la tasa de cambio envejecen: la automatización avisa y degrada con elegancia, pero no sustituye una revisión trimestral de 30 minutos. Eso, escrito aquí, es parte de que el proyecto sea confiable en 2028.
