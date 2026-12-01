@@ -56,11 +56,13 @@ def dividir_historia() -> None:
             titulo_nav = titulo
         cuerpo = "## " + bloque
         cuerpo = cuerpo.replace("## " + titulo, "# " + titulo, 1)
+        # Los apoyos ya viven dentro de cada sección, así que los anclajes se
+        # generan en todos los bloques, no solo en el apéndice.
+        cuerpo = re.sub(r'(?m)^<a id="cuadro-(\d+)"></a>', r'<a id="cuadro-\1"></a>', cuerpo)
+        cuerpo = re.sub(r'(?m)^<a id="grafico-(\d+)"></a>', r'<a id="grafico-\1"></a>', cuerpo)
         if archivo == "apendice.md":
             cuerpo = cuerpo.replace("# Anexo: cuadros y gráficos\n",
                                     "# Anexo: cuadros y gráficos\n\n<a id=\"apoyos\"></a>\n", 1)
-            cuerpo = re.sub(r"(?m)^### Cuadro (\d+)\.", r'<a id="cuadro-\1"></a>\n\n### Cuadro \1.', cuerpo)
-            cuerpo = re.sub(r"(?m)^- \[Gráfico (\d+)\.", r'<a id="grafico-\1"></a>\n\n- [Gráfico \1.', cuerpo)
         escribir(DOCS / "historia" / archivo, limpiar(cuerpo, "historia"))
         nombres.append((titulo_nav, "historia/" + archivo))
     (ANA / "_nav_historia.txt").write_text(
@@ -179,10 +181,12 @@ def generar_mkdocs() -> None:
         "  - toc:",
         "      permalink: true",
         "  - admonition",
+        "  - pymdownx.details",
         "  - attr_list",
         "nav:",
         "  - Inicio: index.md",
         "  - Panel interactivo: dashboard.html",
+        "  - Galería de gráficos: graficos/index.md",
         "  - Historia:",
         "    - Introducción: historia/index.md",
     ]
@@ -214,8 +218,23 @@ def generar_mkdocs() -> None:
 def copiar_graficos() -> None:
     dest = DOCS / "graficos"
     dest.mkdir(parents=True, exist_ok=True)
+    nombres = {
+        "01_precios": "Distribución de precios",
+        "02_anios": "Distribución por año",
+        "03_marcas": "Top marcas",
+        "04_tiers": "Precio por tier",
+        "05_km_precio": "Precio vs km",
+        "06_edad_precio": "Precio vs antigüedad",
+    }
     for f in (ANA / "outputs/charts").glob("*.html"):
         shutil.copy2(f, dest / f.name)
+    lineas = [
+        "# Galería de gráficos", "",
+        "Cada gráfico es un documento interactivo generado desde los CSV vigentes.", "",
+    ]
+    for clave, titulo in nombres.items():
+        lineas.append(f"- [{titulo}]({clave}.html)")
+    escribir(dest / "index.md", "\n".join(lineas) + "\n")
     print("graficos copiados:", len(list(dest.glob('*.html'))))
 
 
