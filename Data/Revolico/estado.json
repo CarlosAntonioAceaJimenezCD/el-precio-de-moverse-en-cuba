@@ -1,107 +1,107 @@
 {
-  "actualizado_utc": "2026-12-01T01:00:48+00:00",
-  "db_bytes": 912539648,
-  "db_sha256": "40496eb0c8f950ecbe2473a26fe1f041cf7aedfdcc6200dc256e4d7792bf21b3",
+  "actualizado_utc": "2026-12-02T20:51:43+00:00",
+  "db_bytes": 927465472,
+  "db_sha256": "aefd32ba587839d75668691d807edec754d008fd72726aef735b1e215032b6c0",
   "tamano_parte": 16777216,
   "partes": [
     {
       "name": "revolico.sqlite.part001",
-      "sha256": "dc15a48453245e46e7d46a0a9fe227617f564947fab2d40bfd5b5ab84953e236",
+      "sha256": "cb99042fa24d1ab08c6c1849668d0286b53bcaa8342844f0ad2afecdf6a2ff48",
       "orden": 1
     },
     {
       "name": "revolico.sqlite.part002",
-      "sha256": "febfccc9e0519dfdff6dea98283a33eae61a68fbb8b09799ff2ff774ff73343b",
+      "sha256": "62bf02bb6f0ecb45758d83e1bc19534e48b48d6bfc895a3c1412f5c0618ebe42",
       "orden": 2
     },
     {
       "name": "revolico.sqlite.part003",
-      "sha256": "4c1cf7501efac4c093f1072c87d528c772be15b098e3c8e2ecb8af78429847f0",
+      "sha256": "b532439dfbab8f64655873ff334046b61f6f7a47bb94bd68867e84d85d395be5",
       "orden": 3
     },
     {
       "name": "revolico.sqlite.part004",
-      "sha256": "9ec57241bc1d98b38521dfee4c058d44249ffabdfa0a5760f36b85f5cd95d750",
+      "sha256": "98b0357f760ce8908db7f3130c7220f911fd55c1eaf5605e4a744a064f5b0c6c",
       "orden": 4
     },
     {
       "name": "revolico.sqlite.part005",
-      "sha256": "6a0dba168c2366846f9851b9e0248027c5d72000586f023c6319ebe91fc1b482",
+      "sha256": "a5096d848fda604958132b2e1915904455a4396c9c64c7f7a4195d0f068d1582",
       "orden": 5
     },
     {
       "name": "revolico.sqlite.part006",
-      "sha256": "06e8ed5059e2df682a6a315c7d5edbc0937153743a413ea6b1f31469109f4e43",
+      "sha256": "7ebfd0379ceab1b6dc2c28ac34c09b2b1c813666ef43dec88dbbeda471c94450",
       "orden": 6
     },
     {
       "name": "revolico.sqlite.part007",
-      "sha256": "92603907a2d435c27caa5f1b20fadbe5ec5f55586a1135b7a8cd236c53797e8b",
+      "sha256": "005e896188fceb5285a95c7cbedf8890de041586ef8d294d68f381c9e994ac8a",
       "orden": 7
     },
     {
       "name": "revolico.sqlite.part008",
-      "sha256": "e1ba8ce8c030136c6d6c9e821284d39db871c5da1619d2f5c9162da3d8f46090",
+      "sha256": "6e8c8bd0b9d76b6ecf8f3dd6cdc293d074d82f0a9becd0ad1ba0227ee22ac1c9",
       "orden": 8
     },
     {
       "name": "revolico.sqlite.part009",
-      "sha256": "6ead4aad78791bab20244fd475ee25451e77e8ceb2d6bf32b9f03814a2879ffa",
+      "sha256": "9bfb9c674509d9adbf02c85133cdc0a7760c4377f2a05071762202f92f802d30",
       "orden": 9
     },
     {
       "name": "revolico.sqlite.part010",
-      "sha256": "c12ea20a937876369972bcdc21a69f4b31e70ae82cb2bafc1e0d4b82a7ebdbe5",
+      "sha256": "ede2686b16aa5666e897740a7f90f0d5bb3861054c4d5c7a73ee3db23c5e3764",
       "orden": 10
     },
     {
       "name": "revolico.sqlite.part011",
-      "sha256": "759f4936f8ddccf40ca6f1ef2cd3f9d85e6df7d4df511d10a4b5120cc5c7874c",
+      "sha256": "dc6ee25b9316a5228de2daf7d03bbb3c2bbbf3f53dfbfec7c3ed8639f7edf396",
       "orden": 11
     },
     {
       "name": "revolico.sqlite.part012",
-      "sha256": "c74c03caa65caa2863d58efc815add6cf61ebb16c62a6f7defcf87ad926bc992",
+      "sha256": "76416b1a1a8b488455d76ffbb89cb6bd98064186d5ffa0894e120479f8c5e514",
       "orden": 12
     },
     {
       "name": "revolico.sqlite.part013",
-      "sha256": "39f49a670590400d392fe47086434d346e03846ffb137e0a9af287adc3191d38",
+      "sha256": "e25152bec9a40fd94ee7012accbecb4e6f6bbf0e9ce601e309e917f547c1c5fe",
       "orden": 13
     },
     {
       "name": "revolico.sqlite.part014",
-      "sha256": "466b062e6611f00a38ebca74172dc859917397703720c4c605703e5bc126df86",
+      "sha256": "79c82064f1f2e4c2a0ecad4bae88a0819a8cbdf4d6bf938558fc088d4a6fb4ff",
       "orden": 14
     },
     {
       "name": "revolico.sqlite.part015",
-      "sha256": "a7ce14fc7c247e03a422a0f22fe6f92ecc5a2b9143acc76437f4e9d31d1fab0e",
+      "sha256": "5befcfc36cce10dd85f3833ba4f4097e4c7124741ac29f1064b3d7a2f7469189",
       "orden": 15
     },
     {
       "name": "revolico.sqlite.part016",
-      "sha256": "4fc640a605923cb63e6820e4a36198634dce0bfa51158989516e3310361fd967",
+      "sha256": "cd5a3dd332d7f218b2719e566760536f6cfa21ca3fdc12dec9b2543acd08d91e",
       "orden": 16
     },
     {
       "name": "revolico.sqlite.part017",
-      "sha256": "f5a006a377304f2adb27b0f4b381ffca3733ddc207fe661e27a3e89f9bebd71d",
+      "sha256": "be1836f3ae4f2648452a259ca47f588bef1f7c7212753c37594728e0f6fed3a9",
       "orden": 17
     },
     {
       "name": "revolico.sqlite.part018",
-      "sha256": "59316af7fb2098141e7c332a11c5be4661d58117ab699e173e059f7de93cb7c9",
+      "sha256": "a0cd86fec9c01596b5446cf836db8974cfdf5de81054145e402800b4229f5f49",
       "orden": 18
     },
     {
       "name": "revolico.sqlite.part019",
-      "sha256": "571f86e713f43663167e31afe866b41ee0570cb9bafcc2eb629aea3c4f941863",
+      "sha256": "b198daf3ffa5b9b9b816a1f90cd7cae08b139f9b6ab903fd1285aa726732799c",
       "orden": 19
     },
     {
       "name": "revolico.sqlite.part020",
-      "sha256": "d175e3488628db579b12860ffe2fc1943084ebccf8536ca9957ec8013acdfe7b",
+      "sha256": "578555eed5b79b487dadf65042b306b80db11cdbead55bc3f3888b2075278511",
       "orden": 20
     },
     {
@@ -116,42 +116,42 @@
     },
     {
       "name": "revolico.sqlite.part023",
-      "sha256": "4ad28777520948118ea7682f578ee0f0bb24c866939dbf87d8a5dd630860989c",
+      "sha256": "20a0f9a2e64a0afe6b818c249625f90d9950f4c9cb79bfda392b56a4895c5c48",
       "orden": 23
     },
     {
       "name": "revolico.sqlite.part024",
-      "sha256": "54fe9b1842a5e969bec12286bd3831d1c9c5a662fac07dd5c1ea0610487515c3",
+      "sha256": "fad4a10911a5bbce03c6fa90d07eb5f60b4e3ede1e78c1459f69a2df4d321663",
       "orden": 24
     },
     {
       "name": "revolico.sqlite.part025",
-      "sha256": "c6980991d36045f614ca7bf6ade6f7c9d784db91c0273c55372b81899b67c02e",
+      "sha256": "83a9b9ffcba7519236354b292b5ed6fd4817f23a276885b3088db74f52327117",
       "orden": 25
     },
     {
       "name": "revolico.sqlite.part026",
-      "sha256": "5311aa1183ba1fcd4e045dc5ccdef48879841cb8e897a3ce80112787cd20aa48",
+      "sha256": "fe1c32d43166a8d6c8de643624e78da45cb6d70e15bbbb2c5b2e98ee1baf37ff",
       "orden": 26
     },
     {
       "name": "revolico.sqlite.part027",
-      "sha256": "9737943cde62a617419d27d5556648d142e4cef35f2ad6d5056377b8c32b24f6",
+      "sha256": "c389343fc50c334bc6a8ebe5a0c9c3d934975e85e32e08cda4a2599d239daffb",
       "orden": 27
     },
     {
       "name": "revolico.sqlite.part028",
-      "sha256": "9152d872f2633f888d5adb31b117159421494cb506baaec5b2a0333798863123",
+      "sha256": "329a43f4595144f0a467fcc8c8a8f3672abcd7308bcf5ebddd1bad9c6b80b5b1",
       "orden": 28
     },
     {
       "name": "revolico.sqlite.part029",
-      "sha256": "31c6dcaa1f27a2f5271df88af76f722a0b3e5f39177c7e290a983db4a2abffbd",
+      "sha256": "721bd639fac9fff89130e6ff19f7bc8f7ff0dbaa2b7ab95ea645ecb01778916a",
       "orden": 29
     },
     {
       "name": "revolico.sqlite.part030",
-      "sha256": "579b7138cb3218787c52d6d94e1fa1208d1fb46f968fdb6045fa2da25f75d403",
+      "sha256": "35ae4cc3b0711912b51ab96df69b8341b792c4a88f7fb39be9f16f9c3f62920f",
       "orden": 30
     },
     {
@@ -161,32 +161,32 @@
     },
     {
       "name": "revolico.sqlite.part032",
-      "sha256": "e867133b90f158abc12c685a8c3258b2709853e90adec4730976803d697bccdd",
+      "sha256": "4d7fcfd6455072fc218692e0c50a5cf39479b07c9ea4af1c74d3af5c6aced457",
       "orden": 32
     },
     {
       "name": "revolico.sqlite.part033",
-      "sha256": "769ca1d44a501778c18d0958916de99caf2edfbde4932d1f04e24690dc0971f0",
+      "sha256": "e0d0a60f09a7b124f9b0d790fead28c3109ecabacf869fb51edd9f4cf5219b6a",
       "orden": 33
     },
     {
       "name": "revolico.sqlite.part034",
-      "sha256": "8d84b8b9267874dcf10c68ee6ff3310e3b34ec0e26ab7abb2f9ef2f038039ef8",
+      "sha256": "3b585b9dd74490a34d0b0ca1701ea4f220186d703c9de60744397e08e83f9a95",
       "orden": 34
     },
     {
       "name": "revolico.sqlite.part035",
-      "sha256": "10ae4f17d6b9eb5654b13b00962fdc0bbea804a2f98a01c18d9406ce191daa63",
+      "sha256": "695234e9c5da7f946f47b035181bd410bb9f065216e050a31f9f13dea1852bc9",
       "orden": 35
     },
     {
       "name": "revolico.sqlite.part036",
-      "sha256": "b8711011c63eef4c84f355fca62775f79ad45f7b5787de25266ffff218ff10fb",
+      "sha256": "3f92408e84731d97726952ceb2af89df3a0d8f4bd7646f7568400e807b7076e6",
       "orden": 36
     },
     {
       "name": "revolico.sqlite.part037",
-      "sha256": "c2e54fcd50d96885782344b0265cad325db4c9d199a14bf255a93578cf6c12a1",
+      "sha256": "4701476ca1b6fbd1120bca837310d95cd951759f677d5104ac84a69d0889571f",
       "orden": 37
     },
     {
@@ -196,89 +196,94 @@
     },
     {
       "name": "revolico.sqlite.part039",
-      "sha256": "d4d7b1e05dfd3e382f8789576691580c03ab5349734237d40df59f89957710f0",
+      "sha256": "0f1c4c982219228547162a29e412fa2591d718964c42e90d29cec80bd7a2b6b3",
       "orden": 39
     },
     {
       "name": "revolico.sqlite.part040",
-      "sha256": "651ecf6bc75fdf3a38048d60a26df300dd4f6a42ad1e37d7591c863f98e197df",
+      "sha256": "d7b45b1fb4a1cd2b0a93da5b7319b9bf1ac0916fd42cdc00082e359b8ccdd687",
       "orden": 40
     },
     {
       "name": "revolico.sqlite.part041",
-      "sha256": "95fdf67bb011f9e44352f1bcfbb1c2f65c93b624d95306ce90ce10269ddca5ea",
+      "sha256": "19057d7c5004561b60f6220d535c00e06a7404f90a53fe1b79f0c65c30b115ae",
       "orden": 41
     },
     {
       "name": "revolico.sqlite.part042",
-      "sha256": "e1a486d9cb41d610c958c256ed3ef316ed61135eb80a77b2b7964a1cf5b8dd59",
+      "sha256": "9ce12b90f17d1c7c46d70be55b8b81f2fd8d413b8325547f630568f6d22b8add",
       "orden": 42
     },
     {
       "name": "revolico.sqlite.part043",
-      "sha256": "ee6be6ebf2d4a48a8464f1dc5c56904da970838d4fb0c77fec1ccc9a0e3ba183",
+      "sha256": "b289c5f016f49b86b29add29326e7e01624eca0573543a81ce1c38e1513e4d16",
       "orden": 43
     },
     {
       "name": "revolico.sqlite.part044",
-      "sha256": "a4f4a8fd1eed9078ce8dc0e132b264d7b890762f89ec971898820f1324de1f8e",
+      "sha256": "930135d8884621d8d452553c03a0d8c3b99ca06172963c87cd5d0bc438080de9",
       "orden": 44
     },
     {
       "name": "revolico.sqlite.part045",
-      "sha256": "cb252ff554c628b3ecbeda944491c4387c00d8c350123b58694c1a49d33864a8",
+      "sha256": "8af6f4c63d0aa29c8b992118f0d77e6412ea0bc953ddc1e6cb59d49156299c92",
       "orden": 45
     },
     {
       "name": "revolico.sqlite.part046",
-      "sha256": "cfd9c06aae3d4fdce9dbb4d39bffc805e6e6485d9ad3e74efac1da962526620c",
+      "sha256": "81caf493524dd03226c7b7f431a7e640694297e01d7302751b28bfb983be70c0",
       "orden": 46
     },
     {
       "name": "revolico.sqlite.part047",
-      "sha256": "ed31c0d96531fa2de9775d052da1ae7bfe7d7de460b5c63c63d4c76669c20725",
+      "sha256": "68f6b60569819a9628c6a0ed43dfedcc6173bbffce72c6ebcaaac617c880d387",
       "orden": 47
     },
     {
       "name": "revolico.sqlite.part048",
-      "sha256": "8c8cc94b6481b9446fa4a64b0ccc6ce6bdfcbee8fa1f630e88b475c1e322d000",
+      "sha256": "d10dd4999b6986e2090da1b1bf9819e73dbecd8b4e62b9bbc5da2de1f8239916",
       "orden": 48
     },
     {
       "name": "revolico.sqlite.part049",
-      "sha256": "b7192710c68fc8c50ff9535d81040e03cdf9d02d54f72e1fbac473d745bc5eea",
+      "sha256": "b77f42bee2c51ad529998b8a12507155f223fc0570e756149cb41237e868afa8",
       "orden": 49
     },
     {
       "name": "revolico.sqlite.part050",
-      "sha256": "d1eeea1c5b15cfb1cd035e016ef3d0c6e8f716858db03b11856cd6f9dd624f54",
+      "sha256": "f3d791373c719488c53d27356f1b7701667bf59f0cd94d21fbbf98e7b4cb8666",
       "orden": 50
     },
     {
       "name": "revolico.sqlite.part051",
-      "sha256": "65f8e2053e5917fd1dc46949c49e8950cdc5ba01d7648e41407f3eb1223468e2",
+      "sha256": "12b0b59aa3ee44ebe498bc0ff71a92f5e3bee8fcebaf59a0721b76086039973e",
       "orden": 51
     },
     {
       "name": "revolico.sqlite.part052",
-      "sha256": "1388d79e2b22dc948b12c16370fd665cf68e52648d6e94865622c0a828f9cd87",
+      "sha256": "600a629a196a7c02b9ca2cefcaf66a7debd91441af6cacb2c55da8ceafda7eb2",
       "orden": 52
     },
     {
       "name": "revolico.sqlite.part053",
-      "sha256": "017f6ba0aa39af87f5480bbe4826ad3256ab728020559dd07cd6152ad8624c38",
+      "sha256": "c4d546368e0de051aee4fa408d77e890823a9e78f06f7cd8b5d0884fa4d90bb4",
       "orden": 53
     },
     {
       "name": "revolico.sqlite.part054",
-      "sha256": "c60625ecce0947a4892dbd1e8a4917c6daafbf78ef49300dbac144a622fea033",
+      "sha256": "f7b64ae28f6031dc043035c748cede108aae8b01983c3a7406f0ba736df1b247",
       "orden": 54
     },
     {
       "name": "revolico.sqlite.part055",
-      "sha256": "7ba95aa118ed67b475248f8c8a6e200903678abb5538cfd5c0a503a485abaa09",
+      "sha256": "bfeb7d00733e2cd707cdffa3b961eb83b85c5135879f12edcb793e1d7e5e6bb2",
       "orden": 55
+    },
+    {
+      "name": "revolico.sqlite.part056",
+      "sha256": "bdb3d9a4617bc8e620fee26cbd01a1b071136d9caa8b5709441ea9acf432667b",
+      "orden": 56
     }
   ],
-  "sin_cambios": true
+  "sin_cambios": false
 }

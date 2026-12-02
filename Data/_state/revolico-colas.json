@@ -1,12 +1,12 @@
 {
-  "status": "running",
-  "inicio": 1796089292,
-  "heartbeat_utc": "2026-12-01T01:41:32.134445+00:00",
-  "fin_utc": null,
-  "duracion_s": null,
-  "exit_code": null,
+  "status": "ok",
+  "inicio": 1796244611,
+  "heartbeat_utc": "2026-12-02T20:52:27.995375+00:00",
+  "fin_utc": "2026-12-02T20:52:27.995375+00:00",
+  "duracion_s": 136,
+  "exit_code": 0,
   "ultimo_error": null,
-  "last_success_utc": "2026-12-01T01:00:49.042949+00:00",
-  "last_failure_utc": "2026-12-01T01:41:31.723262+00:00",
-  "fallos_consecutivos": 3
+  "last_success_utc": "2026-12-02T20:52:27.995375+00:00",
+  "last_failure_utc": null,
+  "fallos_consecutivos": 0
 }
