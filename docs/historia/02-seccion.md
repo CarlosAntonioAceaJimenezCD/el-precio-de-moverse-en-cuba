@@ -22,13 +22,13 @@ Y ni siquiera eso agota la lista: para comprar en una gasolinera basta con que s
 
 Aquí también aparece una red desigual. En nuestra base quedaron geolocalizados **22 talleres** en La Habana y **25 concesionarios**, pero la cobertura no es la misma para todas las marcas. **BDC One** organiza los mantenimientos en su propia red de talleres y tiendas de repuestos; **Dongfeng Cuba** respalda la garantía de cinco años con servicio técnico, talleres especializados y repuestos originales; **ATR Export** habla de talleres propios para la puesta en marcha y la garantía; **SASA** mantiene su red de Servicios Automotores; y buena parte de los distribuidores —Changan, Chinautos, Envision— prometen servicio posventa, aunque no siempre con direcciones públicas verificables.
 
-Al lado de esas redes formales están los talleres independientes que sostienen el parque que circula todos los días: CarFix, Taller Calle 8, Taller VÉLO, Trisolinera Habana, Taller de Motocicletas “Tecni-Motos”, SASA Servicios Automotores y Taller Manolito, entre otros. El problema no es solo encontrar quién repare: es conseguir la pieza, esperar la importación y aceptar que, mientras tanto, el vehículo se queda inmovilizado. En un mercado donde el taxi cobra más de noche y la gasolina depende de la divisa, un auto detenido no solo deja de mover: deja de generar.
+Al lado de esas redes formales están los talleres independientes que sostienen el parque que circula todos los días: CarFix, Taller Calle 8, Taller VÉLO, Trisolinera Habana, Taller de Motocicletas “Tecni-Motos”, SASA Servicios Automotores y Taller Manolito, entre otros. El problema no es solo encontrar quién repare: es conseguir la pieza y esperar la importación, con el vehículo parado. En un mercado donde el taxi cobra más de noche y la gasolina depende de la divisa, un auto detenido no solo deja de mover: deja de generar.
 
 ### ¿Qué devuelve la inversión?
 
 El auto es también un activo, y en Cuba suele tener dos vidas: la de quien lo compra para moverse y la de quien lo pone a trabajar. Algunos se suman al ecosistema y lo convierten en taxi —formal o informal— para tener una fuente de ingresos estable, ocupando el mismo lugar que antes tenían el taxi, el triciclo eléctrico y las gacelas en turnos de noche. Otros lo revenden, lo usan para cargar mercancías o lo mantienen como reserva de valor frente a una moneda que se mueve todos los días.
 
-Nuestra base reúne **<!-- kpi:autos_revolico -->1.190 autos únicos de Revolico** dentro de **<!-- kpi:anuncios_totales -->2.218 anuncios limpios**: <!-- kpi:anuncios_locales -->1.527 del mercado local y <!-- kpi:anuncios_importacion -->691 de importación. El precio mediano del usado local es de **<!-- kpi:precio_mediano_usd -->21.400 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.149,96 USD**; la antigüedad promedio es de **<!-- kpi:antiguedad_media -->8,1 años** y el kilometraje mediano, de **<!-- kpi:km_medianos -->30.000 km**.
+Nuestra base reúne **<!-- kpi:autos_revolico -->1.289 autos únicos de Revolico** dentro de **<!-- kpi:anuncios_totales -->2.218 anuncios limpios**: <!-- kpi:anuncios_locales -->1.527 del mercado local y <!-- kpi:anuncios_importacion -->691 de importación. El precio mediano del usado local es de **<!-- kpi:precio_mediano_usd -->21.400 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.149,96 USD**; la antigüedad promedio es de **<!-- kpi:antiguedad_media -->8,1 años** y el kilometraje mediano, de **<!-- kpi:km_medianos -->30.000 km**.
 
 Con **<!-- kpi:marcas_distintas -->50 marcas** y **<!-- kpi:grupos_benchmark -->117 grupos** de marca, modelo y año comparables, detectamos **<!-- kpi:infravalorados -->30 oportunidades infravaloradas** y **<!-- kpi:anomalias -->94 anomalías** entre precio y kilometraje. La depreciación ya no se presenta como una cifra única: al corregir el kilometraje, el modelo actual no encuentra una pendiente anual estadísticamente significativa. La edad ya no explica el precio por sí sola; importa de dónde viene el auto, en qué moneda se paga y en qué estado llega. Ese retorno depende también del precio de compra, de la documentación y de la regulación vigente —en particular del Decreto 163/2026—. Cuando el taxi sube con la hora y el combustible cambia con la divisa, el carro propio deja de ser solo un gasto: es una decisión sobre cómo se conserva —o se pierde— el valor.
 
@@ -38,7 +38,7 @@ El uso de herramientas de IA en la redacción y el análisis se declara en §69 
 
 <a id="cuadro-1"></a>
 
-    KPIs del mercado
+    Indicadores del mercado (KPIs)
 
     | Métrica | Valor |
     |---|---:|

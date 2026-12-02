@@ -1,6 +1,6 @@
 # El precio de moverse en Cuba
 
-### Cuánto cuesta un carro en Cuba: <!-- kpi:autos_revolico -->1.190 autos, <!-- kpi:anuncios_totales -->2.218 anuncios y una serie oficial detrás
+### Cuánto cuesta un carro en Cuba: <!-- kpi:autos_revolico -->1.289 autos, <!-- kpi:anuncios_totales -->2.218 anuncios y una serie oficial detrás
 
 **Versión:** 23/11/2026 · Datos reales del mercado automotor cubano.
 
@@ -18,7 +18,7 @@ Datos y método: [informe técnico](../../INFORME_TECNICO.md) · [auditoría de 
 
 En Cuba, salir de casa no empieza cuando uno abre la puerta. Empieza antes: mirando el reloj, calculando cuánto se tarda en llegar a la parada, si pasará el ómnibus, si habrá que esperar una hora más o si habrá que improvisar.
 
-El transporte público sostiene la vida cotidiana de millones de personas, pero lo hace con márgenes estrechos: flotas envejecidas, frecuencias irregulares, largas colas y trayectos que se vuelven inciertos cuando escasea el combustible o cuando un vehículo sale del servicio para mantenimiento. En las ciudades grandes, la distancia no es el problema; la imprevisibilidad lo es.
+El transporte público sostiene la vida cotidiana de millones de personas, pero lo hace con márgenes estrechos: flotas envejecidas, frecuencias irregulares y largas colas; el trayecto se vuelve incierto cuando escasea el combustible o cuando un vehículo sale del servicio. En las ciudades grandes, la distancia no es el problema; la imprevisibilidad lo es.
 
 Durante décadas, esa fue la ecuación: esperar, adaptarse, llegar tarde.
 
@@ -41,17 +41,17 @@ El ONEI lo pone en números: en 2025 se transportaron **781 millones de pasajero
     | 2024 | 880,9 | 357,5 |
     | 2025 | 781,1 | 324,0 |
 
-Y cuando el ómnibus no llega, aparece el taxi. Hoy también aparecen los **triciclos eléctricos**, que se han vuelto una parte común del paisaje urbano.
+Y cuando el ómnibus no llega, aparece el taxi. Hoy también aparecen los **triciclos eléctricos**, que ya forman parte del paisaje urbano.
 
 En Cuba el taxi —y ahora el triciclo eléctrico— funciona como un segundo sistema de transporte: estatal, particular, colectivo, autorizado o improvisado. Es la salida inmediata al problema del ómnibus y, al mismo tiempo, un termómetro de la economía cotidiana.
 
 En los últimos años —y de forma más marcada en los últimos meses— sus tarifas han subido. Pero la tarifa no es una sola: **depende de la hora del día**. La carrera de la mañana no cuesta lo mismo que la de la noche; el trayecto corto, el viaje largo y el servicio nocturno tienen precios distintos. El combustible, la divisa informal y la demanda empujan el precio en la calle mucho antes de que aparezca en cualquier estadística.
 
-Esto, además, no es del todo nuevo. El transporte regulado por el Estado ya lo había mostrado con las **gacelas**: en sus turnos de noche podían cobrar lo mismo que un taxi, o incluso más, por el mismo servicio. La hora siempre estuvo metida en el precio; ahora está más visible y cambia más rápido.
+Esto, además, no es del todo nuevo. El transporte regulado por el Estado ya lo había mostrado con las **gacelas**: en sus turnos de noche podían cobrar lo mismo que un taxi, o incluso más, por el mismo servicio. La hora siempre estuvo metida en el precio; ahora cambia más rápido.
 
 Para muchas familias, esa subida es la señal más clara de que moverse se ha vuelto caro. Algunos responden dejando el taxi y comprando un auto; otros convierten su propio carro en taxi —o se suman al triciclo— para compensar el costo.
 
-Hoy, para muchas familias, el carro propio ha dejado de ser un lujo y se ha convertido en una forma de infraestructura doméstica: la posibilidad de llegar al trabajo, llevar a los niños a la escuela, trasladar mercancías o aprovechar una oportunidad de negocio sin depender de un horario ajeno.
+Hoy, para muchas familias, el carro propio ha dejado de ser un lujo y se ha convertido en una forma de infraestructura doméstica: la posibilidad de llegar al trabajo, llevar a los niños a la escuela o mover mercancías sin depender de un horario ajeno.
 
 Pero comprar un auto en Cuba no es una decisión simple. Es una decisión financiera tomada en un mercado donde el precio, la divisa, el mantenimiento y el futuro del vehículo cambian al mismo tiempo.
 
@@ -81,13 +81,13 @@ Y ni siquiera eso agota la lista: para comprar en una gasolinera basta con que s
 
 Aquí también aparece una red desigual. En nuestra base quedaron geolocalizados **22 talleres** en La Habana y **25 concesionarios**, pero la cobertura no es la misma para todas las marcas. **BDC One** organiza los mantenimientos en su propia red de talleres y tiendas de repuestos; **Dongfeng Cuba** respalda la garantía de cinco años con servicio técnico, talleres especializados y repuestos originales; **ATR Export** habla de talleres propios para la puesta en marcha y la garantía; **SASA** mantiene su red de Servicios Automotores; y buena parte de los distribuidores —Changan, Chinautos, Envision— prometen servicio posventa, aunque no siempre con direcciones públicas verificables.
 
-Al lado de esas redes formales están los talleres independientes que sostienen el parque que circula todos los días: CarFix, Taller Calle 8, Taller VÉLO, Trisolinera Habana, Taller de Motocicletas “Tecni-Motos”, SASA Servicios Automotores y Taller Manolito, entre otros. El problema no es solo encontrar quién repare: es conseguir la pieza, esperar la importación y aceptar que, mientras tanto, el vehículo se queda inmovilizado. En un mercado donde el taxi cobra más de noche y la gasolina depende de la divisa, un auto detenido no solo deja de mover: deja de generar.
+Al lado de esas redes formales están los talleres independientes que sostienen el parque que circula todos los días: CarFix, Taller Calle 8, Taller VÉLO, Trisolinera Habana, Taller de Motocicletas “Tecni-Motos”, SASA Servicios Automotores y Taller Manolito, entre otros. El problema no es solo encontrar quién repare: es conseguir la pieza y esperar la importación, con el vehículo parado. En un mercado donde el taxi cobra más de noche y la gasolina depende de la divisa, un auto detenido no solo deja de mover: deja de generar.
 
 ### ¿Qué devuelve la inversión?
 
 El auto es también un activo, y en Cuba suele tener dos vidas: la de quien lo compra para moverse y la de quien lo pone a trabajar. Algunos se suman al ecosistema y lo convierten en taxi —formal o informal— para tener una fuente de ingresos estable, ocupando el mismo lugar que antes tenían el taxi, el triciclo eléctrico y las gacelas en turnos de noche. Otros lo revenden, lo usan para cargar mercancías o lo mantienen como reserva de valor frente a una moneda que se mueve todos los días.
 
-Nuestra base reúne **<!-- kpi:autos_revolico -->1.190 autos únicos de Revolico** dentro de **<!-- kpi:anuncios_totales -->2.218 anuncios limpios**: <!-- kpi:anuncios_locales -->1.527 del mercado local y <!-- kpi:anuncios_importacion -->691 de importación. El precio mediano del usado local es de **<!-- kpi:precio_mediano_usd -->21.400 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.149,96 USD**; la antigüedad promedio es de **<!-- kpi:antiguedad_media -->8,1 años** y el kilometraje mediano, de **<!-- kpi:km_medianos -->30.000 km**.
+Nuestra base reúne **<!-- kpi:autos_revolico -->1.289 autos únicos de Revolico** dentro de **<!-- kpi:anuncios_totales -->2.218 anuncios limpios**: <!-- kpi:anuncios_locales -->1.527 del mercado local y <!-- kpi:anuncios_importacion -->691 de importación. El precio mediano del usado local es de **<!-- kpi:precio_mediano_usd -->21.400 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.149,96 USD**; la antigüedad promedio es de **<!-- kpi:antiguedad_media -->8,1 años** y el kilometraje mediano, de **<!-- kpi:km_medianos -->30.000 km**.
 
 Con **<!-- kpi:marcas_distintas -->50 marcas** y **<!-- kpi:grupos_benchmark -->117 grupos** de marca, modelo y año comparables, detectamos **<!-- kpi:infravalorados -->30 oportunidades infravaloradas** y **<!-- kpi:anomalias -->94 anomalías** entre precio y kilometraje. La depreciación ya no se presenta como una cifra única: al corregir el kilometraje, el modelo actual no encuentra una pendiente anual estadísticamente significativa. La edad ya no explica el precio por sí sola; importa de dónde viene el auto, en qué moneda se paga y en qué estado llega. Ese retorno depende también del precio de compra, de la documentación y de la regulación vigente —en particular del Decreto 163/2026—. Cuando el taxi sube con la hora y el combustible cambia con la divisa, el carro propio deja de ser solo un gasto: es una decisión sobre cómo se conserva —o se pierde— el valor.
 
@@ -97,7 +97,7 @@ El uso de herramientas de IA en la redacción y el análisis se declara en §69 
 
 <a id="cuadro-1"></a>
 
-    KPIs del mercado
+    Indicadores del mercado (KPIs)
 
     | Métrica | Valor |
     |---|---:|
@@ -131,15 +131,13 @@ Estas cuatro preguntas tienen respuesta, pero estaban dispersas en anuncios, cat
 
 ## 3. Lo que encontramos
 
-*Esta sección responde a una pregunta concreta: después de separar el ruido, ¿qué forma tiene realmente el mercado que estamos midiendo? No explica cómo se obtuvieron los datos; muestra el retrato que dejaron.*
+Lo primero que uno debe saber es que el mercado está dividido en dos partes: la de los **marketplaces**, donde vende principalmente el particular o el pequeño comercial, y la de los **concesionarios y tiendas oficiales**, donde el precio lo fija la marca o el importador autorizado. Son dos mercados que conviven y se influyen.
 
-Lo primero que uno debe saber es que el mercado está dividido en dos partes: la de los **marketplaces**, donde vende principalmente el particular o el pequeño comercial, y la de los **concesionarios y tiendas oficiales**, donde el precio lo fija la marca o el importador autorizado. Son dos mercados que conviven, se influyen y no siempre se parecen.
-
-Uno debe prepararse para una proporción incómoda: de unos miles de anuncios que parecen autos, solo unos pocos cientos son realmente autos en venta. En nuestro caso quedaron **<!-- kpi:autos_revolico -->1.190 autos** con datos suficientes frente a **<!-- kpi:anuncios_marketplaces -->2.232 anuncios** en los marketplaces especializados; en la última revisión aparecieron diez anuncios nuevos en iTENCEL. El resto son otros vehículos —motos, triciclos, utilitarios—, renta, servicios y piezas: ruido para quien busca un carro, pero parte de la historia del transporte cubano.
+Hay una proporción incómoda: de unos miles de anuncios que parecen autos, solo unos pocos cientos son realmente autos en venta. En nuestro caso quedaron **<!-- kpi:autos_revolico -->1.289 autos** con datos suficientes frente a **<!-- kpi:anuncios_marketplaces -->2.232 anuncios** en los marketplaces especializados; en la última revisión aparecieron diez anuncios nuevos en iTENCEL. El resto son otros vehículos —motos, triciclos, utilitarios—, renta, servicios y piezas: ruido para quien busca un carro, pero parte de la historia del transporte cubano.
 
 Con esa muestra apareció el mercado. El precio mediano del usado local era de **<!-- kpi:precio_mediano_usd -->21.400 USD**, con una media de **<!-- kpi:precio_medio_usd -->28.149,96 USD**; la antigüedad promedio de los anuncios era de **<!-- kpi:antiguedad_media -->8,1 años**, el kilometraje mediano de **<!-- kpi:km_medianos -->30.000 km**, y convivían **<!-- kpi:marcas_distintas -->50 marcas** en un parque donde los modelos recientes se cruzan con clásicos de décadas. El canal importado —<!-- kpi:anuncios_importacion -->691 anuncios— corre en paralelo, con una mediana de <!-- kpi:mediana_importacion -->26.000 USD. La dispersión también es parte del retrato: no hay un solo precio del “auto cubano”, sino muchos precios según marca, estado y documentación.
 
-El dato más fuerte ya no es una curva única, sino una división: el mercado local y el importado no se mueven igual. Con **<!-- kpi:grupos_benchmark -->117 grupos** de marca, modelo y año comparables y **<!-- kpi:infravalorados -->30 oportunidades infravaloradas**, la diferencia entre comprar bien y comprar mal puede medirse en miles de dólares.
+El resultado central ya no es una curva única, sino una división: el mercado local y el importado no se mueven igual. Con **<!-- kpi:grupos_benchmark -->117 grupos** de marca, modelo y año comparables y **<!-- kpi:infravalorados -->30 oportunidades infravaloradas**, la diferencia entre comprar bien y comprar mal puede medirse en miles de dólares.
 
 ??? tip "Gráficos 1 y 2 — ver distribución"
 
@@ -151,7 +149,7 @@ El dato más fuerte ya no es una curva única, sino una división: el mercado lo
 
 ## 4. La curva de valor
 
-Si la sección anterior era una fotografía, esta es la película. Un auto no pierde valor de golpe: lo va perdiendo con cada año, con cada kilómetro y con cada vez que aparece en un anuncio con la documentación incompleta. Pero la curva no es igual para todos.
+Si la sección anterior era una fotografía, esta es la película. Un auto no pierde valor de golpe: lo va perdiendo con cada año, con cada kilómetro y con cada anuncio de documentación incompleta. Pero la curva no es igual para todos.
 
 A los autos **premium** siempre les dimos el beneficio de la duda: que envejecían como un bien de lujo y conservaban una prima al revender. En este relato llamamos premium a **Mercedes-Benz, BMW, Audi, Lexus, Volvo, Porsche, Land Rover, Jaguar, Cadillac, Infiniti y Acura**; son marcas de gama alta, con precio y posventa por encima del segmento masivo. El resto —Hyundai, Kia, Toyota, Lada, Fiat, Chevrolet, Peugeot, Honda, Nissan, MG, Dongfeng, Moskvich, Volkswagen, Mitsubishi, Geely, Ford, Jeep, Foton, GMC, SEAT, Renault, Buick, Mazda, BYD, Changan, JAC, Plymouth, Suzuki y Pontiac, entre otras— pertenece al grupo **no premium**: autos masivos, utilitarios, comerciales y clásicos. No todas tienen concesionario oficial en Cuba; muchas llegan por importación particular o como usados.
 
@@ -189,7 +187,7 @@ Esto cambia la decisión de compra. Quien mira solo el precio de entrada puede t
 Lo que aparece en el anuncio es solo la superficie. Debajo hay cuatro corrientes que mueven el precio:
 
 ### La divisa
-El tipo de cambio que aparece en la documentación oficial no es el que usa la gente. La referencia real es la **TRMI informal: 930 CUP por USD** (elTOQUE, noviembre 2026). Un carro anunciado en USD cambia de precio en CUP cada día.
+El tipo de cambio que aparece en la documentación oficial no es el que usa la gente. La referencia real es la **TRMI —tasa representativa del mercado informal—: 930 CUP por USD** (elTOQUE, noviembre 2026). Un carro anunciado en USD cambia de precio en CUP cada día.
 
 ### Las reglas
 El **Decreto 163/2026** abrió el mercado a 17 empresas autorizadas. Las resoluciones 171–175 y 340 —que derogó la 312— fijan valores referenciales, impuestos especiales y reglas aduaneras. Desde mayo de 2026, los precios del combustible en divisas dejaron de ser uniformes: cada importador fija su tarifa. Cada cambio de resolución —o de importador— mueve el precio final.
@@ -246,9 +244,9 @@ El mapa no es un adorno: es la vista desde la que se decide dónde conviene comp
 
 ## 7. El espejo egipcio
 
-Tomamos como referencia **`Egyptian-Used-Cars`**, uno de los análisis de mercado automotriz más completos que tenemos: 23.500 anuncios, historial mensual de precios, econometría, SQL, Tableau y Power BI.
+Tomamos como referencia **`Egyptian-Used-Cars`**, uno de los análisis de mercado automotriz más completos que tenemos: 23.500 anuncios, historial mensual de precios, econometría y tableros en Tableau y Power BI.
 
-Nuestro proyecto ya tiene esa arquitectura: ingesta incremental, limpieza y features, análisis exploratorio, modelo econométrico con tests, benchmarks e infravalorados, salidas versionables.
+El nuestro recorre el mismo camino con sus propias herramientas: cada anuncio entra de forma incremental, se limpia y se enriquece, se explora, se estima un modelo econométrico con pruebas estadísticas y se calculan benchmarks y oportunidades infravaloradas; todo queda versionado para poder regenerarse.
 
 La diferencia es el tiempo. Egipto construyó su serie durante meses; aquí el mecanismo ya está sembrado y cada semana suma una observación real de precio.
 
@@ -259,7 +257,7 @@ La diferencia es el tiempo. Egipto construyó su serie durante meses; aquí el m
 ## 8. Lo que viene
 
 1. Ampliar la cobertura de anuncios y concesionarios.
-2. Convertir el snapshot semanal en una **serie de precios de 6–12 meses**.
+2. Convertir la instantánea semanal en una **serie de precios de 6–12 meses**.
 3. Incorporar las estaciones de carga al mapa.
 4. Publicar un índice de precio por marca, modelo y provincia.
 5. Actualizar el marco regulatorio cada vez que cambie la Gaceta Oficial.
@@ -272,11 +270,11 @@ El resultado de hoy es un informe reproducible; el **observatorio del mercado au
 
 > *Empezamos hablando de esperar el ómnibus. Terminamos entendiendo el precio de moverse.*
 
-Porque detrás de cada anuncio hay una familia, un negocio, una decisión de inversión y una pregunta que merece una respuesta con datos:
+Porque detrás de cada anuncio hay una familia, un negocio y una pregunta que merece una respuesta con datos:
 
 **¿Cuánto cuesta realmente moverse en Cuba?**
 
-El mercado no se detiene. Cada semana sumamos una observación real de precios; los [KPIs y tablas](outputs/tables/kpis.csv) se actualizan solos y el estado eléctrico vive en el [mapa de circuitos](../mapas/TIMELAPSE_CIRCUITOS.md); el índice por marca, modelo y provincia sigue siendo una tarea pendiente. Vuelve por un dato puntual, no por un informe entero.
+El mercado no se detiene. Cada semana sumamos una observación real de precios; los [indicadores y tablas](outputs/tables/kpis.csv) se actualizan solos y el estado eléctrico vive en el [mapa de circuitos](../mapas/TIMELAPSE_CIRCUITOS.md); el índice por marca, modelo y provincia sigue siendo una tarea pendiente. Vuelve por un dato puntual, no por un informe entero.
 
 ---
 

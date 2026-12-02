@@ -59,17 +59,15 @@ Los registros inválidos van a **cuarentena** (`Data/_cuarentena/<fecha>/`), nun
 
 Se guarda, en UTC y con hashes:
 
-- `manifiesto_ejecucion.jsonl`: una línea por corrida con commit, SHA de scripts, Python, entradas/salidas, filas, métricas de calidad y watermark antes/después.
-- `VERSIONES.json`: dependencias y hash de `config.py`.
-- `watermarks.json`, `salud.json`, `alertas.jsonl`.
-- Un snapshot Parquet inmutable por semana (`snapshots/YYYY-Www/`) con puntero `LATEST.json`. 104 semanas ≈ 2 años.
-- `price_history` en SQLite: el activo más valioso para 2028.
-- `chunks/MANIFEST.json` y `pipeline_chunks/MANIFEST.json` con `source_sha256`, offsets y generador.
-- `DICCIONARIO.md` y `LIMITACIONES.md`: semántica de campos, URL de origen y límites conocidos.
+- `Data/analisis_rentabilidad/manifiesto_ejecucion.jsonl`: una línea por corrida con commit, SHA de scripts, Python, entradas/salidas, filas, métricas de calidad y watermark antes/después.
+- `Data/analisis_rentabilidad/VERSIONES.json`: dependencias y hash de `config.py`.
+- `Data/_state/watermarks.json`, `Data/_estado/salud.json` y `Data/_estado/alertas.jsonl` (el estado por job, con `last_success` y fallos consecutivos, vive en `Data/_state/`).
+- **Pendiente:** snapshot Parquet inmutable por semana (`snapshots/YYYY-Www/`) con puntero `LATEST.json`; 104 semanas ≈ 2 años. Hoy la copia versionada es `data/compacto/` y su refresco es manual (`Auxiliares/herramientas/exportar_parquet_compacto.py`).
+- `price_history` en SQLite (`Data/Revolico/revolico.sqlite`): el activo más valioso para 2028.
+- `Data/Revolico/chunks/MANIFEST.json` y `Data/Revolico/pipeline_chunks/MANIFEST.json` con `source_sha256`, offsets y generador.
+- `Data/analisis_rentabilidad/DICCIONARIO.md` y `LIMITACIONES.md`: semántica de campos, URL de origen y límites conocidos.
 
 **Regla de oro:** un snapshot se escribe una vez y nunca se sobrescribe; el estado actual es un puntero. Así se puede reconstruir qué se sabía en cualquier fecha.
-
-## 6. Estado de implementación
 
 ## 6. Estado de implementación
 
@@ -78,7 +76,7 @@ Se guarda, en UTC y con hashes:
 - Servicio `push-final` con 8 reinicios sin progreso: **detenido**.
 - `Data/_state/run_step.sh`: `flock` por job, `timeout`, estado JSON atómico con `last_success`, `last_failure` y `fallos_consecutivos`.
 - Wrappers `job_circuitos.sh`, `job_calidad.sh`, `job_salud.sh`, `job_analisis.sh`, `job_sitio.sh`.
-- `validar_calidad.py`: 6 reglas, cuarentena en `Data/_cuarentena/`, umbral 10 %. Corrida vigente: 2.174 filas limpias, 0 inválidos; la corrida de 2.014 filas quedó registrada como estado anterior.
+- `validar_calidad.py`: 6 reglas, cuarentena en `Data/_cuarentena/`, umbral 10 %. Corrida vigente: 2.218 filas limpias, 0 inválidos; la corrida de 2.174 filas quedó registrada como estado anterior.
 - `salud.py`: `Data/_estado/salud.json`, `Data/auditoria/SALUD.md`, `alertas.jsonl` y `ALERTA.stale`.
 - Capturador de circuitos con **ETag / Last-Modified** (HTTP 304 = sin descarga) y evidencia en estado HTTP.
 - Timers `precio-{circuitos,calidad,salud,analisis,sitio}.{service,timer}` creados, verificados con `systemd-analyze verify`, habilitados y activos.

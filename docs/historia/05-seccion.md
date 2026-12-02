@@ -3,7 +3,7 @@
 Lo que aparece en el anuncio es solo la superficie. Debajo hay cuatro corrientes que mueven el precio:
 
 ### La divisa
-El tipo de cambio que aparece en la documentación oficial no es el que usa la gente. La referencia real es la **TRMI informal: 930 CUP por USD** (elTOQUE, noviembre 2026). Un carro anunciado en USD cambia de precio en CUP cada día.
+El tipo de cambio que aparece en la documentación oficial no es el que usa la gente. La referencia real es la **TRMI —tasa representativa del mercado informal—: 930 CUP por USD** (elTOQUE, noviembre 2026). Un carro anunciado en USD cambia de precio en CUP cada día.
 
 ### Las reglas
 El **Decreto 163/2026** abrió el mercado a 17 empresas autorizadas. Las resoluciones 171–175 y 340 —que derogó la 312— fijan valores referenciales, impuestos especiales y reglas aduaneras. Desde mayo de 2026, los precios del combustible en divisas dejaron de ser uniformes: cada importador fija su tarifa. Cada cambio de resolución —o de importador— mueve el precio final.

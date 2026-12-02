@@ -27,6 +27,9 @@ def main() -> None:
         & (df["canal"] == "local")
         & df["price_usd"].gt(0)
         & df["brand_tier"].notna()
+        # Solo los tres tiers reales: `desconocido` es clase de marca
+        # faltante, no un cuarto tier, y H1 enuncia tres grupos.
+        & df["brand_tier"].ne("desconocido")
     ].copy()
     grupos = [g["price_usd"].to_numpy() for _, g in d.groupby("brand_tier") if len(g) > 5]
     if len(grupos) < 2:

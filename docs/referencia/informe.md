@@ -11,14 +11,14 @@
 
 # Parte I — Español
 
-## Resumen (VSN-C)
+## Resumen (VSN-C: visión, pasos, novedad, contribuciones)
 
 - **Visión:** en Cuba, quien busca un auto usado decide con precios pedidos dispersos, sin series históricas y con una tasa informal que cambia cada día.
-- **Pasos:** se construye una base de anuncios de 8 marketplaces y concesionarios, se normalizan marca, año, kilometraje y moneda con TRMI fechada, y se aplican estadística descriptiva, un modelo hedónico y benchmarks por marca/modelo/año.
-- **Novedad:** la procedencia y la normalización se tratan como objeto de auditoría; la pérdida de muestra por variables ausentes se reporta como hallazgo y no se oculta.
-- **Contribuciones:** base compacta reproducible, panel interactivo autocontenido, pipeline con timers y un expediente de auditoría con 13 artefactos.
+- **Pasos:** se construye una base de anuncios de 8 marketplaces y concesionarios, se normalizan marca, año, kilometraje y moneda con TRMI (tasa representativa del mercado informal) fechada, y se aplican estadística descriptiva, un modelo hedónico y benchmarks por marca/modelo/año.
+- **Novedad:** la procedencia y la normalización se tratan como objeto de auditoría, siguiendo a Priestley y otros [23] en calidad de datos y a Hohensinner y otros [24] en trazabilidad; la pérdida de muestra por variables ausentes se reporta como hallazgo y no se oculta.
+- **Contribuciones:** base compacta reproducible, panel interactivo autocontenido, pipeline con timers y un expediente de auditoría con 15 artefactos.
 
-**Hipótesis falsable (H1):** «los precios de los tres tiers de marca en el mercado local provienen de la misma distribución». Es un contraste no ajustado: antigüedad y kilometraje se examinan por separado en el modelo hedónico. Se usa Kruskal-Wallis; se rechaza con p < 0,001 en la corrida vigente.
+**Hipótesis falsable (H1):** «los precios de los tres tiers de marca en el mercado local provienen de la misma distribución». Es un contraste no ajustado: antigüedad y kilometraje se examinan por separado en el modelo hedónico. Se usa Kruskal-Wallis, en el marco de la revisión hedónica de Hulten [12] y de la heterogeneidad de marca que modelan Du y otros [9]; se rechaza con p < 0,001 en la corrida vigente.
 
 ## Contribuciones
 
@@ -71,7 +71,7 @@ Decisiones de diseño: todo el material auxiliar vive dentro de `Auxiliares/`; l
 
 ## 4. Fase 1 — Marco normativo y regulatorio
 
-Se documentaron **17 empresas autorizadas** a importar y comercializar vehículos, distribuidores privados (BDC One, Dongfeng, MCV, Finauto, Changan, Chinautos, Envision, ATR Export), precios de referencia (BDC One 14.849–31.478 EUR; Dongfeng desde 21.900 EUR; Finauto desde 15.500 EUR; ATR Export con 46 modelos), aranceles y parque automotor. La norma marco es el **Decreto 163/2026** (Gaceta Oficial No. 65 Ordinaria, 04/08/2026, vigente desde el 11/08/2026), que deroga el Decreto 119/2024. Se cotejaron las resoluciones 104/2026 (MINCEX), 17/2026 (MINCIN), 52/2026 (MITRANS), 171–175/2026 (MFP), 312/2026, derogada por 340/2026 (Aduana) y 102/2026 (BCC). Resultado: `Data/investigacion-mercado-automotor-cuba.md` y `Data/verificacion-marketplaces-tiendas-organismos-2026-11-16.md`.
+Se documentaron **17 empresas autorizadas** a importar y comercializar vehículos, distribuidores privados (BDC One, Dongfeng, MCV, Finauto, Changan, Chinautos, Envision, ATR Export), precios de referencia (BDC One 14.849–31.478 EUR; Dongfeng desde 21.900 EUR; Finauto desde 15.500 EUR; ATR Export con 46 modelos), aranceles y parque automotor. La norma marco es el **Decreto 163/2026** [42] (Gaceta Oficial No. 65 Ordinaria, 04/08/2026, vigente desde el 11/08/2026), que deroga el Decreto 119/2024. Se cotejaron las resoluciones 104/2026 (MINCEX), 17/2026 (MINCIN), 52/2026 (MITRANS), 171–175/2026 (MFP), 312/2026, derogada por 340/2026 (Aduana) y 102/2026 (BCC). Resultado: `Data/investigacion-mercado-automotor-cuba.md` y `Data/verificacion-marketplaces-tiendas-organismos-2026-11-16.md`.
 
 ## 5. Fase 2 — Descubrimiento y verificación de fuentes
 
@@ -160,14 +160,14 @@ Solo se incluyen las normas y fuentes relevantes para el contexto del proyecto:
 
 *Nota: la numeración de secciones se reinicia en esta parte; las referencias cruzadas se interpretan dentro de cada parte.*
 
-## Abstract (VSN-C)
+## Abstract (VSN-C: vision, steps, news, contributions)
 
 - **Vision:** buyers of used cars in Cuba decide from scattered asking prices, without price series and with a daily informal exchange rate.
 - **Steps:** a database of listings from 8 marketplaces and dealerships is built; brand, year, mileage and currency are normalised with a dated informal rate; descriptive statistics, a hedonic model and brand/model/year benchmarks follow.
-- **News:** provenance and normalisation are treated as an audit object; sample loss from missing variables is reported as a finding.
-- **Contributions:** a reproducible compact database, a self-contained interactive dashboard, a timer-driven pipeline and an audit trail with 13 artifacts.
+- **News:** provenance and normalisation are treated as an audit object, following Priestley et al. [23] on data quality and Hohensinner et al. [24] on traceability; sample loss from missing variables is reported as a finding and is not hidden.
+- **Contributions:** a reproducible compact database, a self-contained interactive dashboard, a timer-driven pipeline and an audit trail with 15 artifacts.
 
-**Falsifiable hypothesis (H1):** "prices across the three brand tiers in the local market come from the same distribution". This is an unadjusted contrast: age and mileage are examined separately in the hedonic model. Tested with Kruskal-Wallis and rejected at p < 0.001 in the current run.
+**Falsifiable hypothesis (H1):** "prices across the three brand tiers in the local market come from the same distribution". This is an unadjusted contrast: age and mileage are examined separately in the hedonic model. Tested with Kruskal-Wallis, within Hulten's [12] hedonic review and the brand heterogeneity modelled by Du et al. [9], and rejected at p < 0.001 in the current run.
 
 ## 1. Objective
 
@@ -213,7 +213,7 @@ Design decisions: all auxiliary material lives under `Auxiliares/`; clones used 
 
 ## 4. Phase 1 — Regulatory framework
 
-**17 authorized companies** were documented, along with private distributors (BDC One, Dongfeng, MCV, Finauto, Changan, Chinautos, Envision, ATR Export), reference prices (BDC One 14,849–31,478 EUR; Dongfeng from 21,900 EUR; Finauto from 15,500 EUR; ATR Export with 46 models), tariffs and the vehicle fleet. The framework is **Decree 163/2026** (Official Gazette No. 65, 04/08/2026, in force since 11/08/2026), which repeals Decree 119/2024. Resolutions 104/2026 (MINCEX), 17/2026 (MINCIN), 52/2026 (MITRANS), 171-175/2026 (MFP), 312/2026, repealed by 340/2026 (Customs) and 102/2026 (BCC) were cross-checked. Results: `Data/investigacion-mercado-automotor-cuba.md` and `Data/verificacion-marketplaces-tiendas-organismos-2026-11-16.md`.
+**17 authorized companies** were documented, along with private distributors (BDC One, Dongfeng, MCV, Finauto, Changan, Chinautos, Envision, ATR Export), reference prices (BDC One 14,849–31,478 EUR; Dongfeng from 21,900 EUR; Finauto from 15,500 EUR; ATR Export with 46 models), tariffs and the vehicle fleet. The framework is **Decree 163/2026** [42] (Official Gazette No. 65, 04/08/2026, in force since 11/08/2026), which repeals Decree 119/2024. Resolutions 104/2026 (MINCEX), 17/2026 (MINCIN), 52/2026 (MITRANS), 171-175/2026 (MFP), 312/2026, repealed by 340/2026 (Customs) and 102/2026 (BCC) were cross-checked. Results: `Data/investigacion-mercado-automotor-cuba.md` and `Data/verificacion-marketplaces-tiendas-organismos-2026-11-16.md`.
 
 ## 5. Phase 2 — Source discovery and verification
 
@@ -787,7 +787,7 @@ The database is **not versioned as a single file**. Every 10 minutes a systemd t
 | Última ejecución / Last run | Tamaño / Size | Partes / Chunks | SHA-256 (inicio) | Reconstrucción / Rebuild |
 |---|---|---|---|---|
 <!-- SYNC_REVOLICO -->
-| 2026-12-02T20:03:32+00:00 | 925732864 B | 56 partes de 16 MiB | `3a2938777ca5aca0…` | Reconstruir con `reconstruir_revolico.py` / Rebuild with `reconstruir_revolico.py` |
+| 2026-12-02T20:51:43+00:00 | 927465472 B | 56 partes de 16 MiB | `aefd32ba587839d7…` | Reconstruir con `reconstruir_revolico.py` / Rebuild with `reconstruir_revolico.py` |
 
 ## 15. Eficiencia de Telegram, WhatsApp y Facebook / Efficiency of Telegram, WhatsApp and Facebook
 
@@ -926,12 +926,12 @@ Resultados sobre 323 autos: 248 precios USD válidos (≥500 USD); 74 precios <5
 
 Se amplió `analisis_mercado.py`:
 
-- **Por año del vehículo**: `precios_por_anio.csv` con n, mediana USD, mediana CUP y tasa promedio; la conversión usa `precio_USD × TRMI elTOQUE` del día del anuncio (columna `Mediana` de `Anexos/Investigacion Cambios/trmi_USD.csv`). **Aclaración vigente:** el pipeline de `Data/analisis_rentabilidad/` usa la TRMI fija de 930 CUP/USD del 18/11/2026 (`config.py`); la serie diaria es referencia histórica, no insumo del modelo actual.
+- **Por año del vehículo**: `precios_por_anio.csv` con n, mediana USD, mediana CUP y tasa promedio; la conversión usa `precio_USD × TRMI elTOQUE` del día del anuncio (columna `Mediana` de `Anexos/Investigacion Cambios/trmi_USD.csv`). **Aclaración vigente:** el pipeline de `Data/analisis_rentabilidad/` usa la TRMI fija de 930 CUP/USD del 18/11/2026 [44] (`config.py`); la serie diaria es referencia histórica, no insumo del modelo actual.
 - **Supuesto de anuncio activo**: todos los registros tienen `status=PUBLISHED` y página verificada en la captura, por lo que se asume que son comprables; no se comprueba disponibilidad en tiempo real.
 - **Serie precio vs tasa**: `serie_precio_vs_tasa.csv` y `serie_precio_vs_tasa_mensual.csv`, con variación % diaria de la TRMI, del precio CUP y del precio USD. Ejemplo histórico: la TRMI pasó de 680 CUP/USD (09/07/2026) a 920 (16-17/11/2026), valor ya sustituido por la convención fija de 930 del 18/11/2026 que usa el pipeline; la mediana mensual CUP subió de 12,58 M (julio) a 20,7 M (noviembre).
 - **Gráficas**: `Auxiliares/herramientas/graficos_mercado.py` usa matplotlib, seaborn y plotly (instalados) y genera 8 PNG + `dashboard_interactivo.html` en `Data/analisis/graficos/`.
 
-**EN.** Prices converted to CUP with elTOQUE daily TRMI, divided by vehicle year, with a daily/monthly price-vs-rate series and a full plotting module (matplotlib/seaborn/plotly). Active ads are assumed purchasable.
+**EN.** Prices converted to CUP with elTOQUE daily TRMI [44], divided by vehicle year, with a daily/monthly price-vs-rate series and a full plotting module (matplotlib/seaborn/plotly). Active ads are assumed purchasable.
 
 ## 24. Estado del scrapeo y procesamiento de diccionarios (18/11/2026)
 
@@ -1323,7 +1323,7 @@ Las cinco más valiosas son:
 
 1. **API de tasas del Banco Central de Cuba** (`https://api.bc.gob.cu/v1/tasas-de-cambio/activas`): JSON diario con fecha embebida, útil como referencia oficial contrastada. La conversión del proyecto sigue usando la **TRMI informal** de elTOQUE (930 CUP/USD, fijada el 18/11/2026 en `config.py`), nunca la oficial; la serie diaria de `trmi_USD.csv` se conserva como referencia histórica.
 2. **Gaceta Oficial No. 65/2026** (paquete Decreto 163 y Resoluciones 171–175): valores referenciales, impuestos y tarifas que explican la brecha entre precio anunciado y precio final.
-3. **ONEI, Anuario Estadístico 2025, capítulo 13**: serie oficial más reciente de transporte y parque automotor, ausente hasta ahora en la base.
+3. **ONEI [43], Anuario Estadístico 2025, capítulo 13**: serie oficial más reciente de transporte y parque automotor, ausente hasta ahora en la base.
 4. **Womy** (`https://womy.cu/cars/`): catálogo web vivo de Toyota y Lexus con precios en EUR y scraping trivial; ya existía una tabla `cat_womy` en el repo de referencias.
 5. **Clasificados.st y TecnoTáctil**: el primero aporta 1.623 anuncios con paginación simple (frescura baja, útil como serie histórica) y el segundo histórico de precios de Revolico, Porlalivre y Ofertas.cu.
 
@@ -1331,7 +1331,7 @@ Las cinco más valiosas son:
 
 También se descartaron fuentes sin valor verificable: `cubamotor.com` (dominio estacionado), agregadores de divisas con cifras contradictorias, datasets genéricos de Kaggle/UCI, Marketplace de Facebook (login obligatorio) y MININT/Dirección de Tránsito (sin estadísticas públicas de matriculaciones).
 
-**EN.** Expanded source discovery to 25 verified sources, prioritizing official data, classifieds, dealers, FX and open data. Top additions: BCC rates API, Gaceta Oficial 2026, ONEI 2025, Womy, and Clasificados.st/TecnoTáctil. Critical finding: Customs Resolution 312/2026 was repealed by Resolution 340/2026; references were updated.
+**EN.** Expanded source discovery to 25 verified sources, prioritizing official data, classifieds, dealers, FX and open data. Top additions: BCC rates API, Gaceta Oficial 2026, ONEI [43] 2025, Womy, and Clasificados.st/TecnoTáctil. Critical finding: Customs Resolution 312/2026 was repealed by Resolution 340/2026; references were updated.
 
 ---
 
@@ -1403,11 +1403,11 @@ La BD pasó de 951 a **961 anuncios** (961 URLs únicas, `integrity_check=ok`). 
 
 ## 59. Storytelling alineado con los datos finales (23/11/2026)
 
-Se actualizó `PRESENTACION_STORYTELLING.md` con la narrativa vigente, conservando la voz y la estructura originales. El relato ahora usa **<!-- kpi:autos_revolico -->1.190 autos únicos**, **<!-- kpi:anuncios_totales -->2.218 anuncios limpios** (<!-- kpi:anuncios_locales -->1.527 locales y <!-- kpi:anuncios_importacion -->691 de importación), mediana local de **<!-- kpi:precio_mediano_usd -->21.400 USD**, kilometraje mediano de **<!-- kpi:km_medianos -->30.000 km**, <!-- kpi:marcas_distintas -->50 marcas, <!-- kpi:grupos_benchmark -->117 grupos comparables y <!-- kpi:anomalias -->94 anomalías (corrida vigente del 27/11/2026; los valores se actualizan solos en `outputs/tables/kpis.csv`). La caída del transporte de pasajeros según el ONEI y los diez anuncios nuevos de iTENCEL entraron en la historia sin convertirla en una explicación técnica.
+Se actualizó `PRESENTACION_STORYTELLING.md` con la narrativa vigente, conservando la voz y la estructura originales. El relato ahora usa **<!-- kpi:autos_revolico -->1.289 autos únicos**, **<!-- kpi:anuncios_totales -->2.218 anuncios limpios** (<!-- kpi:anuncios_locales -->1.527 locales y <!-- kpi:anuncios_importacion -->691 de importación), mediana local de **<!-- kpi:precio_mediano_usd -->21.400 USD**, kilometraje mediano de **<!-- kpi:km_medianos -->30.000 km**, <!-- kpi:marcas_distintas -->50 marcas, <!-- kpi:grupos_benchmark -->117 grupos comparables y <!-- kpi:anomalias -->94 anomalías (corrida vigente del 27/11/2026; los valores se actualizan solos en `outputs/tables/kpis.csv`). La caída del transporte de pasajeros según el ONEI y los diez anuncios nuevos de iTENCEL entraron en la historia sin convertirla en una explicación técnica.
 
-La depreciación se reformuló con honestidad: el modelo actual no encuentra una pendiente anual significativa tras corregir el kilometraje, y la prima premium dejó de afirmarse como cifra. El modelo completo (con `hp`), frente al modelo principal sin ese término, dispone de **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.018 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228), límite que se registra explícitamente en `MODELOS_Y_FUNCIONES.md`. Se aplicaron las skills de marketing y SEO para cifras concretas y enlaces internos, y las de voz propia y edición quirúrgica para preservar el estilo del autor. Se añadió además un **apéndice visual** con cinco cuadros y seis gráficos reales; el texto solo deja referencias discretas entre paréntesis, de modo que las tablas y figuras puedan insertarse sin romper la narrativa.
+La depreciación se reformuló con honestidad frente a los patrones que documentan Du y otros [9] y Miranda y otros [11]: el modelo actual no encuentra una pendiente anual significativa tras corregir el kilometraje, y la prima premium dejó de afirmarse como cifra. El modelo completo (con `hp`), frente al modelo principal sin ese término, dispone de **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.018 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228), límite que se registra explícitamente en `MODELOS_Y_FUNCIONES.md`. Se aplicaron las skills de marketing y SEO para cifras concretas y enlaces internos, y las de voz propia y edición quirúrgica para preservar el estilo del autor. Se añadió además un **apéndice visual** con cinco cuadros y seis gráficos reales; el texto solo deja referencias discretas entre paréntesis, de modo que las tablas y figuras puedan insertarse sin romper la narrativa.
 
-**EN.** Updated the storytelling to the final dataset while preserving the author's voice: <!-- kpi:autos_revolico -->1.190 unique cars, <!-- kpi:anuncios_totales -->2.218 clean listings, <!-- kpi:precio_mediano_usd -->21.400 USD median and a statistically honest depreciation narrative.
+**EN.** Updated the storytelling to the final dataset while preserving the author's voice: <!-- kpi:autos_revolico -->1.289 unique cars, <!-- kpi:anuncios_totales -->2.218 clean listings, <!-- kpi:precio_mediano_usd -->21.400 USD median and a statistically honest depreciation narrative that follows the patterns documented by Du et al. [9] and Miranda et al. [11].
 
 ---
 
@@ -1493,17 +1493,17 @@ La API de GitHub reporta **205.002 KB (0,20 GB)** para el historial normal; los 
 
 ## 69. Declaración de uso de inteligencia artificial / AI-use declaration
 
-**ES.** Las herramientas de IA (OpenCode/Claude Code con las skills `review`, `deep-research` y `technical-writing`) se usaron en investigación, redacción, código y traducción. Cada cifra se contrastó contra los CSV versionados y las pruebas automatizadas; la huella queda en `reviews/`, `manifiesto_ejecucion.jsonl` y `VERSIONES.json`. Un ejemplo del contraste: la revisión detectó un R² citado como 0,277 que el CSV daba como 0,3191 y se corrigió con marcadores. El registro de la tercera pasada está en `reviews/informe-tecnico-2026-11-27-iter3.{md,forensic.md}` y sus 13 artefactos.
+**ES.** Las herramientas de IA (OpenCode/Claude Code con las skills `review`, `deep-research` y `technical-writing`) se usaron en investigación, redacción, código y traducción. Cada cifra se contrastó contra los CSV versionados y las pruebas automatizadas; la huella queda en `reviews/`, `manifiesto_ejecucion.jsonl` y `VERSIONES.json`. Un ejemplo del contraste: la revisión detectó un R² citado como 0,277 que el CSV daba como 0,3191 y se corrigió con marcadores. El registro de la tercera pasada está en `reviews/informe-tecnico-2026-11-27-iter3.{md,forensic.md}` y sus 15 artefactos.
 
-**EN.** AI tools (OpenCode/Claude Code with `review`, `deep-research` and `technical-writing`) were used for research, drafting, code and translation. Each figure was checked against versioned CSVs and automated tests, with the trail kept under `reviews/`. For instance, an R² quoted as 0,277 was corrected to 0,3191 after comparison with the CSV. The third audit is preserved in `reviews/informe-tecnico-2026-11-27-iter3.{md,forensic.md}` and its 13 artifacts.
+**EN.** AI tools (OpenCode/Claude Code with `review`, `deep-research` and `technical-writing`) were used for research, drafting, code and translation. Each figure was checked against versioned CSVs and automated tests, with the trail kept under `reviews/`. For instance, an R² quoted as 0,277 was corrected to 0,3191 after comparison with the CSV. The third audit is preserved in `reviews/informe-tecnico-2026-11-27-iter3.{md,forensic.md}` and its 15 artifacts.
 
 ---
 
 ## 70. Referencias verificadas / Verified references
 
-**ES.** Referencias citadas y verificadas externamente durante la auditoría: Akerlof (1970), *The Market for "Lemons"* (identidad y DOI 10.2307/1879431 verificados; el flag `(metadata incomplete: resumen)` se refiere solo al resumen, no a la obra); UK Department for Transport / DVLA, estadísticas de vehículos (GOV.UK); ANFAC, informes del sector automotriz español (sitio oficial); AEADE, estadísticas de matriculaciones (sitio oficial). Las fuentes restantes figuran con estado `(metadata incomplete)` en `reviews/informe-tecnico-2026-11-27.e2-literature.md` y no se presentan como referencias verificadas. La convención numerada de 41 referencias y su estado de verificación están en `Data/referencias.md`; la correspondencia entre afirmación y fuente se documenta en el expediente forense.
+**ES.** Referencias citadas y verificadas externamente durante la auditoría: Akerlof [1] (1970), *The Market for "Lemons"* (identidad y DOI 10.2307/1879431 verificados; el flag `(metadata incomplete: resumen)` se refiere solo al resumen, no a la obra); UK Department for Transport / DVLA [39], estadísticas de vehículos (GOV.UK); ANFAC [40], informes del sector automotriz español (sitio oficial); AEADE [41], estadísticas de matriculaciones (sitio oficial). Diez fichas de `Data/referencias.md` —las numeradas 1, 4, 6, 7, 10, 12, 31, 35, 37 y 39— figuran con estado `(metadata incomplete)` y no se presentan como referencias verificadas; el resto de las fichas se verificó en vivo con OpenAlex/Crossref. La convención numerada de 44 referencias y su estado de verificación están en `Data/referencias.md`; la correspondencia entre afirmación y fuente se documenta en el expediente forense.
 
-**EN.** Externally verified references cited during the audit: Akerlof (1970), *The Market for "Lemons"* (identity and DOI 10.2307/1879431 verified; the `(metadata incomplete: abstract)` flag refers only to the abstract, not to the work); UK Department for Transport / DVLA vehicle statistics (GOV.UK); ANFAC Spanish automotive reports (official site); AEADE registration statistics (official site). Remaining sources are marked `(metadata incomplete)` in `reviews/informe-tecnico-2026-11-27.e2-literature.md` and are not presented as verified references. A numbered list of 41 references and their verification status is available in `Data/referencias.md`; claim-to-source correspondence is documented in the forensic assembly.
+**EN.** Externally verified references cited during the audit: Akerlof [1] (1970), *The Market for "Lemons"* (identity and DOI 10.2307/1879431 verified; the `(metadata incomplete: abstract)` flag refers only to the abstract, not to the work); UK Department for Transport / DVLA [39] vehicle statistics (GOV.UK); ANFAC [40] Spanish automotive reports (official site); AEADE [41] registration statistics (official site). Ten records in `Data/referencias.md` —numbered 1, 4, 6, 7, 10, 12, 31, 35, 37 and 39— are flagged `(metadata incomplete)` and are not presented as verified references; the remaining records were verified live against OpenAlex/Crossref. A numbered list of 44 references and their verification status is available in `Data/referencias.md`; claim-to-source correspondence is documented in the forensic assembly.
 
 ---
 
@@ -1532,7 +1532,7 @@ Las <!-- kpi:modelo_candidatas -->1.018 candidatas y las 8 fuentes se registran 
 
 ### 71.3 Pruebas y tamaño muestral / Tests and sample size
 
-No hay diseño pareado: los anuncios son observaciones independientes, por lo que no se aplican Wilcoxon de pares ni t de diferencias; se usan Kruskal-Wallis y Welch para grupos independientes. El tamaño se mide en anuncios (<!-- kpi:modelo_candidatas -->1.018 candidatas de 8 marketplaces), no en ensayos experimentales. El modelo completo, con <!-- kpi:modelo_n_completo -->30 observaciones, alcanza el umbral de 30 filas； el valor 28 correspondía a una corrida anterior. El intervalo bootstrap mide una diferencia de medianas no ajustada; el coeficiente premium es un parámetro log-lineal ajustado, por lo que no son la misma cantidad. El contraste incluye la categoría `desconocido` (248 anuncios); el mismo cálculo excluyéndola se reporta en el modelo hedónico. Se cuantifica con H = <!-- kpi:kw_h -->47,453 y un intervalo bootstrap de la diferencia de medianas premium−económico de <!-- kpi:ci_bajo -->10.000 a <!-- kpi:ci_alto -->29.500 USD (`comparaciones.csv`, 2.000 réplicas).
+No hay diseño pareado: los anuncios son observaciones independientes, por lo que no se aplican Wilcoxon de pares ni t de diferencias; se usan Kruskal-Wallis y Welch para grupos independientes. El tamaño se mide en anuncios (<!-- kpi:modelo_candidatas -->1.018 candidatas de 8 marketplaces), no en ensayos experimentales. El modelo completo, con <!-- kpi:modelo_n_completo -->30 observaciones, alcanza el umbral de 30 filas； el valor 28 correspondía a una corrida anterior. El intervalo bootstrap mide una diferencia de medianas no ajustada; el coeficiente premium es un parámetro log-lineal ajustado, por lo que no son la misma cantidad. El contraste se restringe a los tres tiers reales: los anuncios con clase de marca faltante (`desconocido`) se excluyen del Kruskal-Wallis, porque no conforman un cuarto tier, y su tratamiento se reporta en el modelo hedónico. Se cuantifica con H = <!-- kpi:kw_h -->46,782 y un intervalo bootstrap de la diferencia de medianas premium−económico de <!-- kpi:ci_bajo -->10.000 a <!-- kpi:ci_alto -->29.500 USD (`comparaciones.csv`, 2.000 réplicas).
 
 **EN.** There is no paired design: listings are independent, so Kruskal-Wallis and Welch are used. Sample size is measured in listings, not trials; an operationalised SOTA baseline is still missing.
 
@@ -1544,7 +1544,7 @@ No hay diseño pareado: los anuncios son observaciones independientes, por lo qu
 - **Conversión monetaria:** la TRMI fija de 930 CUP/USD del 18/11/2026 es una convención fechada; la serie diaria se conserva como referencia histórica.
 - **Estadística conclusiva:** el modelo completo usa <!-- kpi:modelo_n_completo -->30 observaciones y ninguno de sus siete regresores alcanza p < 0,05; el principal tiene mejor cobertura pero su signo de antigüedad refleja selección.
 
-**EN.** Threats are external (Havana only, asking prices), construct (missing mileage and power), internal (no random assignment) and statistical conclusion (28 complete cases).
+**EN.** Threats are external (Havana only, asking prices), construct (missing mileage and power), internal (no random assignment) and statistical conclusion (30 complete cases).
 
 ### 71.5 Protocolo, semillas y reproducción / Protocol, seeds and reproduction
 
@@ -1556,7 +1556,7 @@ La semilla `SEED = 20261127` está declarada en `run_all.py` y se propaga por la
 
 Priestley [23], Hohensinner [24] y Wenger [25] son los antecedentes directos del diferenciador de procedencia y calidad, citados aquí como marco sin discusión de resultados; Hulten [12] y Akerlof [1] permanecen en el mapa sin entrar en este contraste. Gegić y otros [14] predicen precios con aprendizaje automático sobre catálogos estructurados; aquí las variables se extraen de anuncios en lenguaje libre, así que el aporte es de procedencia y normalización, no de algoritmo. Muça, Bani y Alla [26] integran datos públicos albaneses por scraping; en este trabajo el énfasis está en la conversión con TRMI fechada y en auditar la procedencia. Du y otros [9] modelan depreciación no lineal y heterogeneidad de marca con evaluación fuera de muestra; este informe no estima una tasa anual y reporta la pérdida de muestra como hallazgo. Madhusudhanan [18], Pal [19] y Arefin [20] aportan predictivas sobre precios de autos, citadas en el mapa sin discusión de resultados; Vidal Alejandro y otros [29] estudian el mercado informal de divisas en Cuba; aquí esa tasa es una convención de conversión fechada, no el objeto de estudio.
 
-### 71.7 Obras del mapa literario citadas en el cuerpo / Prior work cited in the body
+### 71.7 Mapa literario / Literary map
 
 | Ref. | Clúster | Autor (año) | Obra |
 |---|---|---|---|
@@ -1601,14 +1601,17 @@ Priestley [23], Hohensinner [24] y Wenger [25] son los antecedentes directos del
 | [39] | Cuba: divisas informales | Department for Transport / DVLA (s.f.) | Vehicle statistics (GOV.UK) |
 | [40] | Cuba: divisas informales | ANFAC (s.f.) | Informes del sector automotriz español |
 | [41] | Cuba: divisas informales | AEADE (s.f.) | Estadísticas de matriculaciones |
+| [42] | Cuba: divisas informales | República de Cuba (2026) | Decreto 163/2026 (Gaceta Oficial No. 65 Ordinaria) |
+| [43] | Cuba: divisas informales | ONEI (2025) | Anuario Estadístico de Cuba, capítulo 13 |
+| [44] | Cuba: divisas informales | elTOQUE (s.f.) | Tasa Representativa del Mercado Informal (TRMI) |
 
-Los trabajos [14], [26], [9] y [29] se discuten en §71.6; [1] aparece en §17/§19 y §70, y [12] en el clúster 2 del mapa; el resto se registra aquí con su marcador numérico y se enlaza a `Data/referencias.md`.
+Se citan en el cuerpo del informe: [14], [26], [9] y [29] en §71.6; [18], [19] y [20] en §71.6 (y [18] además en §34); [23], [24] y [25] en §71.6; [12] en el Resumen y §71.6; [1] en §17, §19 y §70; [11] en §59; [21] y [22] en §71.8; [42] en §4, [43] en §52 y [44] en §23; y las fuentes institucionales [39], [40] y [41] en §70. El resto de las obras se registra en esta tabla con su marcador numérico y se enlaza a `Data/referencias.md`, donde cada ficha indica si se cita en el informe.
 
 ### 71.8 Declaraciones / Declarations
 
-**ES.** Las encuestas y entrevistas proceden de instrumentos documentados en `Data/repos-autos-referencias/ENCUESTAS_Y_ENTREVISTAS.md`, que registra consentimiento informado explícito y anonimización del grupo nominal; no se reclutaron sujetos nuevos para este informe: la encuesta de 33 respuestas y las entrevistas se tratan como documentación de contexto, no como datos experimentales; no se requirió un procedimiento de anonimización ejecutado. Se declara ausencia de conflicto de intereses. El tema no se considera de doble uso sensible, con la salvedad de que los anuncios contienen datos de contacto que se excluyen de la publicación. La disponibilidad de datos y código se documenta en §71.5; la licencia está declarada en §71.5 y en el archivo `LICENSE` (MIT para código, CC BY 4.0 para datos derivados).
+**ES.** Las encuestas y entrevistas proceden de instrumentos documentados en `Data/repos-autos-referencias/ENCUESTAS_Y_ENTREVISTAS.md`, que registra consentimiento informado explícito y anonimización del grupo nominal; no se reclutaron sujetos nuevos para este informe: la encuesta de 33 respuestas y las entrevistas se tratan como documentación de contexto, no como datos experimentales; no se requirió un procedimiento de anonimización ejecutado. Se declara ausencia de conflicto de intereses. El tema no se considera de doble uso sensible, con la salvedad de que los anuncios contienen datos de contacto que se excluyen de la publicación, en línea con los criterios de ética y legalidad del scraping de Krotov, Johnson y Silva [21] y Brown y otros [22]. La disponibilidad de datos y código se documenta en §71.5; la licencia está declarada en §71.5 y en el archivo `LICENSE` (MIT para código, CC BY 4.0 para datos derivados).
 
-**EN.** The 33-response survey and interviews come from instruments documented in `Data/repos-autos-referencias/ENCUESTAS_Y_ENTREVISTAS.md`, which records explicit informed consent and anonymisation of the named group; no new human subjects were recruited for this report, so no additional anonymisation procedure was required. No conflict of interest is declared. The topic is not considered sensitive dual-use, except that listing contact details are excluded from publication. Data and code availability are documented in §71.5; the license is MIT for code and CC BY 4.0 for derived data (file `LICENSE`).
+**EN.** The 33-response survey and interviews come from instruments documented in `Data/repos-autos-referencias/ENCUESTAS_Y_ENTREVISTAS.md`, which records explicit informed consent and anonymisation of the named group; no new human subjects were recruited for this report, so no additional anonymisation procedure was required. No conflict of interest is declared. The topic is not considered sensitive dual-use, except that listing contact details are excluded from publication, consistent with the scraping ethics and legality criteria of Krotov, Johnson and Silva [21] and Brown et al. [22]. Data and code availability are documented in §71.5; the license is MIT for code and CC BY 4.0 for derived data (file `LICENSE`).
 
 
 ---

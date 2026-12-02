@@ -102,21 +102,25 @@ def main():
     vif_df.to_csv(cfg.TABLES / "vif.csv", index=False)
 
     tests = []
-    # Mismo universo que 03c_comparaciones.py: usados locales con precio y tier,
+    # Mismo universo que 03c_comparaciones.py: usados locales con precio y tier
+    # real (sin `desconocido`, que es clase faltante, no un cuarto tier),
     # sin el filtro de car_age que solo aplica al modelo. Así ambos CSV coinciden.
     dk = df[(df["source_type"] == "usado") & (df["canal"] == "local")
-            & df["price_usd"].gt(0) & df["brand_tier"].notna()]
+            & df["price_usd"].gt(0) & df["brand_tier"].notna()
+            & df["brand_tier"].ne("desconocido")]
     if dk["brand_tier"].nunique() > 1 and len(dk) > 30:
         groups = [g["price_usd"].values for _, g in dk.groupby("brand_tier") if len(g) > 5]
         if len(groups) >= 2:
             h, p = stats.kruskal(*groups)
             tests.append(("Kruskal-Wallis precio por tier", round(h, 3), round(p, 5)))
-    if d["is_new"].nunique() > 1:
-        a = d[d["is_new"] == 0]["price_usd"]
-        b = d[d["is_new"] == 1]["price_usd"]
-        if len(a) > 5 and len(b) > 5:
-            t, p = stats.ttest_ind(a, b, equal_var=False)
-            tests.append(("Welch t-test usado vs nuevo", round(t, 3), round(p, 5)))
+    # Welch usado vs nuevo: sobre todos los locales con precio, porque la
+    # muestra del modelo (car_age 0-40) solo contiene usados.
+    dl = df[(df["canal"] == "local") & df["price_usd"].gt(0)]
+    a = dl[dl["is_new"] == 0]["price_usd"]
+    b = dl[dl["is_new"] == 1]["price_usd"]
+    if len(a) > 5 and len(b) > 5:
+        t, p = stats.ttest_ind(a, b, equal_var=False)
+        tests.append(("Welch t-test usado vs nuevo", round(t, 3), round(p, 5)))
     pd.DataFrame(tests, columns=["test", "estadistico", "p_valor"]).to_csv(cfg.TABLES / "tests.csv", index=False)
 
     # Anomalias: km anormalmente alto/bajo para la edad y precio extremo por grupo

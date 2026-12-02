@@ -33,7 +33,7 @@ run_all.py     -> ejecuta todo en orden
 
 ```bash
 cd Auxiliares
-.venv/bin/python ../Data/analisis_rentabilidad/scripts/run_all.py
+.venv-py/bin/python ../Data/analisis_rentabilidad/scripts/run_all.py
 ```
 
 ## Necesidades para completar el análisis

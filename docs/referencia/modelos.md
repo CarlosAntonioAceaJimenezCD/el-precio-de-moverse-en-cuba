@@ -65,7 +65,7 @@ Para cada variable `j`: se regresa `X_j` contra el resto y se calcula `VIF_j = 1
 
 ### 3.3 Kruskal-Wallis
 
-Se aplica a los precios por `brand_tier` (grupos con más de 5 observaciones). Resultado vigente: H = <!-- kpi:kw_h -->47,453 p = <!-- kpi:kw_p -->0,00000
+Se aplica a los precios por `brand_tier` (grupos con más de 5 observaciones). Resultado vigente: H = <!-- kpi:kw_h -->46,782 p = <!-- kpi:kw_p -->0,00000
 
 **Por qué está respaldado:** es la alternativa no paramétrica a ANOVA; no exige normalidad y compara distribuciones completas, no solo medias. Encaja con precios asimétricos y con tres grupos de distinto tamaño. Permite afirmar que **los tiers no provienen de la misma distribución de precios**, aunque el OLS no asigne un coeficiente significativo a cada dummy.
 

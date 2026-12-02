@@ -3,11 +3,13 @@ El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME
 # Referencias numeradas
 
 Generado el 27/11/2026 desde `reviews/informe-tecnico-2026-11-27.e2-literature.md`.
-Los metadatos se verificaron en vivo con OpenAlex/Crossref. `metadata incomplete`
+Los metadatos se verificaron en vivo con OpenAlex/Crossref. Ampliado el 02/12/2026
+con las entradas [42]–[44], fuentes institucionales cubanas ya citadas en el cuerpo
+(Decreto 163/2026, ONEI y TRMI de elTOQUE). `metadata incomplete`
 indica que algún campo no pudo confirmarse; esas entradas no se presentan como
 referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 
-[1] Akerlof, G. A.. *The Market for "Lemons": Quality Uncertainty and the Market Mechanism*. The Quarterly Journal of Economics (1970). https://doi.org/10.2307/1879431. Citada en el informe: sí. **(metadata incomplete: resumen indexado no sustantivo; identidad y DOI verificados en OpenAlex)**
+[1] Akerlof, G. A.. *The Market for "Lemons": Quality Uncertainty and the Market Mechanism*. The Quarterly Journal of Economics (1970). https://doi.org/10.2307/1879431. Citada en el informe: sí (§17, §19, §70 y §71.6). **(metadata incomplete: resumen indexado no sustantivo; identidad y DOI verificados en OpenAlex)**
 
 [2] Lewis, G. M.. *Asymmetric Information, Adverse Selection and Online Disclosure: The Case of eBay Motors*. American Economic Review (2011 (el registro OpenAlex indexa la versión SSRN de 2010; la publicación AER es de 2011)). https://doi.org/10.1257/aer.101.4.1535. Citada en el informe: no.
 
@@ -23,17 +25,17 @@ referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 
 [8] Tilles, P. F. C.; Ferreira, F. F.; Francisco, G.; Pereira, C. de B.; Sarti, F. M.. *A Markovian model market—Akerlof's lemons and the asymmetry of information*. Physica A: Statistical Mechanics and its Applications (2011). https://doi.org/10.1016/j.physa.2011.03.007. Citada en el informe: no.
 
-[9] Du, Z.; Yang, Z.; Zhang, Y.; Li, S.; Liu, Y.. *Nonlinear Depreciation and Brand Heterogeneity in Chinese Used-Car Listing Prices: An Interpretable Hedonic Regression and Out-of-Sample Evaluation*. Advances in Economics, Management and Political Sciences (2026). https://doi.org/10.54254/2754-1169/2026.38524. Citada en el informe: sí (§71.6 y §71.7).
+[9] Du, Z.; Yang, Z.; Zhang, Y.; Li, S.; Liu, Y.. *Nonlinear Depreciation and Brand Heterogeneity in Chinese Used-Car Listing Prices: An Interpretable Hedonic Regression and Out-of-Sample Evaluation*. Advances in Economics, Management and Political Sciences (2026). https://doi.org/10.54254/2754-1169/2026.38524. Citada en el informe: sí (Resumen, §59, §71.6 y §71.7).
 
 [10] Kang, W.; Fu, X.. *The pricing of used electric vehicles via machine learning and hedonic price model: A comparative study*. Computers & Industrial Engineering (2026). https://doi.org/10.1016/j.cie.2026.111964. Citada en el informe: no. **(metadata incomplete: resumen no indexado; campos bibliográficos verificados)**
 
-[11] Miranda, A. M.; Alavi, A. B.; Gella, M. A.. *Depreciation Patterns in the UAE Used Car Market: Evidence from Dubizzle Listings*. Journal of Business Insight and Innovation (2026). https://doi.org/10.63544/jbii.v5i6.110. Citada en el informe: no.
+[11] Miranda, A. M.; Alavi, A. B.; Gella, M. A.. *Depreciation Patterns in the UAE Used Car Market: Evidence from Dubizzle Listings*. Journal of Business Insight and Innovation (2026). https://doi.org/10.63544/jbii.v5i6.110. Citada en el informe: sí (§59).
 
-[12] Hulten, C. R.. *Price Hedonics: A Critical Review*. Federal Reserve Bank of New York Economic Policy Review (2003). https://newyorkfed.org/research/epr/03v09n3/0309hult.pdf. **(metadata incomplete: PDF no extraido)**. Citada en el informe: sí (§71.6/§71.7).
+[12] Hulten, C. R.. *Price Hedonics: A Critical Review*. Federal Reserve Bank of New York Economic Policy Review (2003). https://newyorkfed.org/research/epr/03v09n3/0309hult.pdf. **(metadata incomplete: PDF no extraido)**. Citada en el informe: sí (Resumen, §70, §71.6 y §71.7).
 
 [13] Francke, M.; Van de Minne, A.. *Modeling unobserved heterogeneity in hedonic price models*. Real Estate Economics (2020). https://doi.org/10.1111/1540-6229.12320. Citada en el informe: no.
 
-[14] Gegić, E.; Isaković, B.; Keco, D.; Mašetić, Z.; Kevrić, J.. *Car Price Prediction using Machine Learning Techniques*. TEM Journal (2019). https://doi.org/10.18421/tem81-16. Citada en el informe: sí (§71.6 y §71.7).
+[14] Gegić, E.; Isaković, B.; Keco, D.; Mašetić, Z.; Kevrić, J.. *Car Price Prediction using Machine Learning Techniques*. TEM Journal (2019). https://doi.org/10.18421/tem81-16. Citada en el informe: sí (§34, §71.6 y §71.7).
 
 [15] Mutİ, S.; Yıldız, K.. *Using Linear Regression For Used Car Price Prediction*. International Journal of Computational and Experimental Science and Engineering (2023). https://doi.org/10.22399/ijcesen.1070505. Citada en el informe: no.
 
@@ -41,19 +43,19 @@ referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 
 [17] Ahtesham, M.; Zulfiqar, J.. *Used Car Price Prediction with Pyspark*. Lecture Notes in Networks and Systems (Springer) (2022). https://doi.org/10.1007/978-3-031-01942-5_17. Citada en el informe: no.
 
-[18] Madhusudhanan, K.; Behrens, G.; Stubbemann, M.; Schmidt-Thieme, L.. *ProbSAINT: Probabilistic Tabular Regression for Used Car Pricing*. arXiv:2403.03812; IEEE BigData 2024, Industry & Government Track (2024). https://arxiv.org/abs/2403.03812 · https://doi.org/10.1109/bigdata62323.2024.10825740. Citada en el informe: sí (§71.7). 13 citas verificadas en OpenAlex el 27/11/2026; versión publicada en IEEE BigData 2024.
+[18] Madhusudhanan, K.; Behrens, G.; Stubbemann, M.; Schmidt-Thieme, L.. *ProbSAINT: Probabilistic Tabular Regression for Used Car Pricing*. arXiv:2403.03812; IEEE BigData 2024, Industry & Government Track (2024). https://arxiv.org/abs/2403.03812 · https://doi.org/10.1109/bigdata62323.2024.10825740. Citada en el informe: sí (§34, §71.6 y §71.7). 13 citas verificadas en OpenAlex el 27/11/2026; versión publicada en IEEE BigData 2024.
 
 [19] Pal, N.; Arora, P.; Sundararaman, D.; Kohli, P.; Palakurthy, S. S.. *How much is my car worth? A methodology for predicting used cars prices using Random Forest*. arXiv:1711.06970 (FICC, Camera Ready) (2017). https://arxiv.org/abs/1711.06970 · https://doi.org/10.1007/978-3-030-03402-3_28. Citada en el informe: sí (§71.6/§71.7). 96 citas verificadas en OpenAlex; discrepancia de año documentada: preprint 2017, publicación 2018.
 
 [20] Arefin, S. E.. *Second Hand Price Prediction for Tesla Vehicles*. arXiv:2101.03788 (2021). https://arxiv.org/abs/2101.03788. Citada en el informe: sí (§71.6/§71.7). 9 citas verificadas en OpenAlex el 27/11/2026.
 
-[21] Krotov, V.; Johnson, L.; Silva, L.. *Legality and Ethics of Web Scraping*. Communications of the Association for Information Systems (2020). https://doi.org/10.17705/1cais.04724. Citada en el informe: no.
+[21] Krotov, V.; Johnson, L.; Silva, L.. *Legality and Ethics of Web Scraping*. Communications of the Association for Information Systems (2020). https://doi.org/10.17705/1cais.04724. Citada en el informe: sí (§71.8).
 
-[22] Brown, M. A.; Gruen, A.; Maldoff, G.; Messing, S.; Sanderson, Z.; Zimmer, M. T.. *Web scraping for research: Legal, ethical, institutional, and scientific considerations*. Big Data & Society (2025). https://doi.org/10.1177/20539517251381686. Citada en el informe: no.
+[22] Brown, M. A.; Gruen, A.; Maldoff, G.; Messing, S.; Sanderson, Z.; Zimmer, M. T.. *Web scraping for research: Legal, ethical, institutional, and scientific considerations*. Big Data & Society (2025). https://doi.org/10.1177/20539517251381686. Citada en el informe: sí (§71.8).
 
-[23] Priestley, M.; O'Donnell, F.; Simperl, E. P. B.. *A Survey of Data Quality Requirements That Matter in ML Development Pipelines*. Journal of Data and Information Quality (2023). https://doi.org/10.1145/3592616. Citada en el informe: sí (§71.6/§71.7).
+[23] Priestley, M.; O'Donnell, F.; Simperl, E. P. B.. *A Survey of Data Quality Requirements That Matter in ML Development Pipelines*. Journal of Data and Information Quality (2023). https://doi.org/10.1145/3592616. Citada en el informe: sí (Resumen, §71.6 y §71.7).
 
-[24] Hohensinner, R.; Mutlu, B.; Mendoza Estrada, I. G.; Vukovic, M.; Kopeinik, S.; Kern, R.. *Tracing the Data Trail: A Survey of Data Provenance, Transparency and Traceability in LLMs*. arXiv:2601.14311 (manuscrito enviado a ACM Computing Surveys) (2026). https://arxiv.org/abs/2601.14311. Citada en el informe: sí (§71.6/§71.7).
+[24] Hohensinner, R.; Mutlu, B.; Mendoza Estrada, I. G.; Vukovic, M.; Kopeinik, S.; Kern, R.. *Tracing the Data Trail: A Survey of Data Provenance, Transparency and Traceability in LLMs*. arXiv:2601.14311 (manuscrito enviado a ACM Computing Surveys) (2026). https://arxiv.org/abs/2601.14311. Citada en el informe: sí (Resumen, §71.6 y §71.7).
 
 [25] Wenger, E.; Li, X.; Zhao, B. Y.; Shmatikov, V.. *Data Isotopes for Data Provenance in DNNs*. Proceedings on Privacy Enhancing Technologies (2024). https://doi.org/10.56553/popets-2024-0024. Citada en el informe: sí (§71.6/§71.7).
 
@@ -84,6 +86,12 @@ referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 [38] Quariguasi Frota Neto, J.; Bloemhof-Ruwaard, J. M.; Corbett, C. J.. *Market prices of remanufactured, used and new items: Evidence from eBay*. International Journal of Production Economics (2015). https://doi.org/10.1016/j.ijpe.2015.02.006. Citada en el informe: no. Resumen no indexado en OpenAlex; discrepancia de año documentada: 2015 en OpenAlex, 2016 en Crossref (published-print).
 [39] Department for Transport / DVLA. Vehicle statistics. GOV.UK. https://www.gov.uk/government/organisations/department-for-transport. **(metadata incomplete: URL profunda no confirmada)**. Citada en el informe: sí (§70 y §71.7).
 
-[40] ANFAC. Informes del sector automotriz español. https://anfac.com/. Citada en el informe: sí (fuente institucional en §70).
+[40] ANFAC. Informes del sector automotriz español. https://anfac.com/. Citada en el informe: sí (§70).
 
-[41] AEADE. Estadísticas de matriculaciones. https://www.aeade.net/. Citada en el informe: sí (fuente institucional en §70).
+[41] AEADE. Estadísticas de matriculaciones. https://www.aeade.net/. Citada en el informe: sí (§70).
+
+[42] República de Cuba. *Decreto 163/2026*. Gaceta Oficial No. 65 Ordinaria (04/08/2026), vigente desde el 11/08/2026; regula la importación y comercialización de vehículos y deroga el Decreto 119/2024. Sin URL: la Gaceta se consultó en edición oficial descargada en `Data/investigacion-mercado-automotor-cuba.md`. Citada en el informe: sí (§4).
+
+[43] Oficina Nacional de Estadísticas e Informática (ONEI). *Anuario Estadístico de Cuba 2025, capítulo 13*. http://www.onei.gob.cu/cuba. Citada en el informe: sí (§52).
+
+[44] elTOQUE. *Tasa Representativa del Mercado Informal (TRMI)*. Sin URL: la serie diaria se conserva en `Anexos/Investigacion Cambios/trmi_USD.csv` y la convención fija de 930 CUP/USD del 18/11/2026 vive en `Data/analisis_rentabilidad/config.py`. Citada en el informe: sí (§23).

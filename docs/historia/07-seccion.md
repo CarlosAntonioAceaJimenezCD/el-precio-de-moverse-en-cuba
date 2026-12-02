@@ -1,8 +1,8 @@
 # 7. El espejo egipcio
 
-Tomamos como referencia **`Egyptian-Used-Cars`**, uno de los análisis de mercado automotriz más completos que tenemos: 23.500 anuncios, historial mensual de precios, econometría, SQL, Tableau y Power BI.
+Tomamos como referencia **`Egyptian-Used-Cars`**, uno de los análisis de mercado automotriz más completos que tenemos: 23.500 anuncios, historial mensual de precios, econometría y tableros en Tableau y Power BI.
 
-Nuestro proyecto ya tiene esa arquitectura: ingesta incremental, limpieza y features, análisis exploratorio, modelo econométrico con tests, benchmarks e infravalorados, salidas versionables.
+El nuestro recorre el mismo camino con sus propias herramientas: cada anuncio entra de forma incremental, se limpia y se enriquece, se explora, se estima un modelo econométrico con pruebas estadísticas y se calculan benchmarks y oportunidades infravaloradas; todo queda versionado para poder regenerarse.
 
 La diferencia es el tiempo. Egipto construyó su serie durante meses; aquí el mecanismo ya está sembrado y cada semana suma una observación real de precio.
 
