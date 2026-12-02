@@ -123,12 +123,12 @@ Prueba sin red: `bash Auxiliares/herramientas/test_publicar_seguro.sh` verifica 
 
 Dos carriles que comparten el lock de SQLite:
 
-- **Descubrimiento** (`precio-revolico.timer`, a las :05 y :35, `TIMEOUT=300`, `LOCK_WAIT=180`): `--descubrir --max-pages 1` recorre la página más reciente y encola los enlaces. No descarga, no inserta en `anuncios`/`autos` y no genera partes. Corrida verificada: 120 enlaces vistos, 30 nuevos en cola, 7–49 s, 55 MB de pico, `rc=0`.
-- **Drenaje** (`precio-revolico-colas.timer`, cada 10 min, `TIMEOUT=600`): `--solo-colas` descarga, clasifica, commitea y solo rehace las copias de 915 MB si procesó algo. Corrida verificada: 42 enlaces, 1 anuncio nuevo, 285 s, pico 1,5 G, `rc=0`, temporales limpios.
+- **Descubrimiento** (`precio-revolico.timer`, a las :05, :15, :25, :35, :45 y :55, sin límite de reloj): `--descubrir --max-pages 1` recorre la página más reciente y encola los enlaces. No descarga, no inserta en `anuncios`/`autos` y no genera partes. `job_revolico.sh` pone `TIMEOUT=0` y la unidad `TimeoutStartSec=infinity`: el job termina por trabajo, no por tiempo. Si la cola ya tiene 50 anuncios en vuelo, `discover()` devuelve el control en vez de esperar sin tope; así el drenador puede commitear y el siguiente disparo vuelve a buscar más. `LOCK_WAIT=240` evita que se omita cuando el drenador aún tiene el lock.
+- **Drenaje** (`precio-revolico-colas.timer`, cada 10 min, `TIMEOUT=1800`, `TimeoutStartSec=32m`): `--solo-colas` descarga, clasifica, commitea y solo rehace las copias de 915 MB si procesó algo. El timeout alto es red de seguridad; la condición real de salida es «colas vacías». Corrida verificada: 42 enlaces, 1 anuncio nuevo, 285 s, pico 1,5 G, `rc=0`, temporales limpios.
 
-Antes el descubrimiento descargaba y generaba partes dentro del mismo plazo de 300 s: recibía TERM a los 300 s y KILL a los 330 s (`rc=137`), dejaba un directorio temporal de ~200 MB por intento y llevaba desde el 30/11 sin descubrir páginas nuevas. `run_step.sh` acepta ahora `LOCK_WAIT` (0 por defecto) para que el descubrimiento espere hasta 3 min al drenador en vez de omitirse; el timer de descubrimiento dejó de ser `Persistent` para que ambos no disparen al mismo tiempo al arrancar.
+Antes el descubrimiento descargaba y generaba partes dentro de un plazo fijo de 300 s: recibía TERM a los 300 s y KILL a los 330 s (`rc=137`), dejaba un directorio temporal de ~200 MB por intento y llevaba desde el 30/11 sin descubrir páginas nuevas. El reloj ya no es el criterio de parada: lo es la contrapresión (`MAX_EN_VUELO=50`). `systemd` no acepta `TimeoutStartSec=0` para desactivar el límite en esta versión: hay que escribir `infinity`.
 
-Prueba sin red: `bash Auxiliares/herramientas/test_descubrimiento_activo.sh` (5 comprobaciones).
+Prueba sin red: `bash Auxiliares/herramientas/test_descubrimiento_activo.sh` (7 comprobaciones, incluida la simulación de cola llena).
 
 ## 7. Límites que hay que aceptar
 

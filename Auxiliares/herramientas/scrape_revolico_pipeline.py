@@ -264,12 +264,17 @@ def descubrir_hasta_fecha() -> None:
     print(f"Descubrimiento terminado: {motivo_fin} | páginas={pagina} | enlaces={total}", flush=True)
 
 
-def discover(max_pages: int) -> None:
+def discover(max_pages: int, parar_si_lleno: bool = False) -> None:
     """Página por página, anuncio por anuncio: guarda el enlace en la cola."""
     c = conn_queue()
     written = 0
     for page in range(max_pages, 0, -1):
         if STOP.is_set():
+            break
+        # Sin límite de tiempo hay que devolver el control al drenador cuando
+        # la cola está llena; esperar aquí sin tope dejaría el lock tomado.
+        if parar_si_lleno and en_vuelo(c) >= MAX_EN_VUELO:
+            print("[descubridor] colas llenas; omito nuevas páginas", flush=True)
             break
         esperar_hueco(c)
         if STOP.is_set():
@@ -504,7 +509,7 @@ def main() -> None:
     # Carril de descubrimiento activo: solo encola enlaces. La descarga y el
     # commit los hace el carril de colas, que comparte el lock de la BD.
     if args.descubrir:
-        discover(args.max_pages)
+        discover(args.max_pages, parar_si_lleno=True)
         return
 
     # Los enlaces descubiertos en el backfill pasan a cola de descarga normal.
