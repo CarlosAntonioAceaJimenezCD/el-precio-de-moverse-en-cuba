@@ -60,6 +60,6 @@ Los binarios grandes se almacenan como punteros: bases SQLite, PDFs de anuarios 
 
 ## No versionado (presente en disco)
 
-- `Auxiliares/Repositorios Referencias/` (33 repos clonados, 7 cubanos).
+- `Auxiliares/Repositorios Referencias/` (referencias de terceros, no versionadas).
 - `Copias/` (4 repos copiados).
 - `Hombros/03_Repositorios/` y entornos virtuales/cachés.

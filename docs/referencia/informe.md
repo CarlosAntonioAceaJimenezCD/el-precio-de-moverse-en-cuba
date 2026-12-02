@@ -787,7 +787,7 @@ The database is **not versioned as a single file**. Every 10 minutes a systemd t
 | Última ejecución / Last run | Tamaño / Size | Partes / Chunks | SHA-256 (inicio) | Reconstrucción / Rebuild |
 |---|---|---|---|---|
 <!-- SYNC_REVOLICO -->
-| 2026-12-02T12:36:39+00:00 | 915550208 B | 55 partes de 16 MiB | `65f7920b4d463a67…` | Reconstruir con `reconstruir_revolico.py` / Rebuild with `reconstruir_revolico.py` |
+| 2026-12-02T20:03:32+00:00 | 925732864 B | 56 partes de 16 MiB | `3a2938777ca5aca0…` | Reconstruir con `reconstruir_revolico.py` / Rebuild with `reconstruir_revolico.py` |
 
 ## 15. Eficiencia de Telegram, WhatsApp y Facebook / Efficiency of Telegram, WhatsApp and Facebook
 
@@ -1279,7 +1279,7 @@ Se buscaron repositorios en GitHub con la API (`gh api search/repositories`) usa
 
 La lista, ordenada por fecha de actualización y con la descripción de qué contiene cada uno, está en `Data/github-repos-automotriz-cuba-2026-11-19.md`. Incluye proyectos de análisis de mercado (ICD-Mercado-Automotriz, AutosxCuba, Mercado-automotriz, autos-cuba), motos y triciclos, tiendas de repuestos, scrapers de Revolico, bots de Telegram, clasificadores de anuncios, observatorios de precios y fuentes de divisa informal.
 
-Se excluyeron falsos positivos de la búsqueda amplia (GTA, proyectos genéricos “Taller 1”, repos sin relación con Cuba o automoción). El repositorio `kremondherranz-lgtm/Mercado-automotriz` ya había sido clonado en `Auxiliares/Repositorios Referencias`.
+Se excluyeron falsos positivos de la búsqueda amplia (GTA, proyectos genéricos “Taller 1”, repos sin relación con Cuba o automoción).
 
 **EN.** Searched GitHub for Cuban automotive-market repositories: 31 queries, 648 unique results, 36 relevant repos documented with contents and update dates.
 
@@ -1287,7 +1287,7 @@ Se excluyeron falsos positivos de la búsqueda amplia (GTA, proyectos genéricos
 
 ## 50. Consolidación de bases de los repositorios de autos (19/11/2026)
 
-Se filtraron los 36 repositorios del listado anterior para conservar solo los dedicados a **autos** (se descartaron motos, triciclos, patinetes, tiendas de repuestos, bots de Revolico y divisas) y se clonaron los que faltaban. De los 7 resultantes, los dos repos de `randoloc` son duplicados en código (mismo proyecto CubAutosFinder).
+Se filtraron los 36 repositorios del listado anterior para conservar solo los dedicados a **autos** (se descartaron motos, triciclos, patinetes, tiendas de repuestos, bots de Revolico y divisas). De los 7 resultantes, los dos repos de `randoloc` son duplicados en código (mismo proyecto CubAutosFinder).
 
 Se compararon 233 archivos de datos por hash y 76 CSV por contenido ordenado. Se detectaron 12 grupos de duplicados bytes y 11 de duplicados por contenido: anuncios repetidos dentro de `Mercado-automotriz`, `anuncios_limpios` = `mercado_havana`, `DATASET_COMPLETO_MEJORADO` = `DATASET_PARA_GRAFICOS`, catálogos MCV/Dongfeng/Womy/BDC repetidos entre `Mercado-automotriz` y `autos-cuba`, snapshots parciales de la encuesta, copias de entrevistas y tablas de reporte.
 
