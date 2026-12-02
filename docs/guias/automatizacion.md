@@ -119,6 +119,17 @@ En un clon nuevo hay que reinstalar el symlink: `ln -s ../../Auxiliares/herramie
 
 Prueba sin red: `bash Auxiliares/herramientas/test_publicar_seguro.sh` verifica las cuatro barreras.
 
+## 6d. Recolección activa de anuncios
+
+Dos carriles que comparten el lock de SQLite:
+
+- **Descubrimiento** (`precio-revolico.timer`, a las :05 y :35, `TIMEOUT=300`, `LOCK_WAIT=180`): `--descubrir --max-pages 1` recorre la página más reciente y encola los enlaces. No descarga, no inserta en `anuncios`/`autos` y no genera partes. Corrida verificada: 120 enlaces vistos, 30 nuevos en cola, 7–49 s, 55 MB de pico, `rc=0`.
+- **Drenaje** (`precio-revolico-colas.timer`, cada 10 min, `TIMEOUT=600`): `--solo-colas` descarga, clasifica, commitea y solo rehace las copias de 915 MB si procesó algo. Corrida verificada: 42 enlaces, 1 anuncio nuevo, 285 s, pico 1,5 G, `rc=0`, temporales limpios.
+
+Antes el descubrimiento descargaba y generaba partes dentro del mismo plazo de 300 s: recibía TERM a los 300 s y KILL a los 330 s (`rc=137`), dejaba un directorio temporal de ~200 MB por intento y llevaba desde el 30/11 sin descubrir páginas nuevas. `run_step.sh` acepta ahora `LOCK_WAIT` (0 por defecto) para que el descubrimiento espere hasta 3 min al drenador en vez de omitirse; el timer de descubrimiento dejó de ser `Persistent` para que ambos no disparen al mismo tiempo al arrancar.
+
+Prueba sin red: `bash Auxiliares/herramientas/test_descubrimiento_activo.sh` (5 comprobaciones).
+
 ## 7. Límites que hay que aceptar
 
 La vista pública de Telegram es un **radar de novedades**, no una serie histórica: ~20 mensajes por página, ventana de ~8 días, sin garantía de ediciones o borrados. Los selectores y la tasa de cambio envejecen: la automatización avisa y degrada con elegancia, pero no sustituye una revisión trimestral de 30 minutos. Eso, escrito aquí, es parte de que el proyecto sea confiable en 2028.

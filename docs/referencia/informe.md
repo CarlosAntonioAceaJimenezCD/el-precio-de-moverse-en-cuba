@@ -787,7 +787,7 @@ The database is **not versioned as a single file**. Every 10 minutes a systemd t
 | Última ejecución / Last run | Tamaño / Size | Partes / Chunks | SHA-256 (inicio) | Reconstrucción / Rebuild |
 |---|---|---|---|---|
 <!-- SYNC_REVOLICO -->
-| 2026-12-01T01:00:48+00:00 | 912539648 B | 55 partes de 16 MiB | `40496eb0c8f950ec…` | Reconstruir con `reconstruir_revolico.py` / Rebuild with `reconstruir_revolico.py` |
+| 2026-12-02T12:36:39+00:00 | 915550208 B | 55 partes de 16 MiB | `65f7920b4d463a67…` | Reconstruir con `reconstruir_revolico.py` / Rebuild with `reconstruir_revolico.py` |
 
 ## 15. Eficiencia de Telegram, WhatsApp y Facebook / Efficiency of Telegram, WhatsApp and Facebook
 

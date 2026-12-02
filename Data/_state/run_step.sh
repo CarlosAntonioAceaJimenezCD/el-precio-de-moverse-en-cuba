@@ -16,7 +16,8 @@ LOCK_NAME="${LOCK_NAME:-$JOB}"
 mkdir -p "$LOCKS"
 
 exec 9>"$LOCKS/$LOCK_NAME.lock"
-if ! flock -n 9; then
+# LOCK_WAIT permite esperar al otro carril en vez de omitir la corrida.
+if ! flock -w "${LOCK_WAIT:-0}" 9; then
   echo "[$JOB] ya hay otra instancia con el lock $LOCK_NAME; se omite" >&2
   exit 0
 fi

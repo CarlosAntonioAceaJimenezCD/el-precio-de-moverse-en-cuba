@@ -486,6 +486,8 @@ def main() -> None:
     ap.add_argument("--skip-unchanged", action="store_true", help="omitir anuncios cuya firma de listado no cambió (no fiable para precio)")
     ap.add_argument("--solo-colas", action="store_true", help="no descubre páginas nuevas; solo drena las colas pendientes")
     ap.add_argument("--solo-descubrimiento", action="store_true", help="solo recorre páginas hasta 2021-01-01 o fin; sin descarga ni BD")
+    ap.add_argument("--descubrir", action="store_true",
+                    help="descubre las páginas recientes y las encola sin descargarlas ni generar partes")
     args = ap.parse_args()
     global BATCH, SKIP_UNCHANGED, MAX_EN_VUELO
     BATCH = args.batch_size
@@ -497,6 +499,12 @@ def main() -> None:
 
     if args.solo_descubrimiento:
         descubrir_hasta_fecha()
+        return
+
+    # Carril de descubrimiento activo: solo encola enlaces. La descarga y el
+    # commit los hace el carril de colas, que comparte el lock de la BD.
+    if args.descubrir:
+        discover(args.max_pages)
         return
 
     # Los enlaces descubiertos en el backfill pasan a cola de descarga normal.
@@ -580,15 +588,17 @@ def main() -> None:
         flush=True,
     )
 
-    # Mantener las partes de la BD listas para revolico-git.timer.
-    try:
-        import actualizar_revolico as ar
+    # Solo se rehace la copia de ~915 MB si esta corrida cambió algo: un
+    # drenaje vacío no debe pagar ese coste (y su pico de RAM) cada 10 minutos.
+    if processed_counter["n"] > 0:
+        try:
+            import actualizar_revolico as ar
 
-        estado = ar.split_database()
-        ar.update_report(estado)
-        print(f"Partes generadas: {len(estado['partes'])}", flush=True)
-    except Exception as exc:
-        print(f"No se pudieron generar partes: {exc}", flush=True)
+            estado = ar.split_database()
+            ar.update_report(estado)
+            print(f"Partes generadas: {len(estado['partes'])}", flush=True)
+        except Exception as exc:
+            print(f"No se pudieron generar partes: {exc}", flush=True)
 
 
 if __name__ == "__main__":
