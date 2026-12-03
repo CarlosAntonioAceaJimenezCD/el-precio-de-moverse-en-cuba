@@ -174,7 +174,7 @@ Esto cambia la decisión de compra. Quien mira solo el precio de entrada puede t
     | Potencia | <!-- kpi:coef_hp -->-0,0007 | <!-- kpi:p_hp -->0,717 |
     | Condición | <!-- kpi:coef_condition -->-0,0392 | <!-- kpi:p_condition -->0,730 |
 
-    Ningún coeficiente resulta estadísticamente significativo con la base actual. Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->30 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->593 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
+    Ninguno de los siete regresores resulta estadísticamente significativo con la base actual (el intercepto sí, p = 0,000, aparte del umbral). Es parte de la historia: el mercado no admite una curva única. La tabla `modelo_muestra.csv` documenta las <!-- kpi:modelo_n_completo -->30 observaciones de este modelo frente a las <!-- kpi:modelo_n_principal -->593 del modelo principal; la pendiente positiva de este último refleja la selección de anuncios con kilometraje declarado y no se interpreta como depreciación.
 
 ??? tip "Gráfico 5 — ver precio vs km"
 

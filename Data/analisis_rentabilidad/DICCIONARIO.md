@@ -81,8 +81,8 @@ en la base privada y se excluyen de la publicación (§71.8 del informe).
 | `benchmark_nuevos.csv` | mediana del precio de vehículos nuevos por `brand/model` |
 | `importacion_por_marca.csv` | precios del canal de importación por marca |
 | `gap_usado_nuevo.csv` | brecha entre cada usado y la mediana de los nuevos del mismo modelo |
-| `infravalorados.csv` | top-30 de anuncios con mayor `descuento_pct` bajo la mediana de su grupo (grupos con n ≥ 2) |
-| `anomalias.csv` | anuncios con `km_anormal` (fuera de 500–40.000 km/año) o `precio_atipico` (fuera de p25–p75) |
+| `infravalorados.csv` | top-30 de anuncios con mayor `descuento_pct = (mediana_grupo − precio)/mediana_grupo × 100` bajo la mediana de su grupo (grupos con n ≥ 2; `nlargest(30)`, **no exige `descuento_pct > 0`**, puede incluir precio sobre la mediana) |
+| `anomalias.csv` | anuncios con `km_anormal` (fuera de 500–40.000 km/año) o `precio_atipico` (precio fuera de **p1–p99**, `quantile([0.01, 0.99])`) |
 | `baselines.csv` | líneas base predictivas (mediana global y mediana por marca) con MAE en USD |
 | `comparaciones.csv` | Kruskal-Wallis por tier (sin `desconocido`), bootstrap de la diferencia de medianas premium−económico (2.000 réplicas) y Welch usado vs nuevo |
 | `tests.csv` | estadístico y p de Kruskal-Wallis y de Welch |

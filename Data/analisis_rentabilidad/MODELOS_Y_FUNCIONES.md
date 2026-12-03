@@ -41,10 +41,11 @@ Estas funciones no "descubren" nada: hacen que los valores sean comparables. Su 
 Fórmula vigente en `04_stats.py`:
 
 ```
-log(price_usd) ~ car_age + log1p(mileage_km) + hp + condition_score + C(brand_tier)
+log(price_usd) ~ car_age + log1p(mileage_km) + condition_score + C(brand_tier)        ← modelo principal (sin `hp`)
+log(price_usd) ~ car_age + log1p(mileage_km) + hp + condition_score + C(brand_tier)  ← modelo completo (con `hp`)
 ```
 
-Se estima por mínimos cuadrados ordinarios sobre **usados del canal local**, con precio > 0, año presente y `car_age` entre 0 y 40. Solo se incluye un término si hay más de 30 observaciones no nulas, y el modelo exige más de 30 filas.
+Se estima por mínimos cuadrados ordinarios sobre **usados del canal local**, con precio > 0, año presente y `car_age` entre 0 y 40. Un término se incluye si tiene **más de 30 observaciones no nulas** (`notna > 30`); el modelo completo requiere además **al menos 30 filas** en la muestra final. **Modelo principal** (`04_stats.py`, `incluir_hp=False`): sin `hp`, **n=593**; **modelo completo** (`incluir_hp=True`, `hp` presente en 76 de 1.018): **n=30**. `modelo_depreciacion.csv` y `Cuadro 5` corresponden al **modelo completo**.
 
 **Por qué está respaldado:**
 - **Logaritmo del precio:** los precios son positivos y muy asimétricos; el log estabiliza la varianza y permite leer coeficientes como aproximaciones de cambio porcentual.
@@ -53,7 +54,7 @@ Se estima por mínimos cuadrados ordinarios sobre **usados del canal local**, co
 - **Dummies de marca (`C(brand_tier)`):** permiten que cada segmento tenga su propio intercepto sin imponer una relación lineal entre "categoría" y precio.
 - **Muestreo restringido:** mezclar importación con mercado local, o nuevos con usados, introduciría dos regímenes de precios distintos; por eso se separaron en `canal` y `source_type`.
 
-**Resultado actual y su límite:** con **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.018 candidatas ningún coeficiente alcanza significancia (el p_valor más bajo es <!-- kpi:modelo_p_min -->0,0731; antigüedad tiene p = <!-- kpi:p_car_age -->0,073). La muestra se reduce a <!-- kpi:modelo_n_completo -->30 porque `hp` solo está presente en 52 filas y `mileage_km` en 572; al exigir todos los términos se descarta la mayor parte de las <!-- kpi:modelo_candidatas -->1.018 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228). El modelo está correctamente especificado para la forma de los datos, pero **no permite afirmar una tasa de depreciación anual ni una prima premium** con esta muestra transversal. Decirlo es parte del respaldo: el método sostiene la conclusión de que no hay conclusión numérica estable.
+**Resultado actual y su límite:** con **<!-- kpi:modelo_n_completo -->30 observaciones completas** de <!-- kpi:modelo_candidatas -->1.018 candidatas **ninguno de sus siete regresores alcanza p < 0,05** (el p-valor más bajo es <!-- kpi:modelo_p_min -->0,0731; antigüedad tiene p = <!-- kpi:p_car_age -->0,073; `modelo_p_min` excluye el intercepto, cuyo p = 0,000 se señala aparte). La muestra se reduce a <!-- kpi:modelo_n_completo -->30 porque `hp` solo está presente en **76 filas** y `mileage_km` en **593** (no nulos; 573 > 0, 20 == 0) de las <!-- kpi:modelo_candidatas -->1.018 candidatas; al exigir todos los términos se descarta la mayor parte de las <!-- kpi:modelo_candidatas -->1.018 candidatas (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228). El modelo está correctamente especificado para la forma de los datos, pero **no permite afirmar una tasa de depreciación anual ni una prima premium** con esta muestra transversal. Decirlo es parte del respaldo: el método sostiene la conclusión de que no hay conclusión numérica estable.
 
 **Modelo principal frente a modelo completo.** `04_stats.py` estima ahora dos especificaciones y deja constancia en `modelo_muestra.csv`: el modelo principal (sin `hp`) usa <!-- kpi:modelo_n_principal -->593 observaciones de <!-- kpi:modelo_candidatas -->1.018 candidatas (R² = <!-- kpi:modelo_r2_principal -->0,102; p del F <!-- kpi:modelo_pf_principal -->0,000) y el completo usa <!-- kpi:modelo_n_completo -->30 (R² = <!-- kpi:modelo_r2_completo -->0,319; p del F = <!-- kpi:modelo_pf_completo -->0,228). En el modelo principal el coeficiente de antigüedad es positivo y alcanza p < 0,05, pero esa asociación corresponde a la submuestra que declaró kilometraje y no debe leerse como depreciación: es un artefacto de selección, no una tasa anual. Por esa razón los archivos históricos (`modelo_depreciacion.csv`, `modelo_resumen.txt`, Cuadro 5) siguen alimentados por el modelo completo y ninguna narrativa afirma una pendiente anual con p < 0,05.
 
@@ -65,15 +66,15 @@ Para cada variable `j`: se regresa `X_j` contra el resto y se calcula `VIF_j = 1
 
 ### 3.3 Kruskal-Wallis
 
-Se aplica a los precios por `brand_tier` (grupos con más de 5 observaciones). Resultado vigente: H = <!-- kpi:kw_h -->46,782 p = <!-- kpi:kw_p -->0,00000
+Se aplica a los precios por `brand_tier` (grupos con más de 5 observaciones), sobre **usados del canal local con precio > 0** y **excluyendo `desconocido`** (`brand_tier.ne("desconocido")`; no es un cuarto tier; su tratamiento se reporta en el modelo hedónico `C(brand_tier)`). Resultado vigente: H = <!-- kpi:kw_h -->46,782 p = <!-- kpi:kw_p -->0,00000 **n = 1.248**. **n = 1.248 ≠ `modelo_candidatas` = 1.018** porque el Kruskal-Wallis no exige `car_age` presente ni el mínimo de términos del modelo.
 
 **Por qué está respaldado:** es la alternativa no paramétrica a ANOVA; no exige normalidad y compara distribuciones completas, no solo medias. Encaja con precios asimétricos y con tres grupos de distinto tamaño. Permite afirmar que **los tiers no provienen de la misma distribución de precios**, aunque el OLS no asigne un coeficiente significativo a cada dummy.
 
-### 3.4 Welch t-test (codificado, no ejecutado en la corrida actual)
+### 3.4 Welch t-test (ejecutado en la corrida actual)
 
 Compara precios usados vs nuevos con varianzas desiguales (`equal_var=False`).
 
-**Por qué está respaldado:** Welch no supone varianzas iguales, condición que rara vez se cumple cuando los tamaños de grupo son muy distintos. En la corrida actual no se dispara porque el subconjunto del modelo contiene solo autos usados (`is_new` no varía); queda disponible para Cuando se integren catálogos de nuevos al mismo marco.
+**Qué hace `04_stats.py`:** Welch **sí se ejecuta** (`stats.ttest_ind(..., equal_var=False)`) sobre **todos los locales con precio > 0** (`dl`, **no** el subconjunto del modelo hedónico; `is_new==1 local=21` nuevos vs `is_new==0 local=1.506` usados; grupos con `len>5`) y anexa `Welch t-test usado vs nuevo` a `outputs/tables/tests.csv`. Corrida vigente: **t = 0,81 · p = 0,42713**. El contraste **no se narra como resultado principal** ni alimenta `modelo_p_min` ni KPI; el modelo hedónico **no incluye `is_new`** porque está restringido a usados (`source_type == usado`), pero el Welch se calcula sobre el conjunto local completo con nuevos. **Por qué está respaldado:** Welch no supone varianzas iguales; el tamaño de grupo es muy distinto (21 vs 1.506).
 
 ### 3.5 Detección de anomalías
 

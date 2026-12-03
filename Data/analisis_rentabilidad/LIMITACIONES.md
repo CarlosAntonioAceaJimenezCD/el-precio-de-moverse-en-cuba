@@ -50,8 +50,9 @@ leerse con cautela. La semántica de cada campo está en `DICCIONARIO.md`.
 - Los benchmarks por grupo trabajan con grupos pequeños (`n ≥ 2` en
   `infravalorados.csv`): la mediana de un grupo de 2 anuncios es frágil.
 - Las anomalías son **outliers estadísticos** (kilometraje/año fuera de
-  500–40.000 o precio fuera de p25–p75), no errores detectados: un anuncio
-  anomalía puede ser perfectamente legítimo.
+  500–40.000 (`km_anormal`) **o** precio fuera de **p1–p99** (`precio_atipico`,
+  `quantile([0.01, 0.99])`)), no errores detectados: un anuncio anomalía puede
+  ser perfectamente legítimo.
 
 ## 5. Publicación y reproducibilidad
 
