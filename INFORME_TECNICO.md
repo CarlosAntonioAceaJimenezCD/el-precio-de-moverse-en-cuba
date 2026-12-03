@@ -1515,7 +1515,7 @@ La API de GitHub reporta **205.002 KB (0,20 GB)** para el historial normal; los 
 
 ---
 
-## 71. Cumplimiento de estándares de nivel master / Master-level standards
+## 71. Cumplimiento de estándares de nivel diploma / Diploma-level standards
 
 ### 71.1 Bases de comparación / Baselines
 
