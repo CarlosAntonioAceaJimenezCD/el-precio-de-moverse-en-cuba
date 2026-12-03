@@ -31,7 +31,15 @@ TABLAS = {
     "revision": "revisado_utc",
     "price_history": "fecha_lectura",
     "imagenes": None,
-    "telefonos": None,
+    # NOTA PRIVACIDAD (F-V9-007): la tabla `telefonos` NO se exporta a la copia
+    # compacta publicada; vive solo en `revolico.sqlite` privado.
+}
+
+# Columnas con datos de contacto: nunca se incluyen en la copia compacta
+# versionada/publicada. Permanecen solo en `revolico.sqlite` privado.
+COLUMNAS_EXCLUIDAS = {
+    "anuncios": {"contact_info", "seller_name"},
+    "autos": {"contact_info", "seller_name"},
 }
 
 
@@ -66,7 +74,8 @@ def exportar_tabla(c, tabla: str, col_fecha: str | None, destino: Path, manifest
     import pyarrow as pa
     import pyarrow.parquet as pq
 
-    cols = [r[1] for r in c.execute(f'pragma table_info("{tabla}")')]
+    excluidas = COLUMNAS_EXCLUIDAS.get(tabla, set())
+    cols = [r[1] for r in c.execute(f'pragma table_info("{tabla}")') if r[1] not in excluidas]
     tipos = {r[1]: r[2] for r in c.execute(f'pragma table_info("{tabla}")')}
     esquema = pa.schema([(col, tipo_arrow(tipos.get(col, ""))) for col in cols])
     indice = cols.index(col_fecha) if col_fecha and col_fecha in cols else None

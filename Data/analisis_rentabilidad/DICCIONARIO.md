@@ -59,15 +59,24 @@ Exportadas por `Auxiliares/herramientas/exportar_parquet_compacto.py` desde
 
 | Tabla | Filas (02/12/2026) | Campos |
 |---|---:|---|
-| `anuncios` | 10.694 | id, url, title, short_description, description, price, currency, status, seller_name, contact_info, updated_on_*, is_promoted, is_sold, views, images_count, province/municipality (id y nombre), category/subcategory (id y nombre), meta_json, ad_json, apollo_full, text, raw_html, scraped_at, es_auto, motivo_exclusion, pagina_revisada, datos_necesarios |
+| `anuncios` | 10.694 | id, url, title, short_description, description, price, currency, status, updated_on_*, is_promoted, is_sold, views, images_count, province/municipality (id y nombre), category/subcategory (id y nombre), meta_json, ad_json, apollo_full, text, raw_html, scraped_at, es_auto, motivo_exclusion, pagina_revisada, datos_necesarios |
 | `autos` | 1.289 | subconjunto de `anuncios` clasificado como auto |
 | `imagenes` | 24.778 | ad_id, image_id, gcs_key, url |
-| `telefonos` | 12.915 | ad_id, number, prefix, type, is_whatsapp — **no se publican** (excluidos por política de privacidad) |
 | `revision` | 19.193 | id, url, categoria, motivo, revisado_utc (bitácora de depuración) |
 | `price_history` | 716 | id, precio, moneda, fecha_lectura (lecturas históricas de precio) |
 
-`contact_info`, `seller_name` y `telefonos` son datos de contacto: se conservan
-en la base privada y se excluyen de la publicación (§71.8 del informe).
+**Datos de contacto (F-V9-007, §71.8).** `contact_info`, `seller_name` (en
+`anuncios`) y la tabla `telefonos` (ad_id, number, prefix, type, is_whatsapp)
+**viven SOLO en la base privada `Data/Revolico/revolico.sqlite`** (`telefonos` =
+12.915 filas ahí). **No se incluyen** en esta copia compacta versionada/publicada:
+`exportar_parquet_compacto.py` **no exporta la tabla `telefonos`** y **filtra
+`contact_info`/`seller_name`** (`COLUMNAS_EXCLUIDAS`); el `MANIFEST.json`
+versionado no contiene contacto. **No se publica ningún dato personal de
+anunciantes.** **Nota histórica:** versiones anteriores del repositorio
+incluían `telefonos` y `contact_info`/`seller_name` en `data/compacto`; quedaron
+**en el historial de git** hasta esta sanitización; purgar el historial
+(`git filter-repo` + `push --force` a `origin/main`, reescritura de historia
+compartida) **NO se hace** sin autorización explícita aparte.
 
 ## 4. `outputs/tables/` (CSV regenerables)
 

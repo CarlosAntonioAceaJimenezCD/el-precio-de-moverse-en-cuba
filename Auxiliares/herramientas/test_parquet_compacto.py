@@ -17,12 +17,19 @@ DB = ROOT / "Data/Revolico/revolico.sqlite"
 DEST = ROOT / "Data/analisis_rentabilidad/data/compacto"
 MANIFESTO = DEST / "MANIFEST.json"
 
+# F-V9-007: privacidad. La tabla `telefonos` no se exporta a la copia
+# versionada/publicada y las columnas de contacto se filtran en la exportación.
+TABLA_EXCLUIDA = "telefonos"
+COLUMNAS_EXCLUIDAS = {"contact_info", "seller_name"}
+TABLAS_ESPERADAS = {"anuncios", "autos", "imagenes", "revision", "price_history"}
+
 
 def test_manifiesto():
     m = json.loads(MANIFESTO.read_text(encoding="utf-8"))
     assert m["origen"] == DB.name
     assert m["compresion"] == "zstd"
-    assert len(m["tablas"]) >= 6
+    assert TABLA_EXCLUIDA not in m["tablas"]
+    assert set(m["tablas"]) == TABLAS_ESPERADAS
     return m
 
 
@@ -35,9 +42,11 @@ def test_filas_y_columnas(m):
         assert info["filas"] == info["exportadas"], tabla
         assert en_origen >= info["exportadas"], tabla
         columnas_sql = [r[1] for r in c.execute(f"pragma table_info({tabla})")]
+        columnas_sql = [n for n in columnas_sql if n not in COLUMNAS_EXCLUIDAS]
         archivos = [DEST / a["ruta"] for a in info["archivos"]]
         tabla_pq = pq.read_table(archivos)
         assert [n for n in tabla_pq.column_names if n not in ("year", "month")] == columnas_sql, tabla
+        assert not (COLUMNAS_EXCLUIDAS & set(tabla_pq.column_names)), tabla
     c.close()
 
 
@@ -52,6 +61,9 @@ def test_contenido(m):
         archivos = [DEST / a["ruta"] for a in info["archivos"]]
         copia = pq.read_table(archivos).slice(0, 1).to_pylist()[0]
         for col, valor in dict(original).items():
+            if col in COLUMNAS_EXCLUIDAS:
+                assert col not in copia, f"{tabla}.{col} filtrada"
+                continue
             assert copia[col] == valor, f"{tabla}.{col}"
     c.close()
 

@@ -60,7 +60,12 @@ leerse con cautela. La semántica de cada campo está en `DICCIONARIO.md`.
   regenerables. Las cifras del informe se reproducen con
   `cd Auxiliares && .venv-py/bin/python ../Data/analisis_rentabilidad/scripts/run_all.py`.
 - **Datos de contacto excluidos**: `telefonos`, `contact_info` y `seller_name`
-  viven solo en la base privada; no se publican (declaración §71.8 del informe).
+  viven solo en la base privada `Data/Revolico/revolico.sqlite`; **no se publican**
+  (declaración §71.8 del informe; **F-V9-007**). La copia compacta versionada
+  `data/compacto/` **no incluye `telefonos` ni `contact_info`/`seller_name`**;
+  `exportar_parquet_compacto.py` no exporta esa tabla y filtra esas columnas.
+  Cualquier exposición en historial de git previo a esta sanitización queda
+  documentada en `DICCIONARIO.md`; purgar historia requiere autorización aparte.
 - La copia compacta versionada (`data/compacto/`) se refresca con
   `Auxiliares/herramientas/exportar_parquet_compacto.py`; si la base privada
   avanza sin ese paso, la copia del repo queda rezagada respecto del vivo.
