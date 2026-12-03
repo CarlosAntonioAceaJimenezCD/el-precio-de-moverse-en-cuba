@@ -1543,6 +1543,7 @@ No hay diseño pareado: los anuncios son observaciones independientes, por lo qu
 - **Interna:** no hay asignación aleatoria; la ablación es observacional.
 - **Conversión monetaria:** la TRMI fija de 930 CUP/USD del 18/11/2026 es una convención fechada; la serie diaria se conserva como referencia histórica.
 - **Estadística conclusiva:** el modelo completo usa <!-- kpi:modelo_n_completo -->30 observaciones y ninguno de sus siete regresores alcanza p < 0,05; el principal tiene mejor cobertura pero su signo de antigüedad refleja selección.
+- **Alcance exploratorio (declarado):** este análisis es **exploratorio y descriptivo del mercado observado**. No promete **predecir el precio de anuncios nuevos** ni de autos fuera de la muestra: no hay partición de entrenamiento/prueba, validación cruzada ni evaluación fuera de muestra, y las cifras se calculan sobre los propios anuncios que se describen. Los benchmarks y la detección de oportunidades infravaloradas son comparaciones dentro del panel, no pronósticos de venta.
 
 **EN.** Threats are external (Havana only, asking prices), construct (missing mileage and power), internal (no random assignment) and statistical conclusion (30 complete cases).
 

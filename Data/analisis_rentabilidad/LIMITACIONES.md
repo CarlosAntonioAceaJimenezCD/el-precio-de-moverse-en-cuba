@@ -38,6 +38,14 @@ leerse con cautela. La semántica de cada campo está en `DICCIONARIO.md`.
 
 ## 4. Alcance del modelo
 
+**Declaración de alcance:** el análisis es **exploratorio y descriptivo**. No
+promete **predecir el precio de anuncios nuevos** ni generalizar a autos fuera
+del panel. No hay partición de entrenamiento/prueba, validación cruzada ni
+evaluación fuera de muestra: las medias, el modelo hedónico, los benchmarks y
+las oportunidades infravaloradas se calculan sobre los propios anuncios que se
+describen. Sirven para caracterizar el mercado observado, no para pronosticar
+una venta futura.
+
 - **El modelo hedónico solo usa vehículos usados** (1.018 candidatas con
   `source_type = usado`; rango de antigüedad 0–40 años). El contraste de Welch
   usado vs nuevo, en cambio, se calcula sobre **todos** los locales con precio

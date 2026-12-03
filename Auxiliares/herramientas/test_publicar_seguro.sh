@@ -4,11 +4,16 @@ set -euo pipefail
 
 cd "$(dirname "$0")/../.."
 tmp=$(mktemp -d)
-trap 'rm -rf "$tmp" docs/_test_publicar_tmp.md' EXIT
+tmp_part=""
+trap 'rm -rf "$tmp" docs/_test_publicar_tmp.md ${tmp_part:+"$tmp_part"}' EXIT
 export GIT_INDEX_FILE="$tmp/index"
 git read-tree HEAD
 
-parte=Data/Revolico/revolico_parts_a2s12s7r/revolico.sqlite.part001
+# El derivado se crea dentro del test: las carpetas `revolico_parts_*` reales
+# son restos temporales y no forman parte del repositorio ni del estado vivo.
+tmp_part=$(mktemp -d Data/Revolico/revolico_parts_test_XXXXXX)
+parte=$tmp_part/revolico.sqlite.part001
+printf 'derivado temporal de prueba\n' > "$parte"
 hook=Auxiliares/herramientas/hooks/pre-commit
 
 # 1. El add normal de un derivado debe fallar por .gitignore.

@@ -4,6 +4,12 @@ El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME
 
 Inventario de todo lo que transforma o estima el pipeline de `Data/analisis_rentabilidad`. Se separa en tres bloques: preparación determinista, estadística descriptiva e inferencia. La justificación es metodológica y también empírica: se dice qué se calculó, por qué esa forma y qué límite tiene con los datos actuales.
 
+**Alcance declarado:** el análisis es **exploratorio y descriptivo del mercado
+observado**; **no predice el precio de anuncios nuevos** ni de autos fuera de la
+muestra. No hay partición de entrenamiento/prueba ni validación cruzada: las
+estimaciones se calculan con los mismos anuncios que se describen (ver §71.4
+del informe y `LIMITACIONES.md` §4).
+
 ## 1. Preparación determinista (sin inferencia)
 
 Estas funciones no "descubren" nada: hacen que los valores sean comparables. Su respaldo es la reproducibilidad y la trazabilidad.
