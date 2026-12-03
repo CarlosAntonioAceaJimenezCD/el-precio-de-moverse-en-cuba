@@ -92,7 +92,7 @@ referencias verificadas. `Citada: sí/no` indica mención nominal en el informe.
 
 [41] AEADE — Asociación de Empresas Automotrices del Ecuador. https://www.aeade.net/. Citada en el informe: sí (§70, como **contraste gremial regional**). **No soporta estadísticas de matriculaciones cubanas** (corrección V8-001, 03/12/2026): la fuente es ecuatoriana; las cifras de Cuba se toman de ONEI [43] y del marco legal [42].
 
-[42] República de Cuba. *Decreto 163/2026*. Gaceta Oficial No. 65 Ordinaria (04/08/2026), vigente desde el 11/08/2026; regula la importación y comercialización de vehículos y deroga el Decreto 119/2024. Sin URL: la Gaceta se consultó en edición oficial descargada en `Data/investigacion-mercado-automotor-cuba.md`. Citada en el informe: sí (§4).
+[42] República de Cuba. *Decreto 163/2026*. Gaceta Oficial No. 65 Ordinaria (04/08/2026), vigente desde el 11/08/2026; regula la importación y comercialización de vehículos y deroga el Decreto 119/2024. Sin URL: la Gaceta se consultó en la edición oficial descargada `Data/fuentes_oficiales/gaceta65.pdf` (514.032 B, versionada), con resumen en `Data/investigacion-mercado-automotor-cuba.md`. Citada en el informe: sí (§4).
 
 [43] Oficina Nacional de Estadísticas e Informática (ONEI). *Anuario Estadístico de Cuba 2025, capítulo 13*. http://www.onei.gob.cu/cuba. Citada en el informe: sí (§52).
 

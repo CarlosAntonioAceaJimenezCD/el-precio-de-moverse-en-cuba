@@ -21,6 +21,8 @@ HERE = Path(__file__).resolve().parent
 PY = sys.executable
 ENTORNO = os.environ.copy()
 ENTORNO["PROYECTO_SEED"] = str(SEED)
+# Fija el hash de Python para que el orden de iteración no cambie entre corridas.
+ENTORNO["PYTHONHASHSEED"] = str(SEED)
 NUMEROS = HERE.parents[2] / "Auxiliares/herramientas/actualizar_numeros.py"
 DASHBOARD = HERE.parents[2] / "Auxiliares/herramientas/generar_dashboard.py"
 COMPACTO = HERE.parents[2] / "Auxiliares/herramientas/exportar_parquet_compacto.py"

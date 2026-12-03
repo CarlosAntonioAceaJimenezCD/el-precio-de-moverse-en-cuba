@@ -1,0 +1,33 @@
+{
+  "semana": "2026-W49",
+  "generado_utc": "2026-12-03T15:01:31.952205+00:00",
+  "tipo": "huellas + punteros (no copia Parquet completa)",
+  "fuentes": {
+    "compacto_manifiesto": {
+      "ruta": "Data/analisis_rentabilidad/data/compacto/MANIFEST.json",
+      "sha256": "deb457d2ee8e39ad029f0d94b2992a371b528d80743382a10fbe0b79475ac643",
+      "bytes": 2441
+    },
+    "kpis": {
+      "ruta": "Data/analisis_rentabilidad/outputs/tables/kpis.csv",
+      "sha256": "10d2f243f864478df4c31963f54856567cc1ffdc586865f6b597ea5c245e9901",
+      "bytes": 285
+    },
+    "tests": {
+      "ruta": "Data/analisis_rentabilidad/outputs/tables/tests.csv",
+      "sha256": "a0cd2c54a33d80d609b3ad2d2d391669dd64e33a09647524e9d4650bd55f2e89",
+      "bytes": 108
+    },
+    "watermarks": {
+      "ruta": "Data/_state/watermarks.json",
+      "sha256": "c0b45f55c983db6dd880bd4d4b427ee5bce25f07d033da5d340024f09f767147",
+      "bytes": 736
+    },
+    "referencias": {
+      "ruta": "Data/referencias.md",
+      "sha256": "6177ec5b051c8cbf6e027fc8f83ba630fdb4b4a687ffb8c89c185733d7cd8540",
+      "bytes": 17550
+    }
+  },
+  "nota": "El snapshot Parquet inmutable completo sigue pendiente; ver Data/AUTOMATIZACION.md §5."
+}
