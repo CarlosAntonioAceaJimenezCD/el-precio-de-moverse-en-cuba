@@ -1,22 +1,22 @@
 {
   "listings_clean": {
     "sha256": "52cc1a9ef98301ebaf31fdd88f0eb82208f10191a931b71c8eccf30984bb637f",
-    "actualizado_utc": "2026-11-29T06:27:29.623065+00:00",
+    "actualizado_utc": "2026-12-03T14:53:21.488503+00:00",
     "bytes": 1245583
   },
   "revolico_chunks": {
     "sha256": "cfa7b46bd32974f5b67bef8934f90b3be340e1b75fc7d221b184b49541fb3edd",
-    "actualizado_utc": "2026-11-29T06:27:29.623065+00:00",
+    "actualizado_utc": "2026-12-03T14:53:21.488503+00:00",
     "bytes": 16421
   },
   "kpis": {
     "sha256": "10d2f243f864478df4c31963f54856567cc1ffdc586865f6b597ea5c245e9901",
-    "actualizado_utc": "2026-11-29T06:27:29.623065+00:00",
+    "actualizado_utc": "2026-12-03T14:53:21.488503+00:00",
     "bytes": 285
   },
   "benchmark": {
     "sha256": "df55b61d548e0daecfebf88a8e612291d9f79db6c3986dd3b8a902297d5a038d",
-    "actualizado_utc": "2026-11-29T06:27:29.623065+00:00",
+    "actualizado_utc": "2026-12-03T14:53:21.488503+00:00",
     "bytes": 5491
   }
 }

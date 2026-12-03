@@ -59,8 +59,8 @@ Los registros inválidos van a **cuarentena** (`Data/_cuarentena/<fecha>/`), nun
 
 Se guarda, en UTC y con hashes:
 
-- `Data/analisis_rentabilidad/manifiesto_ejecucion.jsonl`: una línea por corrida con commit, SHA de scripts, Python, entradas/salidas, filas, métricas de calidad y watermark antes/después.
-- `Data/analisis_rentabilidad/VERSIONES.json`: dependencias y hash de `config.py`.
+- `Data/analisis_rentabilidad/VERSIONES.json`: Python real del entorno, **dependencias instaladas** (`pip freeze`, 61 paquetes), hash de `config.py`, `commit` de generación y **`commit_resultados: 1e17e7e`** con nota explícita de que el commit de generación no es el que produjo las cifras. `requirements.txt` fija series menores (`~=`); el estado exacto está en `VERSIONES.json`, no en un lockfile separado.
+- `Data/analisis_rentabilidad/manifiesto_ejecucion.jsonl`: una línea por corrida con commit de generación, commit de resultados, Python, SHA de los 8 scripts, entradas y salidas SHA-256, número de filas por CSV, métricas de calidad de `tests.csv`, semilla, `watermark_antes` y estado.
 - `Data/_state/watermarks.json`, `Data/_estado/salud.json` y `Data/_estado/alertas.jsonl` (el estado por job, con `last_success` y fallos consecutivos, vive en `Data/_state/`).
 - **Pendiente:** snapshot Parquet inmutable por semana (`snapshots/YYYY-Www/`) con puntero `LATEST.json`; 104 semanas ≈ 2 años. Hoy la copia versionada es `data/compacto/` y su refresco es manual (`Auxiliares/herramientas/exportar_parquet_compacto.py`).
 
