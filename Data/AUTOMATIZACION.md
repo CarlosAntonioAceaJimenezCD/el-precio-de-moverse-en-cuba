@@ -63,6 +63,10 @@ Se guarda, en UTC y con hashes:
 - `Data/analisis_rentabilidad/VERSIONES.json`: dependencias y hash de `config.py`.
 - `Data/_state/watermarks.json`, `Data/_estado/salud.json` y `Data/_estado/alertas.jsonl` (el estado por job, con `last_success` y fallos consecutivos, vive en `Data/_state/`).
 - **Pendiente:** snapshot Parquet inmutable por semana (`snapshots/YYYY-Www/`) con puntero `LATEST.json`; 104 semanas ≈ 2 años. Hoy la copia versionada es `data/compacto/` y su refresco es manual (`Auxiliares/herramientas/exportar_parquet_compacto.py`).
+
+**Decisión sobre `chunks/` LFS (pregunta abierta, resuelta el 03/12/2026):** se **conserva el snapshot verificado** de 82 chunks Git LFS (`Data/Revolico/chunks/MANIFEST.json`, `db_chunks.py verify` → `OK (82 chunks)`) como fuente de reconstrucción del estado del 20/11/2026. **No se regeneran los ~900 MB** mientras la extracción de Revolico esté detenida a petición del usuario; regenerar no añade información y rompe el principio de snapshot inmutable. Si en el futuro se reanuda la captura, se publica un snapshot **nuevo** con fecha distinta, nunca se sobrescribe el actual.
+
+**Decisión sobre `revolico_parts_*` (03/12/2026):** existen 13 carpetas `Data/Revolico/revolico_parts_*` sin seguimiento en git (`git ls-files` → 0). Se **conservan sin borrar**: forman parte del estado vivo de la base y su eliminación no se autorizó. No se versionan ni se publican. `Data/Revolico/snapshots/ultimo.json` es un puntero separado del `LATEST.json` semanal pendiente. `outputs/` sigue gitignored por ser derivado regenerable.
 - `price_history` en SQLite (`Data/Revolico/revolico.sqlite`): el activo más valioso para 2028.
 - `Data/Revolico/chunks/MANIFEST.json` y `Data/Revolico/pipeline_chunks/MANIFEST.json` con `source_sha256`, offsets y generador.
 - `Data/analisis_rentabilidad/DICCIONARIO.md` y `LIMITACIONES.md`: semántica de campos, URL de origen y límites conocidos.
