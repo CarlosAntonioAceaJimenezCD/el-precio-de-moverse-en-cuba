@@ -1,6 +1,6 @@
 {
-  "generado_utc": "2026-12-03T14:53:21.488503+00:00",
-  "commit": "0fe0df6168db1101cc2651799c039dcce01c3ab9",
+  "generado_utc": "2026-12-03T23:27:17.273325+00:00",
+  "commit": "4bc85a3d5f6b5d9c9b8a5ecc3a787ed1461e17b1",
   "commit_resultados": "1e17e7e",
   "commit_resultados_nota": "Commit con el estado de datos y codigos que produjo las cifras vigentes (27/11/2026). `commit` registra el HEAD al generar este artefacto; no se presenta como el commit de los resultados.",
   "python": "3.14.10",

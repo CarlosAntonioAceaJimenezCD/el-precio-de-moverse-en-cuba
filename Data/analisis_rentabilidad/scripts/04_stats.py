@@ -96,6 +96,39 @@ def main():
     )
     muestra.to_csv(cfg.TABLES / "modelo_muestra.csv", index=False)
 
+    # MAE comparable: mismo subconjunto que el modelo principal (n=593).
+    # Permite comparar baseline vs modelo en las mismas observaciones.
+    baselines_path = cfg.TABLES / "baselines.csv"
+    if "principal" in modelos and baselines_path.exists():
+        ajuste_p = modelos["principal"][0]
+        idx = ajuste_p.fittedvalues.index
+        sub = d.loc[idx, ["price_usd", "brand"]].copy()
+        pred_usd = np.exp(ajuste_p.fittedvalues)
+        filas_b = pd.read_csv(baselines_path).to_dict("records")
+        # Quitar filas previas de este subconjunto si existen (idempotencia).
+        filas_b = [r for r in filas_b if not str(r.get("modelo", "")).endswith("_subconjunto_modelo")]
+        mediana_sub = float(sub["price_usd"].median())
+        filas_b.append({
+            "modelo": "mediana_global_subconjunto_modelo",
+            "observaciones": int(len(sub)),
+            "mae_usd": round(float((sub["price_usd"] - mediana_sub).abs().mean()), 2),
+            "notas": f"mismo n que modelo principal; mediana fija {mediana_sub:.0f} USD",
+        })
+        por_marca_sub = sub.groupby("brand")["price_usd"].transform("median")
+        filas_b.append({
+            "modelo": "mediana_por_marca_subconjunto_modelo",
+            "observaciones": int(len(sub)),
+            "mae_usd": round(float((sub["price_usd"] - por_marca_sub).abs().mean()), 2),
+            "notas": f"mismo n que modelo principal; {sub['brand'].nunique()} marcas",
+        })
+        filas_b.append({
+            "modelo": "modelo_principal_ols",
+            "observaciones": int(len(sub)),
+            "mae_usd": round(float((sub["price_usd"] - pred_usd).abs().mean()), 2),
+            "notas": "OLS log-precio, in-sample, mismo subconjunto que modelo principal",
+        })
+        pd.DataFrame(filas_b).to_csv(baselines_path, index=False)
+
     num = ["car_age", "mileage_km", "price_usd", "hp", "condition_score"]
     cols = [c for c in num if d[c].notna().sum() > 30]
     vif_df = vif(d, cols) if len(cols) > 1 else pd.DataFrame([{"variable": "-", "VIF": None}])

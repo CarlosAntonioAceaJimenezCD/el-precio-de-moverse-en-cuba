@@ -1522,16 +1522,25 @@ La API de GitHub reporta **205.002 KB (0,20 GB)** para el historial normal; los 
 
 ### 71.1 Bases de comparación / Baselines
 
-| Base / Baseline | Descripción | Métrica observada |
-|---|---|---|
-| Mediana global ( ingenua ) | Predice la mediana de los usados locales | MAE <!-- kpi:mae_mediana_global -->18.132,04 USD sobre <!-- kpi:n_mediana_global -->1.506 anuncios |
-| Mediana por marca | Predice la mediana de cada marca | MAE <!-- kpi:mae_mediana_por_marca -->16.496,22 USD sobre <!-- kpi:n_mediana_por_marca -->1.506 anuncios |
-| Egyptian-Used-Cars | Referencia de ingeniería del campo: 23.500 anuncios y series mensuales | Contraste cualitativo: su esquema no es compatible con la muestra local, por lo que no se calcula MAE propio |
+| Base / Baseline | Universo | n | MAE (USD) |
+|---|---|---:|---:|
+| Mediana global (ingenua) | Usados locales con precio | <!-- kpi:n_mediana_global -->1.506 | <!-- kpi:mae_mediana_global -->18.132,04 USD |
+| Mediana por marca | Usados locales con precio | <!-- kpi:n_mediana_por_marca -->1.506 | <!-- kpi:mae_mediana_por_marca -->16.496,22 USD |
+| Egyptian-Used-Cars | Referencia externa (23.500 anuncios, series mensuales) | — | Contraste cualitativo (esquema no compatible) |
 
-Las <!-- kpi:modelo_candidatas -->1.018 candidatas y las 8 fuentes se registran en `Data/analisis_rentabilidad/config.py`, `scripts/01_ingest.py` y `outputs/tables/modelo_muestra.csv`; los MAE se calculan en `scripts/03b_baselines.py` y se publican en `outputs/tables/baselines.csv`.
-El **modelo principal propio** (OLS de log-precio con antigüedad, kilómetros, condición y tier) alcanza R² <!-- kpi:modelo_r2_principal -->0,102 sobre <!-- kpi:modelo_n_principal -->593 observaciones. No se publica MAE del modelo principal sobre el mismo universo que los baselines (los baselines usan <!-- kpi:n_mediana_global -->1.506 anuncios usados locales; el modelo principal usa <!-- kpi:modelo_n_principal -->593 con kilometraje declarado), por lo que la comparación baseline–modelo es cualitativa en esta versión.
+Comparación **en el mismo subconjunto** del modelo principal (<!-- kpi:modelo_n_principal -->593 observaciones con kilometraje declarado; evaluación in-sample, misma métrica MAE en USD):
 
-**EN.** Baseline 1 is the naive global median (MAE <!-- kpi:mae_mediana_global -->18.132,04 USD on <!-- kpi:n_mediana_global -->1.506 listings); baseline 1b is the brand median (MAE <!-- kpi:mae_mediana_por_marca -->16.496,22 USD); baseline 2 is the Egyptian-Used-Cars engineering reference (23,500 listings, monthly series); the local principal model reports R² <!-- kpi:modelo_r2_principal -->0,102 on <!-- kpi:modelo_n_principal -->593 observations. No model MAE is published on the same universe as the baselines, so the baseline–model comparison remains qualitative in this version.
+| Método | n | MAE (USD) |
+|---|---:|---:|
+| Mediana global | <!-- kpi:modelo_n_principal -->593 | <!-- kpi:mae_mediana_global_subconjunto_modelo -->24.855,34 USD |
+| Mediana por marca | <!-- kpi:modelo_n_principal -->593 | <!-- kpi:mae_mediana_por_marca_subconjunto_modelo -->22.854,27 USD |
+| Modelo principal OLS (log-precio) | <!-- kpi:modelo_n_principal -->593 | <!-- kpi:mae_modelo_principal_ols -->25.219,85 USD |
+
+En este subconjunto in-sample, el modelo principal no mejora el MAE de las baselines simples; el MAE más bajo lo obtiene la mediana por marca. El modelo se ajusta en escala logarítmica (objetivo alineado con R² sobre log-precio, no con MAE en USD), por lo que esta comparación se reporta como evidencia descriptiva de capacidad predictiva, no como validación fuera de muestra.
+
+Las <!-- kpi:modelo_candidatas -->1.018 candidatas y las 8 fuentes se registran en `Data/analisis_rentabilidad/config.py`, `scripts/01_ingest.py` y `outputs/tables/modelo_muestra.csv`; los MAE se calculan en `scripts/03b_baselines.py` y `scripts/04_stats.py` y se publican en `outputs/tables/baselines.csv`. El modelo principal alcanza R² <!-- kpi:modelo_r2_principal -->0,102 sobre <!-- kpi:modelo_n_principal -->593 observaciones.
+
+**EN.** Global-median and brand-median baselines are reported on <!-- kpi:n_mediana_global -->1.506 local used listings. On the same <!-- kpi:modelo_n_principal -->593-observation subset used by the principal model (in-sample), MAE is <!-- kpi:mae_mediana_global_subconjunto_modelo -->24.855,34 USD (global median), <!-- kpi:mae_mediana_por_marca_subconjunto_modelo -->22.854,27 USD (brand median), and <!-- kpi:mae_modelo_principal_ols -->25.219,85 USD (principal OLS). The principal model does not beat simple baselines on USD MAE in this in-sample subset; the model is fit on log-price, so this is reported as descriptive predictive evidence, not out-of-sample validation.
 
 ### 71.2 Comparación de especificaciones / Specification comparison
 
