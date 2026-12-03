@@ -72,8 +72,13 @@ una venta futura.
   (declaración §71.8 del informe; **F-V9-007**). La copia compacta versionada
   `data/compacto/` **no incluye `telefonos` ni `contact_info`/`seller_name`**;
   `exportar_parquet_compacto.py` no exporta esa tabla y filtra esas columnas.
-  Cualquier exposición en historial de git previo a esta sanitización queda
-  documentada en `DICCIONARIO.md`; purgar historia requiere autorización aparte.
+  **Historial de Git:** la sanitización aplica a la copia versionada actual; el
+  historial de Git anterior a F-V9-007 no ha sido reescrito/purgado. Pueden
+  existir blobs antiguos en el historial remoto/local hasta que se ejecute una
+  purga explícita con `git filter-repo`/BFG y `push --force`, acción que
+  **requiere autorización explícita** del dueño del repositorio. Mientras no se
+  purgue, la declaración de privacidad debe leerse como “excluido de la versión
+  actual publicada”, no como “ausente de todo el historial”.
 - La copia compacta versionada (`data/compacto/`) se refresca con
   `Auxiliares/herramientas/exportar_parquet_compacto.py`; si la base privada
   avanza sin ese paso, la copia del repo queda rezagada respecto del vivo.

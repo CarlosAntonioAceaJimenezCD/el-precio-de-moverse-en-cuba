@@ -4,22 +4,32 @@ El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME
 
 ## 0. Formato compacto ya implementado
 
-`exportar_parquet_compacto.py` copia **todas** las tablas y columnas de
-`revolico.sqlite` a Parquet particionado por `year=/month=` y comprimido con
-Zstandard, en `Data/analisis_rentabilidad/data/compacto/`. Medición real:
-**849 MB → 27,5 MB** (10.384 anuncios, 979 autos, 23.703 imágenes, **14.646** (recuento al 28/11; la base sigue creciendo)
-revisiones, 12.546 teléfonos y 716 precios), con las mismas filas, columnas
-y valores; `MANIFEST.json` guarda recuentos y SHA-256 por archivo. La SQLite
-sigue siendo la base de trabajo del capturador; el Parquet es la copia
-compacta para análisis interno; los campos de contacto se excluyen antes de cualquier publicación. Se regenera al final de `run_all.py` y se
-verifica con `test_parquet_compacto.py`. Las fases siguientes (watermark y
-solo el delta) se apoyan en esta misma capa.
+`exportar_parquet_compacto.py` exporta la copia compacta de `revolico.sqlite`
+a Parquet particionado por `year=/month=` y comprimido con Zstandard, en
+`Data/analisis_rentabilidad/data/compacto/`. La exportación **no** copia todas
+las tablas ni todos los campos: excluye la tabla `telefonos` y las columnas
+`contact_info` y `seller_name` de las tablas publicables (decisión F-V9-007,
+commit `1d75744`), para que la copia versionada no contenga datos de contacto.
+
+Medición actual (`MANIFEST.json`): **5 tablas, 28,3 MB** (10.694 anuncios,
+1.289 autos, 19.193 revisiones, 716 entradas de historial de precio y 24.778
+imágenes), con los mismos valores de las columnas exportadas; `MANIFEST.json`
+guarda recuentos y SHA-256 por archivo. La SQLite sigue siendo la base de
+trabajo del capturador; el Parquet es la copia compacta para análisis interno.
+Se regenera al final de `run_all.py` y se verifica con
+`test_parquet_compacto.py`. Las fases siguientes (watermark y solo el delta) se
+apoyan en esta misma capa.
+
+> **Nota histórica.** Antes de F-V9-007 existió una medición de 849 MB → 27,5 MB
+> que incluía 12.546 teléfonos; esa copia ya no es la versión actual ni se
+> exporta con contacto. El historial de Git anterior a la purga, si se decide
+> hacerla, es un asunto separado y se documenta en `LIMITACIONES.md` / README.
 
 ## 1. El problema real
 
 Hoy `run_all.py` lee el **100 % del histórico** en cada corrida. Con 2–5 años de datos, el tiempo crece linealmente con el tamaño total. El objetivo no es "comprar un motor más rápido", sino cambiar la complejidad por ejecución de `O(total)` a `O(nuevo + particiones consultadas)`.
 
-Cuatro medidas atacan el crecimiento: particionar, guardar un watermark, pre-agregar KPIs por mes y compactar archivos. El diseño es observacional: no hay grupos asignados al azar, por lo que las dos líneas base publicadas son predictivas (mediana global y mediana por marca, con MAE en `baselines.csv`), no experimentales. El mapa de trabajos académicos está en `Data/referencias.md` (58 entradas); el corpus de documentación de usuario cita sobre todo fuentes oficiales cubanas, por lo que la cobertura académica de README y storytelling sigue siendo parcial.
+Cuatro medidas atacan el crecimiento: particionar, guardar un watermark, pre-agregar KPIs por mes y compactar archivos. El diseño es observacional: no hay grupos asignados al azar, por lo que las dos líneas base publicadas son predictivas (mediana global y mediana por marca, con MAE en `baselines.csv`), no experimentales. El mapa de trabajos académicos está en `Data/referencias.md` (62 entradas); el corpus de documentación de usuario cita sobre todo fuentes oficiales cubanas, por lo que la cobertura académica de README y storytelling sigue siendo parcial.
 
 ## 2. Comparativa de motores (investigación con documentación oficial)
 

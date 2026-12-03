@@ -43,7 +43,9 @@ def dividir_historia() -> None:
     intro = limpiar(partes[0], "historia")
     escribir(DOCS / "historia/index.md", intro)
 
-    nombres: list[tuple[str, str]] = []
+    # Primera pasada: asignar archivo a cada sección y mapear anclajes.
+    secciones: list[tuple[str, str, str]] = []  # (titulo_nav, archivo, cuerpo)
+    anclas: dict[str, str] = {}
     for bloque in partes[1:]:
         titulo = bloque.splitlines()[0].strip()
         if titulo.startswith("Anexo:"):
@@ -63,7 +65,19 @@ def dividir_historia() -> None:
         if archivo == "apendice.md":
             cuerpo = cuerpo.replace("# Anexo: cuadros y gráficos\n",
                                     "# Anexo: cuadros y gráficos\n\n<a id=\"apoyos\"></a>\n", 1)
-        escribir(DOCS / "historia" / archivo, limpiar(cuerpo, "historia"))
+        for ancla in re.findall(r'<a id="(cuadro-\d+|grafico-\d+|apoyos)"></a>', cuerpo):
+            anclas[ancla] = archivo
+        secciones.append((titulo_nav, archivo, cuerpo))
+
+    def reescribir_anclas(texto: str) -> str:
+        for ancla, archivo in anclas.items():
+            texto = re.sub(rf"\]\([^)#]*#{re.escape(ancla)}\)", f"]({archivo}#{ancla})", texto)
+        return texto
+
+    nombres: list[tuple[str, str]] = []
+    for titulo_nav, archivo, cuerpo in secciones:
+        cuerpo = reescribir_anclas(limpiar(cuerpo, "historia"))
+        escribir(DOCS / "historia" / archivo, cuerpo)
         nombres.append((titulo_nav, "historia/" + archivo))
     (ANA / "_nav_historia.txt").write_text(
         "\n".join(f"{t}|{r}" for t, r in nombres), encoding="utf-8"
