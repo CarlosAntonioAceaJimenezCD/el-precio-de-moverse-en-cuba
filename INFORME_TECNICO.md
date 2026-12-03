@@ -5,7 +5,10 @@
 **Fecha / Date:** 23 de noviembre de 2026  
 **Ubicación / Location:** `~/Proyectos/El precio de moverse en Cuba`  
 **Estado / Status:** Fase 6 — scraping y captura de catálogos y anuncios, en curso / Phase 6 — scraping and capture, in progress  
-**Idioma / Language:** español e inglés / Spanish and English
+**Idioma / Language:** español e inglés / Spanish and English  
+**Dedicatoria / Dedication:** no aplica / N/A.  
+**Agradecimientos / Acknowledgments:** no aplica / N/A.  
+**Tutor / Advisor:** no aplica; trabajo sin tutor asignado / N/A; no advisor assigned.  
 
 **Índice / Contents (ruta rápida):** Parte I §1–§12 (objetivo, fases 1–6, marco legal, análisis y conclusiones) · Parte II §1–§12 (espejo inglés) · §13 registro de altas · §14–§33 sincronización, infraestructura, fuentes y LFS · §34 esqueleto de rentabilidad · §35–§58 herramientas, mapas, storytelling y mejoras · §59–§60 storytelling final e inventario · §61–§68 MkDocs, mapa eléctrico, automatización y espacio · §69 declaración de IA · §70 referencias verificadas · §71 cumplimiento (§71.1 bases, §71.2 comparación de especificaciones, §71.3 pruebas, §71.4 validez, §71.5 reproducción, §71.6 posicionamiento, §71.7 mapa literario, §71.8 declaraciones). Cada archivo del corpus reinicia su propia numeración; las rutas completas están en `README.md`.
 
