@@ -4,7 +4,8 @@
 Verifica que el comando unico este documentado, que los scripts compilan y
 que los artefactos que alimentan el informe existen y se pueden leer.
 
-Ejecutar: python3 Auxiliares/herramientas/test_smoke_pipeline.py
+Ejecutar: Auxiliares/.venv-py/bin/python Auxiliares/herramientas/test_smoke_pipeline.py
+(`python3` del sistema no tiene `pandas`; `test_modelo.py` necesita el venv del proyecto.)
 """
 from __future__ import annotations
 

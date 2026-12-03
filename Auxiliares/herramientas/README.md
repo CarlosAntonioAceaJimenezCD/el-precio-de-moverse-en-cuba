@@ -3,7 +3,7 @@
 ## `ddg_research.py` — buscador DuckDuckGo resistente a bloqueos
 
 Ubicación: `Auxiliares/herramientas/ddg_research.py`
-Entorno: `Auxiliares/.venv/bin/python`
+Entorno: `Auxiliares/.venv-py/bin/python` (el venv del proyecto; `.venv` es un nombre histórico que ya no existe en el repo)
 
 ### Qué bloqueo encontramos y qué se aplicó
 
@@ -29,7 +29,7 @@ El fingerprint TLS **no era el problema**: ya se usaba `curl_cffi` con `imperson
 ### Comandos
 
 ```bash
-PY=../../.venv/bin/python    # desde Auxiliares/herramientas
+PY=../../.venv-py/bin/python # desde Auxiliares/herramientas
 
 # 1. Diagnosticar bloqueo
 $PY ddg_research.py doctor "mercado automovilistico trabajos investigativos"
