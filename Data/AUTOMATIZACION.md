@@ -1,4 +1,4 @@
-El uso de IA en redacción, código y auditoría se declara en §69 del `INFORME_TECNICO.md`.
+Declaración de IA: ver §69 de `INFORME_TECNICO.md`.
 
 # Automatización sin mantenimiento diario (23/11/2026)
 
