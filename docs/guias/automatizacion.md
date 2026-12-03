@@ -87,7 +87,7 @@ Se guarda, en UTC y con hashes:
 
 **Pendiente (fase siguiente):** ledger LFS, unificación de `chunks/` con `partes/` y estimación temporal con la serie mensual; los timers de Revolico y circuitos ya están activos y no hacen push.
 
-## 6b. Internet y ancho de banda
+## 6.1. Internet y ancho de banda
 
 **Sin internet no se puede scrapear**: la recolección necesita red. Lo que sí es posible es que ocurra **sin que tú estés presente ni conectado a la sesión**: `linger=yes` mantiene el gestor de usuario y los timers son `Persistent=true`, así que si el equipo estaba apagado o sin red, systemd dispara el ciclo pendiente al volver y `SALUD.md` registra el periodo perdido.
 
@@ -102,7 +102,7 @@ Consumo estimado con las peticiones condicionales ya implementadas:
 
 Son estimaciones de diseño, no mediciones de facturación. El punto clave: con ETag/Last-Modified el coste de **comprobar** si hay novedades es despreciable; el ancho de banda se gasta solo cuando el contenido cambia. Para reducirlo más: limitar páginas por sitio, programar de madrugada y guardar solo HTML que cambió. Cada fase tiene criterio de «listo» medible en el informe técnico.
 
-## 6c. Publicar sin subir cientos de MB
+## 6.2. Publicar sin subir cientos de MB
 
 El capturador escribe `Data/Revolico/revolico_parts_*/` con partes de 16 MiB de la base viva. Son **derivados de trabajo**: se reconstruyen desde `chunks/*.bin` (Git LFS) y no se versionan. Un `git add -A` los metió una vez como blobs crudos (896 MiB) y la subida se truncó a mitad. Hay tres barreras:
 
@@ -121,7 +121,7 @@ En un clon nuevo hay que reinstalar el symlink: `ln -s ../../Auxiliares/herramie
 
 Prueba sin red: `bash Auxiliares/herramientas/test_publicar_seguro.sh` verifica las cuatro barreras.
 
-## 6d. Recolección activa de anuncios
+## 6.3. Recolección activa de anuncios
 
 Dos carriles que comparten el lock de SQLite:
 

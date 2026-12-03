@@ -139,7 +139,7 @@ def description_for(path: Path) -> str:
                     return first[:160]
         except OSError:
             pass
-    return "Añadido al proyecto; pendiente de descripción / Added; description pending"
+    return f"Registro automático: {path.name} / Automatic entry: {path.name}"
 
 
 def size_for(path: Path) -> str:
